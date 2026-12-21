@@ -34,6 +34,7 @@ Umsetzung.
 
 Weitere Referenzen ohne festen Platz in der Matrix:
 [`ROADMAP.md`](ROADMAP.md) (was als Nächstes ansteht),
+[`SAM3_PILOT_2026-12-21.md`](SAM3_PILOT_2026-12-21.md) (experimentelle visuelle Teilmotivsuche: Pilotbefund, Grenzen und Validierung),
 [`../infra/cpu/INSTALL.md`](../infra/cpu/INSTALL.md),
 [`../infra/gpu/INSTALL.md`](../infra/gpu/INSTALL.md).
 
