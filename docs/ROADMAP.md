@@ -18,12 +18,16 @@
 - optionale öffentliche API-/Frontend-Schicht;
 - breitere Referenz-Fixtures und Ende-zu-Ende-Demodaten.
 
-## Experimentelle Erweiterungen (Stand 21.12.2026)
+## Experimentelle Erweiterungen (Stand 26.12.2026)
 
-- **SAM 3 / visuelle Teilmotivsuche:** 50-Objekt-Pilot und Frontier-Vergleich
-  abgeschlossen; [Pilotbefund und nächste Validierungsschritte](SAM3_PILOT_2026-12-21.md).
-  Maskenqualität, Relevanz, Promptvarianten und lokale LLMs zuerst evaluieren;
-  noch keine produktive Integration.
+- **SAM 3 / visuelle Teilmotivsuche:** explorativer Vollauf (1.898 Bilder),
+  separate SAM-Rohdatenhaltung, GND-Vektorisierung, hybride Kandidatensuche und
+  Pilot 09 abgeschlossen. [Aktueller Befund und entschiedene Zielpipeline](SAM3_PILOT_2026-12-21.md#operativer-stand-und-richtungsentscheidung--26122026-pilot-09-abgeschlossen):
+  Originalmotiv + Gemma ohne umfangreichen Objektkontext, Qwen-Referee,
+  versionsgebundene Deduplizierung und Checkpoints. Umsetzung und Regressionstest
+  ausstehend; nach fachlicher Validierung kontrollierter Gesamtimport in die
+  separate SAM-Datenhaltung. Keine produktive Integration. Vorläufig zugunsten
+  des parallel laufenden Pose-Estimation-Piloten zurückgestellt.
 - Knowledge Graph / GraphRAG: getrennte, provenance-tragende Projektion von
   expliziten Daten und KI-Anreicherungen als zusätzlicher Retrieval-Pfad;
   graphgestützte Suche und agentische Orchestrierung gesondert evaluieren.
