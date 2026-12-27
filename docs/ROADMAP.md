@@ -68,7 +68,7 @@ abgeschlossen (1.898 eindeutige Objekte). Sechs fachliche Use Cases:
 1. **Nächster Forschungsblock (2.1):** Vorhandene Akteursentitäten harmonisieren,
    deduplizieren und GND-referenzieren (Python/OpenRefine, ggf. Splink).
 2. **2.2 Forschungsphase abgeschlossen (ENT_01A/B):** Python-Regeln primär für
-   strukturierte Datierungen. 692/692 nichtleere unterschiedliche Slots im Pilot
+   strukturierte Datierungen. 692/692 nichtleere Slots der 622 unterschiedlichen Rohwerte im Pilot
    syntaktisch aufgelöst nach Ergänzung der Monatsregel; 1.232/1.244 vergleichbare
    Jahresgrenzen gleich, übrige 12 innerhalb der vorhandenen Intervalle. Original,
    Granularität, Unsicherheit und Ereignisbezug erhalten. Keine automatische
