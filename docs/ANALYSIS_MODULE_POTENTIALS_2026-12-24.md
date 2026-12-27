@@ -1,5 +1,59 @@
 # Potenziale zusätzlicher Bild- und Textanalysemodule
-Stand: 24.12.2026 · Ideensammlung und Priorisierung, kein Implementierungsauftrag
+Stand: 27.12.2026 · Ursprüngliche Recherche vom 24.12.; neue fachliche Priorisierung, kein Implementierungsauftrag
+
+## Verbindliche fachliche Neupriorisierung – 27.12.2026
+
+Entscheidung des Projektinitiators. Diese Reihenfolge ersetzt die A/B/C-Priorisierung vom 24.12. für die weitere experimentelle Entwicklung; das ursprüngliche Raster bleibt als Recherchehistorie erhalten. Kein Auftrag zu neuen Inferenzläufen, Modellinstallationen oder Produktivänderungen.
+
+| Rang | Entwicklungsblock | Bezug zur ursprünglichen Recherche |
+| --- | --- | --- |
+| 1 | Bestehende fünf experimentelle Stränge abschließen, fachlich validieren und bei bestandenem Gate integrieren: SAM 3, Pose Estimation, HOI, Scene Graph Generation, Visual Feature Matching | Nr. 1, 2, 3 sowie SAM/Pose |
+| 2 | Entitätserschließung und ereignisorientierte Wissensanreicherung (sechs Use Cases, siehe unten) | Nr. 17, 18, 22 und Nr. 9 als Datierungshypothese |
+| 3 | Visual Place Recognition als spezialisierte Erweiterung des Visual Feature Matching | Nr. 8 |
+| 4 | Objektzählung (CountGD versus deduplizierte SAM-Instanzen) | Nr. 7 |
+| 5 | Kleidungsanalyse: explorativer Test auf historischen Darstellungen | Nr. 10 |
+| Danach | GraphRAG und ColBERT / Late Interaction als zusätzliche Suchpfade | Roadmap |
+
+### Rang 1: Abschluss und Integration
+
+Für VFM03 bzw. dessen Anschlussauswertung explizit den Mehrwert der SAM-Regionen abtragen: (A) ursprüngliche Ganzbild-Vektoren DINOv3 ViT-L/16 und SigLIP2 Giant ohne SAM, (B) SAM3-Motivausschnitt-Retrieval, (C) Kombination. Identische bzw. vergleichbare Galerie, Kandidatenbudgets und geometrische Verifikation (SIFT/XFeat*) verwenden; objektübergreifend echte Vorlagen-, Objekt-, Motiv- und Ortsbeziehungen, Fehlmatches, Recall und Aufwand getrennt bewerten. Kontrolltransformationen und Quelltreffer nicht als Discovery-Erfolg werten. Vorhandene Ganzbild-Vektoren bei identischer Modell-/Vorverarbeitungskonfiguration wiederverwenden. Ziel ist nachzuweisen, wann SAM3 zusätzlich nötig ist, nicht seine Notwendigkeit vorauszusetzen. Keine Produktionsfreigabe durch den Benchmark allein.
+
+Iconclass (Nr. 11) bleibt eine optionale, noch zu evaluierende Ergänzung der SAM-Motiverschließung (Mehrwert gegenüber GND, etwa heraldische Motive), kein eigener priorisierter Entwicklungsstrang.
+
+### Rang 2: Entitätserschließung und CIDOC-CRM-kompatible Ereignisse
+
+Die bestehende ereignisorientierte CIDOC-CRM-kompatible Wissensstruktur erweitern, nicht durch einen neuen inkompatiblen Graphen ersetzen. Zeitspannen, Akteure (Personen und Organisationen) sowie Orte sind der fachliche Schwerpunkt. Herstellung, Erwerb, Besitz, Aufnahme, Darstellung usw. und die jeweilige Rolle von Beteiligten unterscheiden. Ausgangspunkt sind die vorhandenen Pilotobjekte (rund 2.000 Datensätze).
+
+**Bestandsbereinigung:**
+1. **Akteure harmonisieren:** Namensvarianten, Dubletten, falsche bzw. widersprüchliche GND-Zuordnungen erkennen; Entity Resolution/Reconciliation und Linking auf fachlich passende Normdaten, vorhandene Beziehungen zu Ereignissen und Objekten vollständig erhalten. OpenRefine, optional LLM-gestützte Prüfung, vorhandene GND-Referenzen als Evidenz statt als Wahrheit; Zusammenführung nur nach Prüfung. Nr. 22 liefert methodische Ansätze (z. B. Splink); eigentliche Objektdubletten bleiben ein verwandter, nicht separat priorisierter Fall.
+2. **Datierungen harmonisieren:** vorhandene freie und normierte Werte einschließlich exakter Tage, Jahresintervalle, Jahrhunderte, Jahrtausende und unscharfer Angaben normalisieren; Original, Granularität, Unsicherheit und Ereignisbezug bewahren. Keine Scheingenauigkeit oder Normdatenpflicht. HeidelTime (Nr. 18) und museumsbezogene deterministische Regeln evaluieren.
+3. **Orte harmonisieren:** Namensvarianten und Dubletten erkennen, GeoNames/GND abgleichen, vorhandene Ortsangaben ggf. anhand belegter anderer Felder präzisieren; Koordinaten und historische räumliche Genauigkeit beachten. Aufnahme-, dargestellten, Herstellungs- und andere Orte nicht gleichsetzen. OpenRefine als möglicher Bestandsbereinigungspfad.
+
+**Erkennung und Gewinnung zusätzlichen Wissens:**
+4. **Named Entity Recognition in bestehenden Textquellen** (Nr. 17, GLiNER2 und Alternativen):
+   - **4a:** ausschließlich vom Museum erfasste Objekt-Metadaten als strukturierter Gesamtkontext (z. B. JSON).
+   - **4b:** erweiterter Gesamtkontext aus Museums- und KI-generierten Objekt-Metadaten, Herkunft strikt getrennt.
+   - **4c:** verknüpfte weiterführende Text-/RAG-Quellen, zunächst vorhandene Website-Texte, später auch digital vorliegende Texte, PDFs und weitere Literatur. Die bestehende Text-Objekt-Verknüpfung in Sammlung Online KI (Branch `weiterlesen-v104`, PostgreSQL `docs.v_weiterlesen`, `docs.v_text_gnd`) ist Ausgangspunkt, bisher vorrangig thematisches Weiterlesen; keine automatische Übertragung aller Aussagen eines thematisch zugeordneten Artikels auf das Objekt. Quelltext, Feld/Passage, Evidenz, Entitätstyp, Zuordnung und Review getrennt halten.
+5. **KI-gestützte Entitätsidentifikation und Hypothesengenerierung:** neues, nicht bereits in den Metadaten enthaltenes Wissen als überprüfbare Hypothese ableiten.
+   - **5a:** multimodales Reasoning und ggf. externe Recherche/Quellenabgleich.
+   - **5b:** spezialisierte Modelle, z. B. visuelle Datierung (Nr. 9, Blind Dates als Kandidat), Ortserkennung (Nr. 8; eigener spezialisierter Anschlussversuch auf Rang 3).
+   - **5c:** sammlungsinterner Abgleich mit belegten Vergleichsobjekten, einschließlich geometrischer Bildwiedererkennung aus Rang 1.
+6. **Ereignis-, Rollen- und Beziehungserkennung:** erkannte Entitäten und Zeitspannen logisch zu den jeweiligen CIDOC-CRM-Ereignissen und Rollen verknüpfen, Konflikte prüfen, Belege und Unsicherheit erhalten. Bereits bei 1–5 erkennbare Beziehungen als Rohbefunde miterfassen; Rückkopplungen zur Disambiguierung zulassen. Fachlich eigenständig, technisch keine strikt lineare Einmal-Pipeline.
+
+Alle Schritte getrennt evaluieren; Normdaten-Match, Namensähnlichkeit, räumliche Nähe oder KI-Hypothese sind nicht automatisch historische Identität. Keine automatische Überschreibung, Zusammenführung oder produktive Graphänderung. Erst nach fachlicher Review freigeben. Modellkandidaten sind keine bestätigten Lösungen.
+
+### Rang 3–5 und nachgelagerte Sucharchitektur
+
+- **3:** Visual Place Recognition auf Basis der Erkenntnisse aus VFM, zusätzlich Referenzbestand bekannter (zunächst bevorzugt historischer) Orte und verifizierte Orts-/Georeferenzhypothesen; methodische Überschneidungen mit 5b/5c bewusst wiederverwenden.
+- **4:** Objektzählung separat gegen deduplizierte SAM-Instanzen evaluieren, Überdeckungen und kleine Details berücksichtigen.
+- **5:** Kleidungsanalyse auf historischem, medienübergreifendem Material explorativ testen; moderne Trainingsdomänen nicht ungeprüft übertragen.
+- **Danach:** GraphRAG als eigener Retrieval-Pfad über graphgestützte Evidenz, getrennt von der Entitätsanreicherung und kompatibel mit der vorhandenen Graphstruktur; ColBERT / Late Interaction für feinere Text-/Passagensuche, ggf. BGE-M3-Mehrvektoren als erster Vergleich (im bestehenden Service `return_colbert_vecs=False`, derzeit nicht produktiv). Beide gegen die vorhandenen Suchpfade evaluieren. Keine feste Reihenfolge innerhalb dieses nachgelagerten Paares.
+
+### Zurückgestellt (keine neue eigenständige Pilotpriorität)
+
+Nr. 4 Tiefenschätzung, 5 Materialsegmentierung, 6 Schadenserkennung, 12 biologische Artbestimmung, 13 historische Kartenanalyse, 14 numismatischer Stempelvergleich, 15 3D-Rekonstruktion (bereits verwandte Arbeit in Pixel Berlin), 16 OCR/HTR/Layout, 19 Handschriftenvergleich, 20 visuelle Dokumentvektorisierung (ColPali/ColQwen; getrennt von 4c und ColBERT-Textsuche), 21 OMR. Nr. 11 nur als mögliche SAM-Erweiterung, Nr. 9 in Rang 2 enthalten.
+
+## Ursprüngliche Recherche vom 24.12.2026
 
 ## Ausgangspunkt
 
@@ -67,4 +121,4 @@ Die priorisierten Module ergänzen nicht nur vorhandene Objektbeschreibungen, so
 - Vor Modellwahl tatsächliche Gewichte/Code, Lizenz (inkl. institutioneller Nutzung), Hardwarebedarf, Reproduzierbarkeit und Eignung für historische Daten prüfen. Lokale Inferenz bevorzugen, wenn praktikabel; Aufwand/Kosten vor einem größeren Lauf abschätzen.
 - Keine automatische Normdatenannahme, Quellenüberschreibung oder Zusammenführung von Objekten. Menschliche Prüfung und Unsicherheit bleiben sichtbar.
 
-**Status:** Recherche-Backlog mit fachlicher Priorisierung. Keine Implementierung beauftragt, keine neuen Tests gestartet und keine Modellqualität auf den eigenen Museumsdaten für diese 22 Vorschläge nachgewiesen. Die Testreihenfolge innerhalb A wird erst bei der jeweiligen Pilotplanung entschieden.
+**Historischer Status (24.12.2026):** Recherche-Backlog vor den nachfolgenden experimentellen Piloten. Die damalige A/B/C-Einordnung ist nicht mehr die operative Reihenfolge; siehe Neupriorisierung vom 27.12. und aktuellen SAM3-Pilotbericht.
