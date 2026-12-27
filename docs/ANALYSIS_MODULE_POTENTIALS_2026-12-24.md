@@ -12,9 +12,21 @@ Entscheidung des Projektinitiators. Diese Reihenfolge ersetzt die A/B/C-Priorisi
 | 3 | Visual Place Recognition als spezialisierte Erweiterung des Visual Feature Matching | Nr. 8 |
 | 4 | Objektzählung (CountGD versus deduplizierte SAM-Instanzen) | Nr. 7 |
 | 5 | Kleidungsanalyse: explorativer Test auf historischen Darstellungen | Nr. 10 |
+| 6 | Provenienzkette und Objektbiografien | Ergänzung 27.12. |
+| 7 | Zeitzeugenaussagen mit Sammlungsobjekten verknüpfen | Ergänzung 27.12. |
+| 8 | Vollständigkeitsprüfung mit Python / OpenRefine | Ergänzung 27.12. |
+| 9 | Logisch-semantische Prüfung mit LLMs | Ergänzung 27.12. |
+| 10 | Gegenwartsbezug | Ergänzung 27.12. |
+| 11 | Lebenswelt und Alltag | Ergänzung 27.12. |
 | Danach | GraphRAG und ColBERT / Late Interaction als zusätzliche Suchpfade | Roadmap |
 
+Die nachträglichen Ergänzungen 6–9 sind entsprechend der Besprechungsreihenfolge
+nummeriert; 10 und 11 wurden ausdrücklich benannt. Maßgeblicher laufender Status
+und fachliche Kurzdefinitionen: [Roadmap](ROADMAP.md).
+
 ### Rang 1: Abschluss und Integration
+
+Stand 27.12. abends: Modellforschung weitgehend abgeschlossen, produktive Integration und geometrisches VFM-Ablationsgate offen. [Aktueller Pilotabschluss](SAM3_PILOT_2026-12-21.md#rang-1--forschungsstand-und-vfm03-abschluss-27122026). Keine weiteren Modellbenchmarks vorgesehen; bestehende Ganzbild-Pfade bleiben erhalten.
 
 Für VFM03 bzw. dessen Anschlussauswertung explizit den Mehrwert der SAM-Regionen abtragen: (A) ursprüngliche Ganzbild-Vektoren DINOv3 ViT-L/16 und SigLIP2 Giant ohne SAM, (B) SAM3-Motivausschnitt-Retrieval, (C) Kombination. Identische bzw. vergleichbare Galerie, Kandidatenbudgets und geometrische Verifikation (SIFT/XFeat*) verwenden; objektübergreifend echte Vorlagen-, Objekt-, Motiv- und Ortsbeziehungen, Fehlmatches, Recall und Aufwand getrennt bewerten. Kontrolltransformationen und Quelltreffer nicht als Discovery-Erfolg werten. Vorhandene Ganzbild-Vektoren bei identischer Modell-/Vorverarbeitungskonfiguration wiederverwenden. Ziel ist nachzuweisen, wann SAM3 zusätzlich nötig ist, nicht seine Notwendigkeit vorauszusetzen. Keine Produktionsfreigabe durch den Benchmark allein.
 
@@ -22,15 +34,15 @@ Iconclass (Nr. 11) bleibt eine optionale, noch zu evaluierende Ergänzung der SA
 
 ### Rang 2: Entitätserschließung und CIDOC-CRM-kompatible Ereignisse
 
-Die bestehende ereignisorientierte CIDOC-CRM-kompatible Wissensstruktur erweitern, nicht durch einen neuen inkompatiblen Graphen ersetzen. Zeitspannen, Akteure (Personen und Organisationen) sowie Orte sind der fachliche Schwerpunkt. Herstellung, Erwerb, Besitz, Aufnahme, Darstellung usw. und die jeweilige Rolle von Beteiligten unterscheiden. Ausgangspunkt sind die vorhandenen Pilotobjekte (rund 2.000 Datensätze).
+Die bestehende ereignisorientierte CIDOC-CRM-kompatible Wissensstruktur erweitern, nicht durch einen neuen inkompatiblen Graphen ersetzen. Zeitspannen, Akteure (Personen und Organisationen) sowie Orte sind der fachliche Schwerpunkt. Herstellung, Erwerb, Besitz, Aufnahme, Darstellung usw. und die jeweilige Rolle von Beteiligten unterscheiden. Ausgangspunkt sind die vorhandenen Pilotobjekte (1.898 eindeutige Datensätze, ENT_00). [Aktueller ENT-Pilotbefund](ENT_PILOT_2026-12-27.md): 2.2 Forschungsphase abgeschlossen; 2.1 als nächstes, CPU-Orchestrator-Instanz ohne Netcup-/GPU-Inferenz.
 
 **Bestandsbereinigung:**
 1. **Akteure harmonisieren:** Namensvarianten, Dubletten, falsche bzw. widersprüchliche GND-Zuordnungen erkennen; Entity Resolution/Reconciliation und Linking auf fachlich passende Normdaten, vorhandene Beziehungen zu Ereignissen und Objekten vollständig erhalten. OpenRefine, optional LLM-gestützte Prüfung, vorhandene GND-Referenzen als Evidenz statt als Wahrheit; Zusammenführung nur nach Prüfung. Nr. 22 liefert methodische Ansätze (z. B. Splink); eigentliche Objektdubletten bleiben ein verwandter, nicht separat priorisierter Fall.
-2. **Datierungen harmonisieren:** vorhandene freie und normierte Werte einschließlich exakter Tage, Jahresintervalle, Jahrhunderte, Jahrtausende und unscharfer Angaben normalisieren; Original, Granularität, Unsicherheit und Ereignisbezug bewahren. Keine Scheingenauigkeit oder Normdatenpflicht. HeidelTime (Nr. 18) und museumsbezogene deterministische Regeln evaluieren.
+2. **Datierungen harmonisieren:** vorhandene freie und normierte Werte einschließlich exakter Tage, Jahresintervalle, Jahrhunderte, Jahrtausende und unscharfer Angaben normalisieren; Original, Granularität, Unsicherheit und Ereignisbezug bewahren. Keine Scheingenauigkeit oder Normdatenpflicht. ENT_01A/B: deterministische Python-Regeln primär (692/692 nichtleere unterschiedliche Slots im Pilot nach Monatsregel, 1.232/1.244 Jahresgrenzen gleich, übrige 12 vereinbar); HeidelTime in strukturierter Pilotkonfiguration kein zusätzlicher Auflösungserfolg, separat für Fließtexte in Use Case 4 vorsehen. Keine automatische Verengung; unabhängige Validierung und produktive Implementierung offen.
 3. **Orte harmonisieren:** Namensvarianten und Dubletten erkennen, GeoNames/GND abgleichen, vorhandene Ortsangaben ggf. anhand belegter anderer Felder präzisieren; Koordinaten und historische räumliche Genauigkeit beachten. Aufnahme-, dargestellten, Herstellungs- und andere Orte nicht gleichsetzen. OpenRefine als möglicher Bestandsbereinigungspfad.
 
 **Erkennung und Gewinnung zusätzlichen Wissens:**
-4. **Named Entity Recognition in bestehenden Textquellen** (Nr. 17, GLiNER2 und Alternativen):
+4. **Named Entity Recognition in bestehenden Textquellen** (Nr. 17, GLiNER2 und Alternativen; HeidelTime als gesonderter Kandidat für Zeitangaben in Fließtexten):
    - **4a:** ausschließlich vom Museum erfasste Objekt-Metadaten als strukturierter Gesamtkontext (z. B. JSON).
    - **4b:** erweiterter Gesamtkontext aus Museums- und KI-generierten Objekt-Metadaten, Herkunft strikt getrennt.
    - **4c:** verknüpfte weiterführende Text-/RAG-Quellen, zunächst vorhandene Website-Texte, später auch digital vorliegende Texte, PDFs und weitere Literatur. Die bestehende Text-Objekt-Verknüpfung in Sammlung Online KI (Branch `weiterlesen-v104`, PostgreSQL `docs.v_weiterlesen`, `docs.v_text_gnd`) ist Ausgangspunkt, bisher vorrangig thematisches Weiterlesen; keine automatische Übertragung aller Aussagen eines thematisch zugeordneten Artikels auf das Objekt. Quelltext, Feld/Passage, Evidenz, Entitätstyp, Zuordnung und Review getrennt halten.
@@ -42,11 +54,12 @@ Die bestehende ereignisorientierte CIDOC-CRM-kompatible Wissensstruktur erweiter
 
 Alle Schritte getrennt evaluieren; Normdaten-Match, Namensähnlichkeit, räumliche Nähe oder KI-Hypothese sind nicht automatisch historische Identität. Keine automatische Überschreibung, Zusammenführung oder produktive Graphänderung. Erst nach fachlicher Review freigeben. Modellkandidaten sind keine bestätigten Lösungen.
 
-### Rang 3–5 und nachgelagerte Sucharchitektur
+### Rang 3–11 und nachgelagerte Sucharchitektur
 
 - **3:** Visual Place Recognition auf Basis der Erkenntnisse aus VFM, zusätzlich Referenzbestand bekannter (zunächst bevorzugt historischer) Orte und verifizierte Orts-/Georeferenzhypothesen; methodische Überschneidungen mit 5b/5c bewusst wiederverwenden.
 - **4:** Objektzählung separat gegen deduplizierte SAM-Instanzen evaluieren, Überdeckungen und kleine Details berücksichtigen.
 - **5:** Kleidungsanalyse auf historischem, medienübergreifendem Material explorativ testen; moderne Trainingsdomänen nicht ungeprüft übertragen.
+- **6–11:** Provenienzkette, Zeitzeugenaussagen, Vollständigkeitsprüfung, logische/semantische Prüfung, Gegenwartsbezug, Lebenswelt und Alltag. Fachliche Kurzdefinitionen siehe [Roadmap](ROADMAP.md); eigenständige spätere Arbeitspakete, keine Freigabe zur automatischen Datenänderung.
 - **Danach:** GraphRAG als eigener Retrieval-Pfad über graphgestützte Evidenz, getrennt von der Entitätsanreicherung und kompatibel mit der vorhandenen Graphstruktur; ColBERT / Late Interaction für feinere Text-/Passagensuche, ggf. BGE-M3-Mehrvektoren als erster Vergleich (im bestehenden Service `return_colbert_vecs=False`, derzeit nicht produktiv). Beide gegen die vorhandenen Suchpfade evaluieren. Keine feste Reihenfolge innerhalb dieses nachgelagerten Paares.
 
 ### Zurückgestellt (keine neue eigenständige Pilotpriorität)
