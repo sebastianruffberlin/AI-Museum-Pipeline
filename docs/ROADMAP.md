@@ -187,8 +187,7 @@ Flair/SBB als Kernkandidaten, Historic Grenzproblem und INT8 kein CPU-Vorteil,
 AjMC kein Zusatznutzen bei Datum/Werk. Keine naive Union. Technische
 Reparaturen im Befund, finaler Hostcode noch separat zu sichern.
 
-**Nächster Versuch:** DICT01 (Ansatz 1) mit Aho-Corasick auf eingegrenztem
-Namenskatalog, Berliner Straßen/kuratierten Namen, später GND-Index-Aliassen.
+**Nächster Versuch:** [DICT01 (Ansatz 1)](ENT_04A_DICT01_PLAN_2026-12-28.md) – AIO bereit, Hostlauf offen. Fünf begrenzte Kataloge (lokaler Holdout, Berliner Straßen, GND-Personen und -Organisationen mit Berlin-Bezug, GND-Orte), drei Suchvarianten mit Originaltext-Offsets; keine Identitätsentscheidung.
 Anschließend LLM01 (Ansatz 4) und HeidelTime im Freitext; größere unabhängige
 Qualitätsprüfung und produktive Einbindung offen. Alle Methoden gelten für
 2.4a/b/c, diese unterscheiden die Informationsquellen, nicht die Methodik.
