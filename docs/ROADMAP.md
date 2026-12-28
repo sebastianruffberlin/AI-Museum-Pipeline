@@ -18,13 +18,46 @@
 - optionale öffentliche API-/Frontend-Schicht;
 - breitere Referenz-Fixtures und Ende-zu-Ende-Demodaten.
 
-## Experimentelle Erweiterungen – priorisierte Roadmap (Stand 27.12.2026)
+## Experimentelle Erweiterungen – priorisierte Roadmap (Stand 28.12.2026)
 
 Die nachfolgende Reihenfolge betrifft die experimentelle Weiterentwicklung; die
 Release-Aufgaben oben bleiben bestehen. Details, Modellkandidaten, ursprüngliche
 Nummern und alle zurückgestellten Vorschläge:
 [Neupriorisierung und fachliche Use Cases](ANALYSIS_MODULE_POTENTIALS_2026-12-24.md#verbindliche-fachliche-neupriorisierung--27122026).
 Priorisierung ist keine automatische Produktions- oder Compute-Freigabe.
+
+### Zielbild und Auswahl der Verfahren
+
+Im Zentrum des **multimodalen musealen Wissensraums** steht das einzelne
+Sammlungsobjekt mit seinen musealen Kerndaten und seinem Digitalisat.
+Für jeden Versuch fragen wir, welche zusätzlichen Informationen sich mit KI
+oder algorithmischen Verfahren systematisch über verschiedene Sammlungen
+hinweg gewinnen lassen. Eine konkrete Forschungsfrage kann den Nutzen zeigen.
+Entscheidend ist, ob das Verfahren auch bei weiteren Objekten trägt.
+
+- **Beschreiben und messen.** Bildbeschreibungen, Transkriptionen, Farben,
+  Bildregionen, Vektoren und Ähnlichkeiten machen verschiedene Aspekte
+  vergleichbar. Eine rechnerische Nähe allein belegt keine Identität.
+- **Erschließen und interpretieren.** Begriffe und Normdaten, emotionale
+  und atmosphärische Lesarten (Machine Heart) sowie kuratorische Schwerpunkte
+  ergänzen einander. Jede Lesart behält ihre eigene Begründung.
+- **Verknüpfen.** Beziehungen im Bild und zwischen Objekten, historische
+  Akteure, Orte und Ereignisse verbinden Einzelbefunde zu Objektbiografien
+  und gesellschaftlichen Zusammenhängen.
+
+Die Pipeline hält Quelle, Beobachtung, Berechnung, Interpretation und
+Prüfentscheidung unterscheidbar. Dazu gehören auch Zwischenstände wie
+Qwen- und Gemma-Beschreibungen vor der Master-Caption, Motivvorschläge,
+Prompts, Masken, Bewertungen und verworfene Kandidaten. Herkunft,
+Modell- oder Regelversion, Unsicherheit und Prüfstatus bleiben nachvollziehbar.
+Erfolg bemisst sich am belegbaren Erkenntnisgewinn gegenüber dem Bestand.
+
+Die **AI Museum Pipeline** erzeugt und prüft Daten und Beziehungen.
+**Sammlung Online KI** nutzt sie für Suche und Darstellung. So kann die
+Pipeline belegte Stationen einer Objektbiografie liefern und die Website
+daraus eine Karte erzeugen. Das ereignisorientierte Wissensmodell, eine
+Neo4j-Projektion gemeinsamer Schlagworte und spätere GraphRAG-Versuche
+erfüllen dabei unterschiedliche Aufgaben.
 
 ### Rang 1 – SAM3 und vier abgeleitete Verfahren: Forschung weitgehend abgeschlossen, Integration offen
 
@@ -47,8 +80,8 @@ Priorisierung ist keine automatische Produktions- oder Compute-Freigabe.
 - **Visual Feature Matching (VFM01–03):** VFM01/02 und VFM03 ausgewertet; sieben vollständige Einzelarme, vier Fusionen,
   DINOv3-S primär, DINOv3-L selektiv, SigLIP2 semantisch separat. SigLIP2-Giant
   bewusst nicht fortgesetzt; VFM03 nur Retrieval. Offenes Validierungs-/Integrationsgate: ursprüngliche Ganzbild-Vektoren
-  DINOv3/SigLIP2 vs. SAM3-Motivausschnitte vs. Kombination, mit vergleichbarer
-  geometrischer Verifikation und Kandidatenbudget. Identische Motiv-, Objekt-,
+  DINOv3-L/SigLIP2 vs. SAM3-Motivausschnitte vs. Kombination, mit vergleichbarer
+  geometrischer Verifikation (SIFT/XFeat) und gleichem Kandidatenbudget. Identische Motiv-, Objekt-,
   Vorlagen- und Ortsbeziehungen sowie Fehlmatches und Aufwand vergleichen;
   keine pauschale Notwendigkeit von SAM3 voraussetzen.
 
@@ -61,38 +94,82 @@ keine zusätzlichen Netcup-/GPU-Läufe.
 
 ### Rang 2 – Entitätserschließung (Personen/Organisationen, Orte, Datierungen)
 
-Bestehende CIDOC-CRM-kompatible ereignisorientierte Wissensstruktur erweitern.
-[ENT_00 Bestandsaufnahme und ENT_01 Datierungspilot](ENT_PILOT_2026-12-27.md)
-abgeschlossen (1.898 eindeutige Objekte). Sechs fachliche Use Cases:
+**Aktuell arbeiten wir an 2.1 auf dem normalen Hetzner-Server.** Die
+[Bestandsaufnahme und Pilotbefunde](ENT_PILOT_2026-12-27.md) betreffen
+1.898 Objekte. Der Datierungspilot 2.2 ist bereits ausgewertet. Für die Bestandsbereinigung
+in 2.1–2.3 ist OpenRefine als möglicher Vergleich zu Python vorgesehen. Bei geeigneter
+Datenlage kommt Splink für die Dublettenprüfung infrage.
 
-1. **Nächster Forschungsblock (2.1):** Vorhandene Akteursentitäten harmonisieren,
-   deduplizieren und GND-referenzieren (Python/OpenRefine, ggf. Splink).
-2. **2.2 Forschungsphase abgeschlossen (ENT_01A/B):** Python-Regeln primär für
-   strukturierte Datierungen. 692/692 nichtleere Slots der 622 unterschiedlichen Rohwerte im Pilot
-   syntaktisch aufgelöst nach Ergänzung der Monatsregel; 1.232/1.244 vergleichbare
-   Jahresgrenzen gleich, übrige 12 innerhalb der vorhandenen Intervalle. Original,
-   Granularität, Unsicherheit und Ereignisbezug erhalten. Keine automatische
-   Verengung; externe Validierung und produktive Implementierung offen.
-3. Vorhandene Orte harmonisieren, präzisieren und mit GeoNames/GND abgleichen.
-4. Entity Recognition (GLiNER2 und HeidelTime für Fließtexte): 4a Museumsmetadaten,
-   4b Museums- plus KI-Metadaten, 4c verknüpfte weiterführende Text-/RAG-Quellen
-   (zunächst Website-Texte). Keine Textinferenz in ENT_01 ausgeführt.
-5. KI-gestützte Identifikationshypothesen: 5a Reasoning/Recherche,
-   5b spezialisierte Modelle (einschließlich visueller Datierung),
-   5c sammlungsinterner Abgleich.
-6. Ereignisse, Rollen und Beziehungen erkennen, belegen und CIDOC-CRM-kompatibel
-   verknüpfen; Rückkopplungen in 1–5 statt rein linearem Abschluss.
+#### 2.1 Personen und Organisationen harmonisieren
 
-Bestand bereinigen (OpenRefine als möglicher Einstieg für 1–3), Wissen erkennen,
-Hypothesen gewinnen, Beziehungen prüfen; Quellen, Originalangaben und
-KI-Hypothesen getrennt erhalten. Keine automatische Zusammenführung oder
-Produktivänderung. [Ausführlicher Daten- und Methodenrahmen](ANALYSIS_MODULE_POTENTIALS_2026-12-24.md#rang-2-entitätserschließung-und-cidoc-crm-kompatible-ereignisse).
+1. Schreibweisen und Namensvarianten erkennen, etwa „Otto Bismarck“ und „Otto von Bismarck“.
+2. Prüfen, ob mehrere Einträge dieselbe Person oder Organisation bezeichnen. Gleichnamige Akteure auseinanderhalten.
+3. Bestehende GND-Verweise auf Fehler und Widersprüche prüfen und fehlende Verweise vorschlagen.
+4. Erst nach fachlicher Prüfung zusammenführen. Lokale IDs, Originalnamen und sämtliche Objekt-, Rollen- und Ereignisbezüge nachvollziehbar erhalten.
+
+**ENT_03A/B.** Bei 251 Objekten unterscheiden sich die Anzahlen der Einträge
+in den vorhandenen Feldern für Namen, Rollen und Ereignisse. Auch bei den
+übrigen 1.647 ist die Zuordnung fachlich offen. Die dort gefundenen 284
+verschiedenen Zeichenfolgen sind keine verlässliche Akteurszählung.
+Die drei geprüften öffentlichen Objektantworten reichen zur Rekonstruktion
+der Beziehungen nicht aus.
+
+**Nächster Schritt.** Originalexport und Import auf Akteurs-IDs, Rollen,
+Ereignisschlüssel und vorhandene Normdatenverweise prüfen. Parallel ist
+[ENT_03C](ENT_PILOT_2026-12-27.md#ent_03c--kandidatensuche-und-fachliche-prüfung)
+als explorative GND-Suche über den gesamten Pilotbestand vorgesehen.
+Ein Ergebnis ist noch nicht bestätigt. Keine automatische Zusammenführung.
+
+#### 2.2 Datierungen harmonisieren
+
+ENT_01A/B abgeschlossen. Python löste nach Ergänzung der Monatsregel alle
+692 nichtleeren Positionen der 622 unterschiedlichen Rohwerte syntaktisch auf.
+Bei 1.232 von 1.244 vergleichbaren Ereignispositionen stimmen die Jahresgrenzen
+überein. Die übrigen zwölf Einzeljahre liegen innerhalb der Museumsintervalle.
+Original, Granularität, Unsicherheit und Ereignisbezug erhalten. Keine automatische
+Verengung. Unabhängige Validierung und produktive Umsetzung sind offen.
+HeidelTime brachte hier keine zusätzlichen Auflösungen und bleibt für 2.4 vorgesehen.
+
+#### 2.3 Orte harmonisieren und präzisieren
+
+Ortsvarianten und Dubletten prüfen und mit GeoNames und GND abgleichen.
+Titel oder Schlagworte können „Berlin“ etwa um das Brandenburger Tor als
+dargestellten Ort präzisieren. Herstellungs-, Aufnahme-, Darstellungs- und
+Fundort getrennt prüfen. Historische Ortsgrenzen und Genauigkeit erhalten.
+
+#### 2.4 Bereits erwähnte Entitäten erkennen
+
+GLiNER2 und für Zeitangaben HeidelTime an drei Textgrundlagen getrennt testen.
+Den zusätzlichen Ertrag und Fehlzuordnungen je Quelle messen.
+
+- **2.4a** Alle musealen Objektfelder einschließlich Beschreibung und Kontext.
+- **2.4b** Zusätzlich KI-Felder einschließlich Zwischenfassungen. Jede Erwähnung ihrer Quelle zuordnen.
+- **2.4c** Passagen aus verknüpften Textquellen per RAG, zunächst Website-Texte, später PDFs und Literatur. Bei „Weiterlesen“ den konkreten Objektbezug anhand der Passage prüfen. Thematische Nähe allein genügt nicht.
+
+#### 2.5 Neue Identifikationshypothesen gewinnen
+
+Für bislang unbelegte Identifikationen drei Wege getrennt erproben und
+Gegenbelege dokumentieren.
+
+- **2.5a** Multimodale Auswertung und gezielte Recherche in weiteren Quellen.
+- **2.5b** Spezialisierte Modelle für visuelle Datierung und Ortserkennung (Rang 3).
+- **2.5c** Abgleich mit belegten Vergleichsobjekten der Sammlung einschließlich geometrisch geprüfter Bildbezüge aus Rang 1.
+
+#### 2.6 Ereignisse, Rollen und Beziehungen verknüpfen
+
+Die bestehende CIDOC-CRM-kompatible Ereignisstruktur erweitern. Schon bei
+2.1–2.5 Beziehungen mit Quelle und Unsicherheit erfassen und zur Prüfung
+zurückspielen. Bei einer Aufnahme in Berlin um 1860 können etwa Lebensdaten
+und Wirkungsort eines Fotografen helfen, Namensgleiche auszuschließen.
+Ein plausibler Kandidat bleibt bis zur Prüfung eine Hypothese.
+
+[Ausführlicher Daten- und Methodenrahmen](ANALYSIS_MODULE_POTENTIALS_2026-12-24.md#rang-2-entitätserschließung-und-cidoc-crm-kompatible-ereignisse).
 
 ### Rang 3 – Visuelle Ortserkennung
 
 Spezialisierte VFM-Erweiterung mit bereits lokalisierten historischen Bildern
 und ggf. weiteren georeferenzierten Referenzen; Ortsidentifikation als
-überprüfbare Hypothese. Synergien mit Rang 2, Use Cases 5b/5c.
+überprüfbare Hypothese. Synergien mit Rang 2, Use Cases 2.5b/2.5c.
 
 ### Rang 4 – Objektzählung
 
