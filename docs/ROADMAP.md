@@ -161,7 +161,16 @@ mit Textstelle und Zeichenpositionen annotieren. GLiNER2 und HeidelTime
 gegen die geprüften Erwähnungen nach Typ und Feld bewerten (Präzision,
 Recall, F1). Zusätzliche belegte Angaben gegenüber strukturierten Feldern
 separat zählen. Ortsnennungen für 2.3 vormerken. Identität und Ereignisrolle
-bleiben eigene Prüfschritte. Noch keine Modell- oder Bestandsergebnisse.
+bleiben eigene Prüfschritte. 
+
+**Stand 28.12.2026:** [ENT_04A_GL01 Pilotbefund](ENT_04A_GL01_2026-12-28.md).
+Zehn inhaltsreiche Entwicklungsobjekte, 13 Klassen einschließlich Marken.
+GLiNER2 lokal auf Hetzner, Einzelfelder 835 und Kontext 872 Fundstellen.
+Kontext schneller, Qualität gegen ungeprüfte Vorannotation ähnlich. Benannte
+Produkte, Marken und Ereignisse brauchen präzisere Abgrenzung. 166/1.898
+Beschreibungen sind ausdrücklich gekürzt; Ursache offen. Ungekürzte Texte
+für den nächsten Originalexport vormerken, auch für Rang 8.
+2.4a bleibt offen, unabhängige Qualitätsprüfung und HeidelTime-Vergleich ausstehend.
 
 #### 2.5 Neue Identifikationshypothesen gewinnen
 
