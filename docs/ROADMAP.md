@@ -94,7 +94,9 @@ keine zusätzlichen Netcup-/GPU-Läufe.
 
 ### Rang 2 – Entitätserschließung (Personen/Organisationen, Orte, Datierungen)
 
-**Aktuell arbeiten wir an 2.1 auf dem normalen Hetzner-Server.** Die
+**Aktuell beginnt 2.4a auf dem normalen Hetzner-Server.** Für 2.1 und den
+Normdatenabgleich in 2.3 warten wir auf den Originalexport mit den erwarteten
+GND- bzw. GeoNames-IDs. Die
 [Bestandsaufnahme und Pilotbefunde](ENT_PILOT_2026-12-27.md) betreffen
 1.898 Objekte. Der Datierungspilot 2.2 ist bereits ausgewertet. Für die Bestandsbereinigung
 in 2.1–2.3 ist OpenRefine als möglicher Vergleich zu Python vorgesehen. Bei geeigneter
@@ -114,8 +116,8 @@ verschiedenen Zeichenfolgen sind keine verlässliche Akteurszählung.
 Die drei geprüften öffentlichen Objektantworten reichen zur Rekonstruktion
 der Beziehungen nicht aus.
 
-**Nächster Schritt.** Originalexport und Import auf Akteurs-IDs, Rollen,
-Ereignisschlüssel und vorhandene Normdatenverweise prüfen. Parallel ist
+**Nach Erhalt der Stammdaten.** Originalexport und Import auf Akteurs-IDs, Rollen,
+Ereignisschlüssel und vorhandene Normdatenverweise prüfen. Danach ist
 [ENT_03C](ENT_PILOT_2026-12-27.md#ent_03c--kandidatensuche-und-fachliche-prüfung)
 als explorative GND-Suche über den gesamten Pilotbestand vorgesehen.
 Ein Ergebnis ist noch nicht bestätigt. Keine automatische Zusammenführung.
@@ -145,6 +147,21 @@ Den zusätzlichen Ertrag und Fehlzuordnungen je Quelle messen.
 - **2.4a** Alle musealen Objektfelder einschließlich Beschreibung und Kontext.
 - **2.4b** Zusätzlich KI-Felder einschließlich Zwischenfassungen. Jede Erwähnung ihrer Quelle zuordnen.
 - **2.4c** Passagen aus verknüpften Textquellen per RAG, zunächst Website-Texte, später PDFs und Literatur. Bei „Weiterlesen“ den konkreten Objektbezug anhand der Passage prüfen. Thematische Nähe allein genügt nicht.
+
+**ENT_04A – Vorbereitung für 2.4a.** Das [Offline-Skript](../experiments/ent_04a.py)
+liest ausschließlich den musealen ENT_00-Export. Es erfasst je Feld die Anzahl
+nutzbarer Texte und Zeichen, bewahrt Originaltext und Feldbezug und zieht
+reproduzierbar 50 Objekte für eine unabhängige Prüfung. Der erste Vergleich
+sucht in acht beschreibenden Feldern vierstellige Zahlen von 1000 bis 2999
+und prüft, ob sie wörtlich in den drei Datierungsfeldern vorkommen. Zahlen
+können andere Bedeutungen haben und innerhalb eines Datierungsintervalls liegen.
+
+Als Nächstes Personen, Organisationen, Orte, Ereignisse und Zeitangaben
+mit Textstelle und Zeichenpositionen annotieren. GLiNER2 und HeidelTime
+gegen die geprüften Erwähnungen nach Typ und Feld bewerten (Präzision,
+Recall, F1). Zusätzliche belegte Angaben gegenüber strukturierten Feldern
+separat zählen. Ortsnennungen für 2.3 vormerken. Identität und Ereignisrolle
+bleiben eigene Prüfschritte. Noch keine Modell- oder Bestandsergebnisse.
 
 #### 2.5 Neue Identifikationshypothesen gewinnen
 
