@@ -47,3 +47,7 @@ Sebastian begrenzt diesen **separaten** Modellvergleich auf genau drei bereits a
 **Vergleichsgegenstand:** Personen (PER), Orte (LOC) und Organisationen (ORG) sind die gemeinsame Schnittmenge der drei Modelle. MISC bei den beiden XLM-R-Modellen separat protokollieren, nicht pauschal auf beliebige museumsbezogene Klassen abbilden. Keines der drei besitzt eine eigene Zeitklasse; HeidelTime/Python für Zeitangaben bleiben ein separater Pfad. Spätere Auswertung auf identischen Eingaben und gemeinsamen Zeichenpositionen/Typen; auch Vergleich mit der vorläufigen GLiNER2-Referenz auf der gemeinsamen Klassenschnittmenge möglich. Anbieterwerte sind keine nachgewiesene Qualität auf den Museumsdaten.
 
 **Status:** Kandidatenauswahl dokumentiert; kein Download, keine Modellinstallation, kein Training, keine Inferenz und keine Lauf-Freigabe. Die beiden ausgewählten GLiNER-Kandidaten im vorangehenden Abschnitt bleiben davon unverändert.
+
+## ENT_04A_GL03 – Umsetzung des nächsten GLiNER-Vergleichs
+
+[All-in-one-Runner und recherchierte Modellhinweise](../experiments/ent_04a_gl03/README.md): zwei fest gepinnte Checkpoints, identische private TOP10-Quelle (SHA256-Gate), 13 kanonische Klassen, lokaler CPU-Venv, gemeinsame Vergleichsvarianten und modellbezogene Varianten; NER-only. Synthetische Tests 10/10 und Python-/Shell-Syntax geprüft. Noch keine Modellausführung auf Hetzner, keine Produktionsfreigabe. Die BERT/RoBERTa-Kandidaten werden in diesem Lauf nicht ausgeführt.
