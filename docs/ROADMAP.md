@@ -141,8 +141,12 @@ Fundort getrennt prüfen. Historische Ortsgrenzen und Genauigkeit erhalten.
 
 #### 2.4 Bereits erwähnte Entitäten erkennen
 
-GLiNER2 und für Zeitangaben HeidelTime an drei Textgrundlagen getrennt testen.
-Den zusätzlichen Ertrag und Fehlzuordnungen je Quelle messen.
+Vier Methoden auf identischen Textgrundlagen getrennt testen:
+1. Wörterbuch-/Katalogsuche (Aho-Corasick, kuratierte Suchräume, später GND/OpenSearch; keine Identitätsbehauptung aus Texttreffer).
+2. Klassisch trainierte BERT/RoBERTa/Flair-NER mit festem Labelset.
+3. Schema-gesteuerte Zero-Shot-NER (GLiNER-Familie und vergleichbare Encoder).
+4. Generative Extraktion mit LLM/Extractor-SLM (noch offen).
+Für Zeitangaben zusätzlich HeidelTime. Den zusätzlichen Ertrag und Fehlzuordnungen je Quelle messen.
 
 - **2.4a** Alle musealen Objektfelder einschließlich Beschreibung und Kontext.
 - **2.4b** Zusätzlich KI-Felder einschließlich Zwischenfassungen. Jede Erwähnung ihrer Quelle zuordnen.
@@ -170,7 +174,25 @@ Kontext schneller, Qualität gegen ungeprüfte Vorannotation ähnlich. Benannte
 Produkte, Marken und Ereignisse brauchen präzisere Abgrenzung. 166/1.898
 Beschreibungen sind ausdrücklich gekürzt; Ursache offen. Ungekürzte Texte
 für den nächsten Originalexport vormerken, auch für Rang 8.
-2.4a bleibt offen, unabhängige Qualitätsprüfung und HeidelTime-Vergleich ausstehend.
+**Ansatz 3:** GL01–GL05 (inkl. GL25) technische Exploration der sieben
+Zero-Shot-Checkpoints abgeschlossen. [GL05 Gesamtbefund](ENT_04A_GL05_BEFUND_2026-12-28.md);
+GLiNER2 breite Baseline, Multi21 weiterer Vergleichskandidat, Spezialklassen offen.
+
+**Ansatz 2:** [BERT01 Befund](ENT_04A_BERT01_BEFUND_2026-12-28.md):
+vier Modelle, fünf Testarme vollständig (Historic Large FP32/INT8, Flair,
+HMBERT AjMC, SBB). Breite Kernklassen, explorative Vorannotation: Flair Feld
+75.0 F1, SBB 71.7, bester GLiNER2-Arm 75.3; breites LOC-Mapping und
+exakte Grenzen maßgeblich; keine unabhängige Qualitätsvalidierung.
+Flair/SBB als Kernkandidaten, Historic Grenzproblem und INT8 kein CPU-Vorteil,
+AjMC kein Zusatznutzen bei Datum/Werk. Keine naive Union. Technische
+Reparaturen im Befund, finaler Hostcode noch separat zu sichern.
+
+**Nächster Versuch:** DICT01 (Ansatz 1) mit Aho-Corasick auf eingegrenztem
+Namenskatalog, Berliner Straßen/kuratierten Namen, später GND-Index-Aliassen.
+Anschließend LLM01 (Ansatz 4) und HeidelTime im Freitext; größere unabhängige
+Qualitätsprüfung und produktive Einbindung offen. Alle Methoden gelten für
+2.4a/b/c, diese unterscheiden die Informationsquellen, nicht die Methodik.
+2.4a bleibt offen. Kein Produktionsentscheid und keine Datenbankänderungen.
 
 #### 2.5 Neue Identifikationshypothesen gewinnen
 
