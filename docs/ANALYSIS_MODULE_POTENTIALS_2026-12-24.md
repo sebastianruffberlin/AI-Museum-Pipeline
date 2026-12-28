@@ -1,5 +1,5 @@
 # Potenziale zusätzlicher Bild- und Textanalysemodule
-Stand: 27.12.2026 · Ursprüngliche Recherche vom 24.12.; neue fachliche Priorisierung, kein Implementierungsauftrag
+Stand: 28.12.2026 · Ursprüngliche Recherche vom 24.12.; neue fachliche Priorisierung, kein Implementierungsauftrag
 
 ## Verbindliche fachliche Neupriorisierung – 27.12.2026
 
@@ -34,23 +34,25 @@ Iconclass (Nr. 11) bleibt eine optionale, noch zu evaluierende Ergänzung der SA
 
 ### Rang 2: Entitätserschließung und CIDOC-CRM-kompatible Ereignisse
 
-Die bestehende ereignisorientierte CIDOC-CRM-kompatible Wissensstruktur erweitern, nicht durch einen neuen inkompatiblen Graphen ersetzen. Zeitspannen, Akteure (Personen und Organisationen) sowie Orte sind der fachliche Schwerpunkt. Herstellung, Erwerb, Besitz, Aufnahme, Darstellung usw. und die jeweilige Rolle von Beteiligten unterscheiden. Ausgangspunkt sind die vorhandenen Pilotobjekte (1.898 eindeutige Datensätze, ENT_00). [Aktueller ENT-Pilotbefund](ENT_PILOT_2026-12-27.md): 2.2 Forschungsphase abgeschlossen; 2.1 als nächstes, CPU-Orchestrator-Instanz ohne Netcup-/GPU-Inferenz.
+Die bestehende ereignisorientierte CIDOC-CRM-kompatible Wissensstruktur erweitern, nicht durch einen neuen inkompatiblen Graphen ersetzen. Zeitspannen, Akteure (Personen und Organisationen) sowie Orte sind der fachliche Schwerpunkt. Herstellung, Erwerb, Besitz, Aufnahme, Darstellung usw. und die jeweilige Rolle von Beteiligten unterscheiden. Ausgangspunkt sind die vorhandenen Pilotobjekte (1.898 eindeutige Datensätze, ENT_00). [Aktueller ENT-Pilotbefund](ENT_PILOT_2026-12-27.md): Der strukturierte Datierungspilot 2.2 ist abgeschlossen. 2.1 läuft auf dem normalen Hetzner-Server. ENT_03A/B zeigen 251 Fälle mit unterschiedlichen Feldlängen und offene Fragen zur Herkunft der Akteursbezüge. Originalexport und Import prüfen. ENT_03C ist als Kandidatensuche vorgesehen.
 
-**Bestandsbereinigung:**
-1. **Akteure harmonisieren:** Namensvarianten, Dubletten, falsche bzw. widersprüchliche GND-Zuordnungen erkennen; Entity Resolution/Reconciliation und Linking auf fachlich passende Normdaten, vorhandene Beziehungen zu Ereignissen und Objekten vollständig erhalten. OpenRefine, optional LLM-gestützte Prüfung, vorhandene GND-Referenzen als Evidenz statt als Wahrheit; Zusammenführung nur nach Prüfung. Nr. 22 liefert methodische Ansätze (z. B. Splink); eigentliche Objektdubletten bleiben ein verwandter, nicht separat priorisierter Fall.
-2. **Datierungen harmonisieren:** vorhandene freie und normierte Werte einschließlich exakter Tage, Jahresintervalle, Jahrhunderte, Jahrtausende und unscharfer Angaben normalisieren; Original, Granularität, Unsicherheit und Ereignisbezug bewahren. Keine Scheingenauigkeit oder Normdatenpflicht. ENT_01A/B: deterministische Python-Regeln primär (692/692 nichtleere Slots der 622 unterschiedlichen Rohwerte im Pilot nach Monatsregel, 1.232/1.244 Jahresgrenzen gleich, übrige 12 vereinbar); HeidelTime in strukturierter Pilotkonfiguration kein zusätzlicher Auflösungserfolg, separat für Fließtexte in Use Case 4 vorsehen. Keine automatische Verengung; unabhängige Validierung und produktive Implementierung offen.
-3. **Orte harmonisieren:** Namensvarianten und Dubletten erkennen, GeoNames/GND abgleichen, vorhandene Ortsangaben ggf. anhand belegter anderer Felder präzisieren; Koordinaten und historische räumliche Genauigkeit beachten. Aufnahme-, dargestellten, Herstellungs- und andere Orte nicht gleichsetzen. OpenRefine als möglicher Bestandsbereinigungspfad.
+**Bestandsbereinigung**
 
-**Erkennung und Gewinnung zusätzlichen Wissens:**
-4. **Named Entity Recognition in bestehenden Textquellen** (Nr. 17, GLiNER2 und Alternativen; HeidelTime als gesonderter Kandidat für Zeitangaben in Fließtexten):
-   - **4a:** ausschließlich vom Museum erfasste Objekt-Metadaten als strukturierter Gesamtkontext (z. B. JSON).
-   - **4b:** erweiterter Gesamtkontext aus Museums- und KI-generierten Objekt-Metadaten, Herkunft strikt getrennt.
-   - **4c:** verknüpfte weiterführende Text-/RAG-Quellen, zunächst vorhandene Website-Texte, später auch digital vorliegende Texte, PDFs und weitere Literatur. Die bestehende Text-Objekt-Verknüpfung in Sammlung Online KI (Branch `weiterlesen-v104`, PostgreSQL `docs.v_weiterlesen`, `docs.v_text_gnd`) ist Ausgangspunkt, bisher vorrangig thematisches Weiterlesen; keine automatische Übertragung aller Aussagen eines thematisch zugeordneten Artikels auf das Objekt. Quelltext, Feld/Passage, Evidenz, Entitätstyp, Zuordnung und Review getrennt halten.
-5. **KI-gestützte Entitätsidentifikation und Hypothesengenerierung:** neues, nicht bereits in den Metadaten enthaltenes Wissen als überprüfbare Hypothese ableiten.
-   - **5a:** multimodales Reasoning und ggf. externe Recherche/Quellenabgleich.
-   - **5b:** spezialisierte Modelle, z. B. visuelle Datierung (Nr. 9, Blind Dates als Kandidat), Ortserkennung (Nr. 8; eigener spezialisierter Anschlussversuch auf Rang 3).
-   - **5c:** sammlungsinterner Abgleich mit belegten Vergleichsobjekten, einschließlich geometrischer Bildwiedererkennung aus Rang 1.
-6. **Ereignis-, Rollen- und Beziehungserkennung:** erkannte Entitäten und Zeitspannen logisch zu den jeweiligen CIDOC-CRM-Ereignissen und Rollen verknüpfen, Konflikte prüfen, Belege und Unsicherheit erhalten. Bereits bei 1–5 erkennbare Beziehungen als Rohbefunde miterfassen; Rückkopplungen zur Disambiguierung zulassen. Fachlich eigenständig, technisch keine strikt lineare Einmal-Pipeline.
+- **2.1 Akteure harmonisieren:** Namensvarianten, Dubletten, falsche bzw. widersprüchliche GND-Zuordnungen erkennen; Entity Resolution/Reconciliation und Linking auf fachlich passende Normdaten, vorhandene Beziehungen zu Ereignissen und Objekten vollständig erhalten. OpenRefine, optional LLM-gestützte Prüfung, vorhandene GND-Referenzen als Evidenz statt als Wahrheit; Zusammenführung nur nach Prüfung. Nr. 22 liefert methodische Ansätze (z. B. Splink); eigentliche Objektdubletten bleiben ein verwandter, nicht separat priorisierter Fall.
+- **2.2 Datierungen harmonisieren:** vorhandene freie und normierte Werte einschließlich exakter Tage, Jahresintervalle, Jahrhunderte, Jahrtausende und unscharfer Angaben normalisieren; Original, Granularität, Unsicherheit und Ereignisbezug bewahren. Keine Scheingenauigkeit oder Normdatenpflicht. ENT_01A/B: deterministische Python-Regeln primär (692/692 nichtleere Slots der 622 unterschiedlichen Rohwerte im Pilot nach Monatsregel, 1.232/1.244 Jahresgrenzen gleich, übrige 12 vereinbar); HeidelTime in strukturierter Pilotkonfiguration kein zusätzlicher Auflösungserfolg, separat für Fließtexte in Use Case 2.4 vorsehen. Keine automatische Verengung; unabhängige Validierung und produktive Implementierung offen.
+- **2.3 Orte harmonisieren:** Namensvarianten und Dubletten erkennen, GeoNames/GND abgleichen, vorhandene Ortsangaben ggf. anhand belegter anderer Felder präzisieren; Koordinaten und historische räumliche Genauigkeit beachten. Aufnahme-, dargestellten, Herstellungs- und andere Orte nicht gleichsetzen. OpenRefine als möglicher Bestandsbereinigungspfad.
+
+**Erkennung und Gewinnung zusätzlichen Wissens**
+
+- **2.4 Named Entity Recognition in bestehenden Textquellen** (Nr. 17, GLiNER2 und Alternativen; HeidelTime als gesonderter Kandidat für Zeitangaben in Fließtexten):
+   - **2.4a** ausschließlich vom Museum erfasste Objekt-Metadaten als strukturierter Gesamtkontext (z. B. JSON).
+   - **2.4b** erweiterter Gesamtkontext aus Museums- und KI-generierten Objekt-Metadaten, Herkunft strikt getrennt.
+   - **2.4c** verknüpfte weiterführende Text-/RAG-Quellen, zunächst vorhandene Website-Texte, später auch digital vorliegende Texte, PDFs und weitere Literatur. Die bestehende Text-Objekt-Verknüpfung in Sammlung Online KI (Branch `weiterlesen-v104`, PostgreSQL `docs.v_weiterlesen`, `docs.v_text_gnd`) ist Ausgangspunkt, bisher vorrangig thematisches Weiterlesen; keine automatische Übertragung aller Aussagen eines thematisch zugeordneten Artikels auf das Objekt. Quelltext, Feld/Passage, Evidenz, Entitätstyp, Zuordnung und Review getrennt halten.
+- **2.5 KI-gestützte Entitätsidentifikation und Hypothesengenerierung:** neues, nicht bereits in den Metadaten enthaltenes Wissen als überprüfbare Hypothese ableiten.
+   - **2.5a** multimodales Reasoning und ggf. externe Recherche/Quellenabgleich.
+   - **2.5b** spezialisierte Modelle, z. B. visuelle Datierung (Nr. 9, Blind Dates als Kandidat), Ortserkennung (Nr. 8; eigener spezialisierter Anschlussversuch auf Rang 3).
+   - **2.5c** sammlungsinterner Abgleich mit belegten Vergleichsobjekten, einschließlich geometrischer Bildwiedererkennung aus Rang 1.
+- **2.6 Ereignis-, Rollen- und Beziehungserkennung:** erkannte Entitäten und Zeitspannen logisch zu den jeweiligen CIDOC-CRM-Ereignissen und Rollen verknüpfen, Konflikte prüfen, Belege und Unsicherheit erhalten. Bereits bei 2.1–2.5 erkennbare Beziehungen als Rohbefunde miterfassen; Rückkopplungen zur Disambiguierung zulassen. Fachlich eigenständig, technisch keine strikt lineare Einmal-Pipeline.
 
 Alle Schritte getrennt evaluieren; Normdaten-Match, Namensähnlichkeit, räumliche Nähe oder KI-Hypothese sind nicht automatisch historische Identität. Keine automatische Überschreibung, Zusammenführung oder produktive Graphänderung. Erst nach fachlicher Review freigeben. Modellkandidaten sind keine bestätigten Lösungen.
 
