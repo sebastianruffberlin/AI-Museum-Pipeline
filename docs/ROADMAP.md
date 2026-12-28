@@ -187,8 +187,8 @@ Flair/SBB als Kernkandidaten, Historic Grenzproblem und INT8 kein CPU-Vorteil,
 AjMC kein Zusatznutzen bei Datum/Werk. Keine naive Union. Technische
 Reparaturen im Befund, finaler Hostcode noch separat zu sichern.
 
-**Nächster Versuch:** [DICT01 (Ansatz 1)](ENT_04A_DICT01_PLAN_2026-12-28.md) – AIO bereit, Hostlauf offen. Fünf begrenzte Kataloge (lokaler Holdout, Berliner Straßen, GND-Personen und -Organisationen mit Berlin-Bezug, GND-Orte), drei Suchvarianten mit Originaltext-Offsets; keine Identitätsentscheidung.
-Anschließend LLM01 (Ansatz 4) und HeidelTime im Freitext; größere unabhängige
+**Ansatz 1:** [DICT01 Befund](ENT_04A_DICT01_BEFUND_2026-12-28.md) – fünf Kataloge/15 Arme technisch vollständig. Kuratierte Straßensuche und Namen als Kandidatenpfad vielversprechend; ungefilterte globale Orts-/Organisationsaliassen mit deutlichen Fehlfunden. Historische Straßenaliasse und Kontextprüfung als Folgeoption; kein Produktionsentscheid.
+**Nächster Versuch:** LLM01 (Ansatz 4); HeidelTime im Freitext sowie größere unabhängige
 Qualitätsprüfung und produktive Einbindung offen. Alle Methoden gelten für
 2.4a/b/c, diese unterscheiden die Informationsquellen, nicht die Methodik.
 2.4a bleibt offen. Kein Produktionsentscheid und keine Datenbankänderungen.
