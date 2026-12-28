@@ -32,3 +32,18 @@ Sebastian begrenzt den nächsten Modellvergleich auf **höchstens zwei zusätzli
 **Fragestellung:** GLiNER2 bleibt die vorläufige Referenz aus GL02; GLiNER2.5 ist bereits als Vergleich vorhanden. Können die beiden neuen Kandidaten die NER-Kernklassen besser erkennen, und wie lassen sich die schwierigeren Klassen abdecken? Ein späterer Test soll auf denselben eingefrorenen Eingaben und vergleichbaren Typ-IDs/Spans aufsetzen. Die bisher beste Konfiguration (kurze englische Labels auf deutschsprachigem, zusammengeführtem und fensterbasiert verarbeitetem Text) dient als Ausgangspunkt; modellspezifische Schwellen transparent festhalten. Die ungeprüfte Vorannotation bleibt ein Vergleichsmaßstab, kein Goldstandard.
 
 Dies ist ausschließlich eine **Auswahl- und Dokumentationsentscheidung**. Keine Modellinstallation, kein Download, keine Inferenz und keine Freigabe weiterer Rechenressourcen.
+
+
+## Entscheidung vom 28.12.2026 – BERT/RoBERTa-Weg (klassisch trainierte NER-Modelle)
+
+Sebastian begrenzt diesen **separaten** Modellvergleich auf genau drei bereits auf feste NER-Klassen feintrainierte BERT/RoBERTa-Encoder. Keine GLiNER- oder sonstigen Open-Type-/Zero-Shot-Modelle, keine untrainierten Basis-Encoder.
+
+| Ausgewählter Checkpoint | Architektur und feste Klassen | Begründung und Evidenz |
+| --- | --- | --- |
+| [SBB/sbb_ner](https://huggingface.co/SBB/sbb_ner) | Multilinguales BERT-Base; PER, LOC, ORG | Fachlich naheliegende Referenz der Staatsbibliothek zu Berlin (QURATOR, [KONVENS 2019](https://konvens.org/proceedings/2019/papers/KONVENS2019_paper_4.pdf)); Anpassung an historische deutschsprachige OCR-Texte und Training mit historischen und gegenwärtigen deutschen NER-Daten. Apache-2.0. |
+| [13fragments/ner-german-historic-large](https://huggingface.co/13fragments/ner-german-historic-large) | XLM-RoBERTa-Large (ca. 560M); PER, LOC, ORG, MISC | Bevorzugter Kandidat für historische Texte. Laut Anbieter auf denselben historischen Testdaten (SoNAR, HisGermaNER, Europeana) Entity-F1 78,6 % gegenüber 68,0 % bei Flair; auf GermEval 2014 90,7 % gegenüber 88,2 %. Jeweils gemeinsames PER/LOC/ORG-Schema, Anbieterbefunde; historische Tests beschränken sich auf Zeitungen. CC BY-SA 4.0, lokale ONNX-CPU-Inferenz möglich. [Evaluationsdetails](https://huggingface.co/13fragments/ner-german-historic-large/blob/main/eval/RESULTS.md). |
+| [flair/ner-german-large](https://huggingface.co/flair/ner-german-large) | XLM-RoBERTa-Large, dokumentweiter FLERT-Kontext; PER, LOC, ORG, MISC | Etablierte Referenz für gegenwärtiges Deutsch, [FLERT (2020)](https://arxiv.org/abs/2011.06993). Modellkarte berichtet 92,31 % F1 auf dem revidierten deutschen CoNLL-03-Benchmark; nicht direkt mit den anderen Benchmarkwerten vergleichbar. |
+
+**Vergleichsgegenstand:** Personen (PER), Orte (LOC) und Organisationen (ORG) sind die gemeinsame Schnittmenge der drei Modelle. MISC bei den beiden XLM-R-Modellen separat protokollieren, nicht pauschal auf beliebige museumsbezogene Klassen abbilden. Keines der drei besitzt eine eigene Zeitklasse; HeidelTime/Python für Zeitangaben bleiben ein separater Pfad. Spätere Auswertung auf identischen Eingaben und gemeinsamen Zeichenpositionen/Typen; auch Vergleich mit der vorläufigen GLiNER2-Referenz auf der gemeinsamen Klassenschnittmenge möglich. Anbieterwerte sind keine nachgewiesene Qualität auf den Museumsdaten.
+
+**Status:** Kandidatenauswahl dokumentiert; kein Download, keine Modellinstallation, kein Training, keine Inferenz und keine Lauf-Freigabe. Die beiden ausgewählten GLiNER-Kandidaten im vorangehenden Abschnitt bleiben davon unverändert.
