@@ -16,3 +16,19 @@ GL01 ist ein technischer Entwicklungsversuch, kein abschließender Modellverglei
 [GL02 Runner](../experiments/ent_04a_gl02.py), same revision und zehn unveränderte Objekte. A/B Eingaben unverändert, Schwelle 0,3, überlappende Spans; drei über dieselben Typ-IDs vergleichbare Schemata: kurze deutsche Labels plus deutsche Beschreibungen, kurze englische Labels, englische Labels plus englische Beschreibungen. Gegen GL01 kurze deutsche Labels vergleichen. Optional englische Beschreibungen mit kleinerem Kontextfenster, getrennt ausweisen. Keine objektspezifischen Beispiele in den Typdefinitionen. Danach optional v2.5 unter identischem Schema. Nur ein CPU-Thread, bereits vorhandene virtuelle Umgebung und Cache für v2. Verfügbare Festplatte für zusätzliche v2.5-Gewichte vor Download prüfen. Weitere Modelle erst nach GL02-Analyse und Speicherprüfung.
 
 Vor Modellentscheidung menschlich geprüfte Referenz auf unabhängiger Stichprobe; gemeinsamer Span-/Typ-Vergleich, zusätzlich korrekte neue Entitäten gegenüber vorhandenen strukturierten Angaben, Fehler nach Typ, Laufzeit und Kosten pro Objekt. GL02 ist implementiert und Mapping synthetisch und am eingefrorenen Eingabeformat getestet, tatsächliche Inferenz ausstehend.
+
+
+## Entscheidung vom 28.12.2026 – weitere GLiNER-Kandidaten nach GL02
+
+Sebastian begrenzt den nächsten Modellvergleich auf **höchstens zwei zusätzliche Modelle der GLiNER-Familie**, möglichst derselben Technologiegeneration (2026) wie die bereits geprüften Modelle. Die Klassen müssen zur Inferenzzeit frei vorgebbar sein. Andere Zero-Shot-Architekturen sind nicht Teil dieses Vergleichs.
+
+**Ausgewählt, noch nicht auf den Museumsdaten geprüft:**
+
+1. [VAGOsolutions/SauerkrautLM-GLiNEREL-314m](https://huggingface.co/VAGOsolutions/SauerkrautLM-GLiNEREL-314m) – mehrsprachiges GLiNER-basiertes Modell (314M), unterstützt Deutsch und frei definierbare Entitätsklassen. Die Modellkarte dokumentiert deutsche NER-Benchmarks (RED^FM, MobIE) und Vergleiche mit GLiNER2.5. Anbieterbefunde sind keine unabhängige Bestätigung für die Museumsdaten. Die zusätzliche Relationsextraktion ist für einen späteren Arbeitsschritt interessant, aber nicht Gegenstand der nächsten NER-Prüfung.
+2. [knowledgator/gliner-relex-multi-v1.0](https://huggingface.co/knowledgator/gliner-relex-multi-v1.0) – mehrsprachige GLiNER-Relex-Variante (ca. 0,3B), frei vorgebbare Entitätstypen, optionale Typbeschreibungen und reiner NER-Modus ohne Relationsextraktion. Die [GLiNER-Relex-Arbeit](https://arxiv.org/abs/2605.10108) stammt aus Mai 2026 und belegt die Architektur; ein Qualitätsvorteil speziell bei deutscher NER oder auf den Museumsdaten ist nicht nachgewiesen.
+
+**Abgrenzung:** Die oben aufgeführten SauerkrautLM-LFM2.5-GLiNER-, älteren SauerkrautLM-GLiNER- und GLiNER-X-large-Kandidaten bleiben als historische Vorauswahl dokumentiert, sind aber für diesen nächsten Vergleich zurückgestellt. Otter wird nicht in den GLiNER-Familienvergleich aufgenommen. SBB/sbb_ner gehört als klassisch feintrainierter BERT-NER-Encoder mit festen Klassen (PER/LOC/ORG) in einen gesonderten BERT/RoBERTa-Modellvergleich.
+
+**Fragestellung:** GLiNER2 bleibt die vorläufige Referenz aus GL02; GLiNER2.5 ist bereits als Vergleich vorhanden. Können die beiden neuen Kandidaten die NER-Kernklassen besser erkennen, und wie lassen sich die schwierigeren Klassen abdecken? Ein späterer Test soll auf denselben eingefrorenen Eingaben und vergleichbaren Typ-IDs/Spans aufsetzen. Die bisher beste Konfiguration (kurze englische Labels auf deutschsprachigem, zusammengeführtem und fensterbasiert verarbeitetem Text) dient als Ausgangspunkt; modellspezifische Schwellen transparent festhalten. Die ungeprüfte Vorannotation bleibt ein Vergleichsmaßstab, kein Goldstandard.
+
+Dies ist ausschließlich eine **Auswahl- und Dokumentationsentscheidung**. Keine Modellinstallation, kein Download, keine Inferenz und keine Freigabe weiterer Rechenressourcen.
