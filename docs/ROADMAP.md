@@ -188,7 +188,7 @@ AjMC kein Zusatznutzen bei Datum/Werk. Keine naive Union. Technische
 Reparaturen im Befund, finaler Hostcode noch separat zu sichern.
 
 **Ansatz 1:** [DICT01 Befund](ENT_04A_DICT01_BEFUND_2026-12-28.md) – fünf Kataloge/15 Arme technisch vollständig. Kuratierte Straßensuche und Namen als Kandidatenpfad vielversprechend; ungefilterte globale Orts-/Organisationsaliassen mit deutlichen Fehlfunden. Historische Straßenaliasse und Kontextprüfung als Folgeoption; kein Produktionsentscheid.
-**Nächster Versuch:** LLM01 (Ansatz 4); HeidelTime im Freitext sowie größere unabhängige
+**Nächster Versuch:** [LLM01 (Ansatz 4)](ENT_04A_LLM01_PLAN_2026-12-29.md) – AIO bereit, Hostlauf auf Netcup EPYC offen (NuExtract3, Gemma4 12B, Qwen3.5 9B; drei Eingabemethoden, zwingendes JSON-Schema und Quellenprüfung); HeidelTime im Freitext sowie größere unabhängige
 Qualitätsprüfung und produktive Einbindung offen. Alle Methoden gelten für
 2.4a/b/c, diese unterscheiden die Informationsquellen, nicht die Methodik.
 2.4a bleibt offen. Kein Produktionsentscheid und keine Datenbankänderungen.
