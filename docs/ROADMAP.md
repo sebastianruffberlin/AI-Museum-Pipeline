@@ -94,7 +94,7 @@ keine zusätzlichen Netcup-/GPU-Läufe.
 
 ### Rang 2 – Entitätserschließung (Personen/Organisationen, Orte, Datierungen)
 
-**Aktuell 2.4a: drei Methodenfamilien technisch exploriert, LLM01 auf Netcup gestartet; unabhängige Qualitätsprüfung offen.** [Konsolidierter Status und Reviewauftrag 29.12.](ENT_04A_STATUS_REVIEW_2026-12-29.md) Für 2.1 und den
+**Aktuell 2.4a: vier Methodenfamilien technisch exploriert; LLM01 Gemma/Qwen abgeschlossen, NuExtract R2 vorbereitet; unabhängige Qualitätsprüfung offen.** [Konsolidierter Status und Reviewauftrag 29.12.](ENT_04A_STATUS_REVIEW_2026-12-29.md) Für 2.1 und den
 Normdatenabgleich in 2.3 warten wir auf den Originalexport mit den erwarteten
 GND- bzw. GeoNames-IDs. Die
 [Bestandsaufnahme und Pilotbefunde](ENT_PILOT_2026-12-27.md) betreffen
@@ -145,7 +145,7 @@ Vier Methoden auf identischen Textgrundlagen getrennt testen:
 1. Wörterbuch-/Katalogsuche (Aho-Corasick vor OpenSearch; sowohl kuratierte Suchräume als auch **vollständige vier lokale GND-Indizes** in DICT02, ohne Berlin-Vorfilter. OpenSearch erst für gefundene Kandidaten; keine Identitätsbehauptung aus Texttreffer).
 2. Klassisch trainierte BERT/RoBERTa/Flair-NER mit festem Labelset.
 3. Schema-gesteuerte Zero-Shot-NER (GLiNER-Familie und vergleichbare Encoder).
-4. Generative Extraktion mit LLM/Extractor-SLM (LLM01 läuft, Ergebnis offen).
+4. Generative Extraktion mit LLM/Extractor-SLM (LLM01 R1 Gemma/Qwen ausgewertet, NuExtract R2 ausstehend).
 Für Zeitangaben zusätzlich HeidelTime. Den zusätzlichen Ertrag und Fehlzuordnungen je Quelle messen.
 
 - **2.4a** Alle musealen Objektfelder einschließlich Beschreibung und Kontext.
@@ -191,7 +191,7 @@ Reparaturen im Befund, finaler Hostcode noch separat zu sichern.
 
 **DICT02 (Entscheid 29.12.):** [Vollständiger GND-Baum vor OpenSearch](ENT_04A_DICT02_PLAN_2026-12-29.md). Personen, Organisationen, Orte und Sachbegriffe vollständig und getrennt, einschließlich Aliasnamen; Sachbegriffe separat vom NER bewerten. Teilautomaten auf Hetzner, keine vorzeitige geografische oder lexikalische Einschränkung, Kandidatennachschlag erst nach Scan. Lokal getestet, Serverlauf offen.
 
-**Ansatz 4:** [LLM01](ENT_04A_LLM01_PLAN_2026-12-29.md) – Netcup EPYC gestartet. NuExtract3 vor Inferenz am nativen Render-Gate gescheitert; separater Reparaturarm vorgesehen, nicht gestartet. Gemma4 12B Schema- und Smoke-Test bestanden, erste Feldaufrufe OK; Qwen3.5 9B noch nicht bestätigt. Drei Eingabemethoden, zwingendes JSON-Schema und Quellenprüfung. [Gesamtstatus und unabhängiger Reviewauftrag](ENT_04A_STATUS_REVIEW_2026-12-29.md). [Gemini-Gesamtreview vom 29.12.](ENT_04A_GEMINI_GESAMTREVIEW_2026-12-29.md) in zwei Runden eingeholt und kritisch eingeordnet: schmaler Architekturvergleich A/B/C, unabhängige annotierte Stichprobe, keine weiteren Modellrunden ohne Lücke. [Aktualisierte externe Gemini-Zweitmeinung und kritische Synthese](ENT_04A_GEMINI_UPDATE_METHODIK_2026-12-29.md): Herstellervergleich GLiNER2/2.5 geprüft, gezielte Folgeoptimierungen (GL-Klassengruppen, DICT historische Aliasse, BERT native Grenzen, LLM-Ökonomie), danach COMP01/FUSE01/CASC01; DIST01 optional. Kennzahlen und Aufwandshypothesen nicht als Abnahmegates übernommen. Keine Freigabe; HeidelTime im Freitext sowie größere unabhängige
+**Ansatz 4:** [LLM01](ENT_04A_LLM01_PLAN_2026-12-29.md) – [R1 Befund](ENT_04A_LLM01_BEFUND_2026-12-29.md): Gemma und Qwen je 240 Calls erfasst; Gemma Feld 69,93% Referenz-F1, Qwen 62,36%; Objektkontext und Klassengruppen deutlich schwächer, fehlerhafte Feldzuordnung dominiert. Qwen zwei Trunkierungen. NuExtract3 vor Inferenz am nativen Render-Gate gescheitert; [R2 isolierte Reparatur](ENT_04A_NUEXTRACT_R2_REPAIR_2026-12-29.md) lokal getestet, Hostlauf offen. Kein Produktionsentscheid. Drei Eingabemethoden, zwingendes JSON-Schema und Quellenprüfung. [Gesamtstatus und unabhängiger Reviewauftrag](ENT_04A_STATUS_REVIEW_2026-12-29.md). [Gemini-Gesamtreview vom 29.12.](ENT_04A_GEMINI_GESAMTREVIEW_2026-12-29.md) in zwei Runden eingeholt und kritisch eingeordnet: schmaler Architekturvergleich A/B/C, unabhängige annotierte Stichprobe, keine weiteren Modellrunden ohne Lücke. [Aktualisierte externe Gemini-Zweitmeinung und kritische Synthese](ENT_04A_GEMINI_UPDATE_METHODIK_2026-12-29.md): Herstellervergleich GLiNER2/2.5 geprüft, gezielte Folgeoptimierungen (GL-Klassengruppen, DICT historische Aliasse, BERT native Grenzen, LLM-Ökonomie), danach COMP01/FUSE01/CASC01; DIST01 optional. Kennzahlen und Aufwandshypothesen nicht als Abnahmegates übernommen. Keine Freigabe; HeidelTime im Freitext sowie größere unabhängige
 Qualitätsprüfung und produktive Einbindung offen. Alle Methoden gelten für
 2.4a/b/c, diese unterscheiden die Informationsquellen, nicht die Methodik.
 2.4a bleibt offen. Kein Produktionsentscheid und keine Datenbankänderungen.
