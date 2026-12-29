@@ -142,7 +142,7 @@ Fundort getrennt prüfen. Historische Ortsgrenzen und Genauigkeit erhalten.
 #### 2.4 Bereits erwähnte Entitäten erkennen
 
 Vier Methoden auf identischen Textgrundlagen getrennt testen:
-1. Wörterbuch-/Katalogsuche (Aho-Corasick, kuratierte Suchräume, später GND/OpenSearch; keine Identitätsbehauptung aus Texttreffer).
+1. Wörterbuch-/Katalogsuche (Aho-Corasick vor OpenSearch; sowohl kuratierte Suchräume als auch **vollständige vier lokale GND-Indizes** in DICT02, ohne Berlin-Vorfilter. OpenSearch erst für gefundene Kandidaten; keine Identitätsbehauptung aus Texttreffer).
 2. Klassisch trainierte BERT/RoBERTa/Flair-NER mit festem Labelset.
 3. Schema-gesteuerte Zero-Shot-NER (GLiNER-Familie und vergleichbare Encoder).
 4. Generative Extraktion mit LLM/Extractor-SLM (LLM01 läuft, Ergebnis offen).
@@ -188,6 +188,9 @@ AjMC kein Zusatznutzen bei Datum/Werk. Keine naive Union. Technische
 Reparaturen im Befund, finaler Hostcode noch separat zu sichern.
 
 **Ansatz 1:** [DICT01 Befund](ENT_04A_DICT01_BEFUND_2026-12-28.md) – fünf Kataloge/15 Arme technisch vollständig. Kuratierte Straßensuche und Namen als Kandidatenpfad vielversprechend; ungefilterte globale Orts-/Organisationsaliassen mit deutlichen Fehlfunden. Historische Straßenaliasse und Kontextprüfung als Folgeoption; kein Produktionsentscheid.
+
+**DICT02 (Entscheid 29.12.):** [Vollständiger GND-Baum vor OpenSearch](ENT_04A_DICT02_PLAN_2026-12-29.md). Personen, Organisationen, Orte und Sachbegriffe vollständig und getrennt, einschließlich Aliasnamen; Sachbegriffe separat vom NER bewerten. Teilautomaten auf Hetzner, keine vorzeitige geografische oder lexikalische Einschränkung, Kandidatennachschlag erst nach Scan. Lokal getestet, Serverlauf offen.
+
 **Ansatz 4:** [LLM01](ENT_04A_LLM01_PLAN_2026-12-29.md) – Netcup EPYC gestartet. NuExtract3 vor Inferenz am nativen Render-Gate gescheitert; separater Reparaturarm vorgesehen, nicht gestartet. Gemma4 12B Schema- und Smoke-Test bestanden, erste Feldaufrufe OK; Qwen3.5 9B noch nicht bestätigt. Drei Eingabemethoden, zwingendes JSON-Schema und Quellenprüfung. [Gesamtstatus und unabhängiger Reviewauftrag](ENT_04A_STATUS_REVIEW_2026-12-29.md). [Gemini-Gesamtreview vom 29.12.](ENT_04A_GEMINI_GESAMTREVIEW_2026-12-29.md) in zwei Runden eingeholt und kritisch eingeordnet: schmaler Architekturvergleich A/B/C, unabhängige annotierte Stichprobe, keine weiteren Modellrunden ohne Lücke. [Aktualisierte externe Gemini-Zweitmeinung und kritische Synthese](ENT_04A_GEMINI_UPDATE_METHODIK_2026-12-29.md): Herstellervergleich GLiNER2/2.5 geprüft, gezielte Folgeoptimierungen (GL-Klassengruppen, DICT historische Aliasse, BERT native Grenzen, LLM-Ökonomie), danach COMP01/FUSE01/CASC01; DIST01 optional. Kennzahlen und Aufwandshypothesen nicht als Abnahmegates übernommen. Keine Freigabe; HeidelTime im Freitext sowie größere unabhängige
 Qualitätsprüfung und produktive Einbindung offen. Alle Methoden gelten für
 2.4a/b/c, diese unterscheiden die Informationsquellen, nicht die Methodik.
