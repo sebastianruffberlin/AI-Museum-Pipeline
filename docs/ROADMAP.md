@@ -94,7 +94,7 @@ keine zusätzlichen Netcup-/GPU-Läufe.
 
 ### Rang 2 – Entitätserschließung (Personen/Organisationen, Orte, Datierungen)
 
-**Aktuell beginnt 2.4a auf dem normalen Hetzner-Server.** Für 2.1 und den
+**Aktuell 2.4a: drei Methodenfamilien technisch exploriert, LLM01 auf Netcup gestartet; unabhängige Qualitätsprüfung offen.** [Konsolidierter Status und Reviewauftrag 29.12.](ENT_04A_STATUS_REVIEW_2026-12-29.md) Für 2.1 und den
 Normdatenabgleich in 2.3 warten wir auf den Originalexport mit den erwarteten
 GND- bzw. GeoNames-IDs. Die
 [Bestandsaufnahme und Pilotbefunde](ENT_PILOT_2026-12-27.md) betreffen
@@ -145,7 +145,7 @@ Vier Methoden auf identischen Textgrundlagen getrennt testen:
 1. Wörterbuch-/Katalogsuche (Aho-Corasick, kuratierte Suchräume, später GND/OpenSearch; keine Identitätsbehauptung aus Texttreffer).
 2. Klassisch trainierte BERT/RoBERTa/Flair-NER mit festem Labelset.
 3. Schema-gesteuerte Zero-Shot-NER (GLiNER-Familie und vergleichbare Encoder).
-4. Generative Extraktion mit LLM/Extractor-SLM (noch offen).
+4. Generative Extraktion mit LLM/Extractor-SLM (LLM01 läuft, Ergebnis offen).
 Für Zeitangaben zusätzlich HeidelTime. Den zusätzlichen Ertrag und Fehlzuordnungen je Quelle messen.
 
 - **2.4a** Alle musealen Objektfelder einschließlich Beschreibung und Kontext.
@@ -188,7 +188,7 @@ AjMC kein Zusatznutzen bei Datum/Werk. Keine naive Union. Technische
 Reparaturen im Befund, finaler Hostcode noch separat zu sichern.
 
 **Ansatz 1:** [DICT01 Befund](ENT_04A_DICT01_BEFUND_2026-12-28.md) – fünf Kataloge/15 Arme technisch vollständig. Kuratierte Straßensuche und Namen als Kandidatenpfad vielversprechend; ungefilterte globale Orts-/Organisationsaliassen mit deutlichen Fehlfunden. Historische Straßenaliasse und Kontextprüfung als Folgeoption; kein Produktionsentscheid.
-**Nächster Versuch:** [LLM01 (Ansatz 4)](ENT_04A_LLM01_PLAN_2026-12-29.md) – AIO bereit, Hostlauf auf Netcup EPYC offen (NuExtract3, Gemma4 12B, Qwen3.5 9B; drei Eingabemethoden, zwingendes JSON-Schema und Quellenprüfung); HeidelTime im Freitext sowie größere unabhängige
+**Ansatz 4:** [LLM01](ENT_04A_LLM01_PLAN_2026-12-29.md) – Netcup EPYC gestartet. NuExtract3 vor Inferenz am nativen Render-Gate gescheitert; separater Reparaturarm vorgesehen, nicht gestartet. Gemma4 12B Schema- und Smoke-Test bestanden, erste Feldaufrufe OK; Qwen3.5 9B noch nicht bestätigt. Drei Eingabemethoden, zwingendes JSON-Schema und Quellenprüfung. [Gesamtstatus und unabhängiger Reviewauftrag](ENT_04A_STATUS_REVIEW_2026-12-29.md); HeidelTime im Freitext sowie größere unabhängige
 Qualitätsprüfung und produktive Einbindung offen. Alle Methoden gelten für
 2.4a/b/c, diese unterscheiden die Informationsquellen, nicht die Methodik.
 2.4a bleibt offen. Kein Produktionsentscheid und keine Datenbankänderungen.
