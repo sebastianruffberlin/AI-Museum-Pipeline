@@ -1,5 +1,8 @@
 # ENT_04A – konsolidierter Status und Entscheidungsreview, 29.12.2026
 
+**Fortschreibung 29.12. nach Ergebnisarchiv:** [LLM01 R1 Befund](ENT_04A_LLM01_BEFUND_2026-12-29.md): Gemma/Qwen je 240 Calls erfasst; Einzelfeld klar vor Kontext/Klassengruppen; NuExtract ohne Qualitätsresultat, [R2 Reparatur](ENT_04A_NUEXTRACT_R2_REPAIR_2026-12-29.md) lokal getestet, Hostlauf offen. [DICT02 Voll-GND](ENT_04A_DICT02_PLAN_2026-12-29.md) separat aufgebaut. Die folgenden ursprünglichen Reviewangaben bleiben als historischer Stand erhalten.
+
+
 **Roadmap 2.4a, Entwicklungsphase.** Stand: letzte übermittelte Netcup-Logs vom 29.12., nicht live auf dem Host verifiziert. Drei Methodenfamilien technisch exploriert, vierte gestartet. Keine unabhängige Qualitätsvalidierung, keine produktive Freigabe, keine Änderungen an Sammlungsdaten. Dieses Dokument aktualisiert den [Gemini-Review vom 28.12.](ENT_04A_NER_METHODENREVIEW_GEMINI_2026-12-28.md), ersetzt aber nicht die Einzelbefunde.
 
 ## 1. Ziel und Datengrundlage
