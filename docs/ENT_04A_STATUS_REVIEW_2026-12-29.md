@@ -1,5 +1,8 @@
 # ENT_04A – konsolidierter Status und Entscheidungsreview, 29.12.2026
 
+**Fortschreibung 30.12.2026 (Hostlog des Nutzers):** [DICT02 Laufprotokoll](ENT_04A_DICT02_PLAN_2026-12-29.md#laufprotokoll--fortschreibung-30122026) – Original-AIO nach Downloadproblem byteidentisch aus separatem Delivery-Branch auf Hetzner wiederhergestellt, 5/5 Hosttests und TOP10-Hash-Gate bestanden, vollständiger Personenexport begonnen (200.000/6.565.292). Andere drei GND-Indizes, AC-Scan, Kandidaten-Nachschlag und Evaluation noch offen. Nutzer meldet auch, dass NuExtract läuft; ohne aktuellen Log keine Bestätigung der Modell-/Rundenidentität oder Qualität. Keine Änderungen der bisherigen Vergleichswerte oder Produktionsentscheidung.
+
+
 **Fortschreibung 29.12. nach Ergebnisarchiv:** [LLM01 R1 Befund](ENT_04A_LLM01_BEFUND_2026-12-29.md): Gemma/Qwen je 240 Calls erfasst; Einzelfeld klar vor Kontext/Klassengruppen; NuExtract ohne Qualitätsresultat, [R2 Reparatur](ENT_04A_NUEXTRACT_R2_REPAIR_2026-12-29.md) lokal getestet, Hostlauf offen. [DICT02 Voll-GND](ENT_04A_DICT02_PLAN_2026-12-29.md) separat aufgebaut. Die folgenden ursprünglichen Reviewangaben bleiben als historischer Stand erhalten.
 
 
