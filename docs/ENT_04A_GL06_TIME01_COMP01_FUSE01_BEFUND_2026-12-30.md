@@ -1,5 +1,8 @@
 # ENT_04A – GL06, TIME01, DICT03, COMP01, FUSE01: Befund und CASC01-Start (30.12.2026)
 
+**Aktualisierung 30.12.2026:** [CASC01-Gesamtbefund, GOLD100 und GOLD03-Brückenpilot](ENT_04A_CASC01_GOLD03_BEFUND_2026-12-30.md). CASC01 abgeschlossen; die neue Referenzstichprobe ist ausgewählt, der API-Brückenpilot 3/3 PASS. Vollständige Annotation, menschliche Prüfung und unabhängige Bewertung stehen aus. Die folgenden älteren Statusangaben bleiben historisch erhalten.
+
+
 ## Daten, Integrität, Scope
 Hetzner-Ergebnisarchiv SHA256 ed2b91b588bb90e8d85f6a8f4a5465af9304c8fbb493f74b258751a6812dc4c0, CRC geprüft. Alle vier COMPLETE.json erfolgreich (GL06 GL2/Sauerkraut, TIME01, DICT03). TOP10 eingefroren mit 19 Feldern je Objekt, 190 alphanumerisch befüllte Felder, 525 exakte Referenzspans inkl. Nesting/Marken, 315 aggregierte Kernspans. **Explorative LLM-Proxyreferenz, nicht unabhängiger Goldstandard.** COMP/FUSE auf tatsächlichem Hetzner-Export und vorhandenen GL02/03/04/05/25, BERT01, LLM01, NuExtract R2, DICT03/TIME01/GL06 ausgeführt; keine Simulation. GL01 nicht nochmals gewertet (gleiche Modellfamilie GL02). Fine = exakter Span + feinste Klasse; Relaxed = 1:1 gleichklassige IoU >=0,5; Core = PER/LOC_ALL/ORG_ALL (spezifische Typen bewusst aggregiert).
  
