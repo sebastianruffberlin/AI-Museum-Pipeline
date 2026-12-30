@@ -1,5 +1,8 @@
 # ENT_04A – konsolidierter Status und Entscheidungsreview, 29.12.2026
 
+**Aktualisierung 30.12.2026:** [CASC01-Gesamtbefund, GOLD100 und GOLD03-Brückenpilot](ENT_04A_CASC01_GOLD03_BEFUND_2026-12-30.md). CASC01 abgeschlossen; die neue Referenzstichprobe ist ausgewählt, der API-Brückenpilot 3/3 PASS. Vollständige Annotation, menschliche Prüfung und unabhängige Bewertung stehen aus. Die folgenden älteren Statusangaben bleiben historisch erhalten.
+
+
 **Fortschreibung 30.12.2026 (Ergebnisarchiv DICT02):** [Voll-GND-Befund](ENT_04A_DICT02_BEFUND_2026-12-30.md): alle vier Indizes COMPLETE, 8.680.601 Dokumente, 4.138 typisierte Kandidaten-Fundstellen (2.395 ohne Sachbegriffe), 1.083 Indexschlüssel nachgeschlagen, maximal 367,3 MiB Python-RSS. Referenzvergleich auf 315 groben PER/ORG/LOC-Spans: 176 exakt gegenüber 91 in den drei entsprechenden DICT01-Armen, aber nur 7,35 % Referenzpräzision. Breite GL/BERT/LLM-Field-Union gewinnt durch DICT02 sieben zusätzliche Referenzspans; naive Union ist kein Produktivverfahren. Mehrwort-/Typ-/Kontextfilter sowie direkte ID-Previews als gezielte Optimierung, kein weiterer Vollscan nötig für Post-hoc-Filter. Keine menschliche Goldvalidierung oder Identitätsentscheidung. Sachbegriffe getrennt. NuExtract-Status unverändert ohne neues Ergebnisarchiv. 
 
 
