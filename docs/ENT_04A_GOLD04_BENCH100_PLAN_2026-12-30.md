@@ -1,0 +1,97 @@
+# BENCH100 – Entwurf zur Entscheidung nach Gemini- und Claude-Review
+
+## Abhängigkeit und Sperren
+GOLD04 stellt nur Kandidaten zur Prüfung her. Menschlich geprüfte finale
+Referenz + dokumentierte offene/ausgeschlossene Fälle, Version/Dateihash,
+19 Felder und Offsetregeln sind Pflicht. TOP10 und 20 DEV sind für
+Entwicklung, niemals für unabhängige Leistungsangaben. 80 TEST bleiben
+bis zur Versiegelung der Konfiguration unzugänglich. Keine gemeinsame
+Auswertung beider Partitionen als "Test". Die 70/30 Auswahl ist keine
+einfache Zufallsstichprobe; representative/challenge getrennt ausweisen.
+Die genauen Zeilen, Tags, Schwellen, Fenster und Pakethashes erst nach
+dem Review festlegen. Kein Modelltraining jetzt.
+
+## Geplante Vergleichsarme (Vorschläge, kein Startauftrag)
+| Arm | Zweck | Host / Modus |
+|---|---|---|
+| GL2 fester GL02 en_labels Feld .5 | etablierte feine Baseline | Hetzner |
+| GL2 GL06 alle + gemeinsame bzw. Klassen-Schwellen | Optimierung nur DEV | Hetzner, Rohscores einmal |
+| Flair German Large | Kernklassenerkennung | Hetzner |
+| SBB | Kernklasse und Kostenalternative | Hetzner |
+| DICT kuratierte Straßen, typed/strict | Kandidaten-/Spezialwert | Hetzner, bestehende GND-Indizes |
+| Zeit GL2, Python, HeidelTime | Spezialdiagnostik, 8 Freitextfelder | Hetzner |
+| Sauerkraut Bauwerk | Spezialhypothese nur auf ausreichendem Support | Hetzner |
+| Gemma direkte Extraktion Feld | Gen. Referenzarm | Netcup |
+| GL2 + selektiver Judge-Filter | Precision | Netcup |
+| GL2 + Filter + Nachsuche | marginaler Recall für Mehrkosten | Netcup |
+| Union/Oracle/Consensus | Diagnostik, nicht Produktionspfad | offline |
+
+Gemma Feldmodus auf 100 bei TOP10-Dichte wäre sehr teuer an CPU-Zeit.
+Zunächst DEV messen, danach Ressourcengate für die vorab versiegelten
+TEST-Arme; keine selektive Testteilmenge nach bekannten Labels. Bei
+Budgetbegrenzung eine vorab definierte Teilstichprobe für teure Arme
+UND identische Vergleichsarme auf genau dieser Teilstichprobe, explizite
+Coverage/Unsicherheit; keine vermischten Ranglisten. 
+Weitere Modelle ausschließlich bei belegter Lücke. Kein Vollscan pro
+DICT-Variante; Automat einmalig bauen, cached Treffer filtern, Scope und
+Index-Snapshot dokumentieren. Modelle/Runtime/Prompt/Backend pinnen,
+reparierten Hostcode aus den tatsächlichen Läufen sichern.
+
+## Entwicklung (DEV)
+Unveränderte Feldtexte inklusive Leerfelder, 19 Felder. Für GL2 gemeinsame
+Score-Grenzen, begrenzte klassenspezifische Anpassung nur bei ausreichendem
+DEV-Support. Kleine Klassen zurück auf gemeinsame Schwelle, nicht frei
+optimieren. Ablation mit und ohne Stütze aus Kernmodellen/DICT, keine
+Mapping-Halluzination von MISC zu Spezialtyp. Router ohne Referenz:
+Dissens, Zeichen-/Entitätsdichte, Spezialklassensignal, strukturierte
+Feldhinweise. Festgelegte Eskalationsraten plus Zufallsaudit nicht
+eskalierter Felder. Gemma Judge entscheidet IDs, Nachsuche exakte Spans.
+Definiere vor TEST welche Kandidaten akzeptiert, verworfen oder als
+unsicher exportiert werden. Rohkonfidenzen verschiedener Modelle nicht
+ohne Kalibrierung vergleichen. Freeze: Code, Modell, Hyperparameter,
+Router, Eingabe-Hash, Labelmapping, Datums-/Nestingregeln, Metrik und
+Akzeptanzkriterien. Reviewer erst nach Freeze mit TEST-Labels auswerten.
+
+## Messung
+- Exact: Objekt, Feld, Unicode-Start/-Ende, feine Klasse. Deduplizierte
+  Spans, P/R/F1 micro und macro, TP/FP/FN je Klasse. Fehlende Modellklassen
+  nicht als faire Vollschema-Vergleichsbasis nutzen.
+- Relaxed: typgleich, Zeichen-IoU >= .5, optimales 1:1-Matching.
+  Span-only und identitätsunabhängige Kernklassen (PER, LOC_ALL, ORG_ALL)
+  zusätzlich; exact/relaxed getrennt. Mehrfachlabels/Nesting explizit,
+  keine willkürliche Auflösung. Unsupported Klassen und Fehler/Trunkierung
+  gesondert ausweisen. Keine unvollständig verarbeiteten Felder still aus
+  Nenner entfernen.
+- Objekt-Bootstrap (gepaarte F1-Differenzen, 95%-Intervalle, feste Seeds),
+  nach Designarmen/Partitionen. Je Klasse Support und Fehlerbeispiele;
+  geringe Fallzahlen markieren, keine sicheren Rangfolgen ableiten.
+- Getrennt nach strukturiert/Freitext, Textlänge, Quellenfeld, Designarm,
+  seltenen Klassen, leeren Feldern und Datenqualitätsflags.
+- Coverage, neue zutreffende Spans gegenüber Baseline, übersehene Spans
+  in nicht gerouteten Feldern, False-Positive- und Boundary-Regressionsrate.
+- Modellstart, Inferenz s/Objekt/1000 Wörter, CPU, RSS, Trunkierungen,
+  reale Aufrufe, bezahlte Tokens, Kosten und Reviewaufwand. Zeiten je Host
+  separat; keine belastbare Extrapolation aus TOP10 allein.
+- Ergebnisse auf TEST einmalig. Keine Schwellen/Labels nachträglich
+  anhand des TEST nachziehen. Neue Iteration erfordert neues Testset.
+
+## Entscheidungs-Gate
+Die Qualitätsschwelle, zulässige Kosten/Objekt, maximaler
+Eskalationsanteil und menschlicher Reviewaufwand werden nach beiden
+Gegenreviews gemeinsam festgelegt. Eine Kaskade nur, wenn der marginale
+Ertrag auf TEST gegenüber GL2 und direkten Spezialpfaden den Aufwand
+rechtfertigt. Bei fehlendem Support kein Scheinentscheid. Danach
+kontrollierter Lauf über die 1.898 eingefrorenen Pilotobjekte mit
+Abnahme-/Audit-Sample, Ressourcenmessung und Rohoutput, keine
+DB-Schreiboperation vor Freigabe. 2.4b/c als neue Quellen separat
+validieren, gleiche grundsätzliche NER-Verfahren und angepasste
+Quellen-/Feldabdeckung.
+
+Dieser Plan ist keine fertige Modell-Inferenzsoftware. Der BENCH100-Runner
+wird erst nach den beiden Reviews und Beschluss der konkreten Arme gebaut,
+damit nicht ein ungeprüftes Design für teure Modellaufrufe festgeschrieben
+wird.
+
+
+## GOLD04 Vorbereitung (30.12.2026)
+Code-only AIO SHA256 `8302ce224c2912fb6763c863cc34d708a83e0113c64f308932e2a8122041f84f`. 5 Unit-Tests, tatsächliche 3 Pilot-PASS-Artefakte/Raw-Response/Offsets revalidiert: 109 Kandidaten, 99 unanimous_clear, 9 mixed, 1 unanimous_uncertain. Incomplete-run gate getestet; keine 100er Goldreferenz erstellt. 60 Jobs erforderlich, keine API-Aufrufe, blind holdback 4 DEV/16 TEST nach Auswahlarm proportional, keine automatische Konsensfreigabe. Gemeinsame Gegenreview-Unterlage SHA256 `c9f7d665b7e4d81ad887d0ea7cf5a5391ea945d55213fb84c2fbc15d8eec31b3` privat geliefert; externe Antworten offen. Kein BENCH100-Runner vor dem Review.
