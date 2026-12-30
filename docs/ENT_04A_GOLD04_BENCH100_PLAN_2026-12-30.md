@@ -99,3 +99,22 @@ Code-only AIO SHA256 `8302ce224c2912fb6763c863cc34d708a83e0113c64f308932e2a81220
 
 ## Fortschreibung GOLD03-Reparatur / GOLD04 R2 (30.12.2026)
 Hostlog: erster Vollauf 56/60 reguläre PASS, vier einzelne Offset-/Evidencefehler bei ansonsten vollständigen Antworten. Vier fehlgeschlagene Versuche archiviert; gezielter Wiederholungslauf 59/60 PASS. Letzter Fall Fable dev_03: genau eine Unicode-kanonisch äquivalente NFC/NFD-Abweichung in einem unsicheren WERK-Kandidaten, anhand des Originalfeldes identifiziert. Ein separater, nachweisbarer Korrekturpfad wurde bereitgestellt; Host-PASS_WITH_REPAIR noch nicht gemeldet. Keine weitere API-Anfrage nötig. R2 ZIP SHA256 `00431a108c9735f1fc136bcc71fce4eda3a7fb9e573b00c66cb159ffb73a6edd`, 9 Tests (4 synthetische Unicode-Prüfungen zusätzlich), tatsächlicher 3er-Brückenpilot erneut bestanden. R2 akzeptiert nur diesen konkreten Sonderfall, prüft Original-/Kopiehashes, Validator, eindeutige kanonische Äquivalenz und Ausschluss semantischer Änderungen, getrennte Manifestzählung. Vollständigen GOLD04-Hostlauf noch nicht bestätigt. Keine Goldlabels generiert; fachliche Unsicherheit bleibt bestehen. Beide Gegenreviews sprechen für eingeschränkte DEV-Freiheitsgrade, exakten GL2-only-Judge als neuen Benchmarkarm, getrennte Struktur-/Freitext- und faire flache Kernmetrik; genaue human-review- und BENCH100-Arme nach tatsächlicher Kandidatenstatistik festlegen.
+
+
+## GOLD04a: tatsächlicher Hostbefund (30.12.2026)
+9/9 Hosttests, 60/60 verifizierte Jobs: 59 reguläre PASS + eine separat revalidierte Unicode-Korrektur. Manifeststatus CANDIDATES_ONLY_NOT_GOLD. 20 DEV/80 TEST bleiben getrennt; 4 DEV/16 TEST blind holdback nach Designarm. Kein neuer API-Aufruf für GOLD04. Quell-/Prompt-/Outputhashes im privaten Manifest. Keine TEST-Rohdaten, IDs oder Einzelspans im Repo.
+
+| Konsenskategorie (exakter Span+Typ) | DEV | TEST | Gesamt |
+|---|---:|---:|---:|
+| Unanimous clear | 294 | 1301 | 1595 |
+| Unanimous mixed | 31 | 156 | 187 |
+| Unanimous uncertain | 11 | 83 | 94 |
+| Majority (2/3) | 24 | 179 | 203 |
+| Single (1/3) | 37 | 203 | 240 |
+| Union | 397 | 1922 | 2319 |
+
+Konsens Span+Typ 1876/2319 (80,90%), einstimmig clear 1595/2319 (68,78%); 724 Kandidaten (31,22%) nicht einstimmig clear, darunter 443 mit nur 1–2 Stimmen. 724 ist keine Zahl tatsächlicher Fehler oder finaler Prüffälle: Nesting/Overlap, Leerfelder, korrelierte Auslassungen, Blindannotation und Audit ergänzen. DEV clear-Anteil 74,06%, TEST 67,69%; kein Qualitätsranking und kein TEST-gestütztes Tuning. Modell-Mention-Summen Astra 2180, Fable 1999, Neon 2095, insgesamt 6274 Stimmen. Erfolgreich übernommene Antworten kosten 25,50493 USD (Astra 4,6304496; Fable 12,097912; Neon 8,77656840). Gesamt-API-Ausgaben inkl. früherer Fehlversuche, Wiederholungen und Smokes höher; finalen Keyverbrauch nicht gemeldet.
+
+DEV-Kandidaten nach Typ: ZEIT 126, ORT 88, PERSON 64, BAUWERK 31, ORGANISATION 17, UNTERNEHMEN 17, STRASSE_PLATZ 16, WERK 16, VERANSTALTUNG 8, EREIGNIS 6, PRODUKT 5, ADRESSE 3, MARKE 0. Das sind Union-Kandidaten, kein Gold-Support. Insbesondere keine unabhängigen Klassenschwellen für seltene Klassen aus diesem Befund. Keine Änderung des eingefrorenen TEST-Designs.
+
+Nächstes Gate: GOLD04b nach den zwei Gegenreviews. Zuerst blind ausgewählte Texte ohne Vorschläge prüfen, nach Möglichkeit durch zwei fachliche Annotatoren; dann widersprüchliche, unsichere, seltene, überlappende Kandidaten plus Zufallsaudit aus Konsens und leeren Feldern. Gepoolte, unvollständig geprüfte Labels bleiben als Silver gekennzeichnet; vollständiges Gold nur bei tatsächlich vollständig geprüften Feldern einschließlich negativer Felder und ergänzter Auslassungen. Personaleinsatz, Kriterien und Review-UI noch zu entscheiden. BENCH100 erst nach DEV-Referenz und Parameterfreeze; TEST-Labels vom Entwicklungsteam fernhalten.
