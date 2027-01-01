@@ -1,6 +1,8 @@
 # ENT – konsolidierter Arbeits- und Übergabestand (01.01.2027)
 
-**Maßgeblicher Stand für Anschlussarbeiten.** Zeitraum seit Commit
+**Historischer Checkpoint. Aktuelle Fortführung und korrigierte Laufstände: [Gesamtstand 02.01.2027](ENT_STATUS_2027-01-02.md).**
+
+**Stand zum damaligen Checkpoint.** Zeitraum seit Commit
 `04787f1b8153006fb7bdb963de9aec8530a5b21d` (30.12.2026).
 Die nachfolgenden Statusentscheidungen ersetzen ältere Aussagen, dass GOLD100
 menschlich abzunehmen oder BENCH100 zwingend vor dem 1.898er Lauf zu absolvieren

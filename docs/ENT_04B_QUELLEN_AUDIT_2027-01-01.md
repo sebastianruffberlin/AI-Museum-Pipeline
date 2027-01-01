@@ -1,5 +1,7 @@
 # Objekt-Dimensionen, KI-Quellen und Vollständigkeits-Audit (01.01.2027)
 
+**Laufstatus aktualisiert im [Gesamtstand 02.01.2027](ENT_STATUS_2027-01-02.md):** R2 Hetzner-Baseline abgeschlossen (10.769 Texte), Netcup-Zweitpass noch offen. Feldselektion und Audit-Befunde bleiben unverändert.
+
 Ergänzung zu [ENT-Status und Übergabe](ENT_STATUS_2027-01-01.md) und
 [Roadmap](ROADMAP.md). Grundlage sind der tatsächliche 1.898er Pilotbestand,
 die private CONTEXT01-Stichprobe, die R1/R2-Quellmanifeste sowie das Ergebnis

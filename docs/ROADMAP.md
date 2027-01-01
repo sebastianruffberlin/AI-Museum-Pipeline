@@ -18,9 +18,9 @@
 - optionale öffentliche API-/Frontend-Schicht;
 - breitere Referenz-Fixtures und Ende-zu-Ende-Demodaten.
 
-## Experimentelle Erweiterungen – priorisierte Roadmap (Stand 01.01.2027)
+## Experimentelle Erweiterungen – priorisierte Roadmap (Stand 02.01.2027)
 
-**Aktuelle Übergabe:** [ENT-Gesamtstand seit 30.12.2026](ENT_STATUS_2027-01-01.md) und [Objekt-Dimensionen, 2.4b-Quellen und KI-Audit](ENT_04B_QUELLEN_AUDIT_2027-01-01.md). Die laufenden Versuchs-Volläufe sind keine produktive Qualitätsabnahme.
+**Aktuelle Übergabe:** [Gesamtstand ENT und Objekt-QA 02.01.2027](ENT_STATUS_2027-01-02.md), ergänzend [Vorarbeiten seit 30.12.2026](ENT_STATUS_2027-01-01.md) und [Objekt-Dimensionen, 2.4b-Quellen und KI-Audit](ENT_04B_QUELLEN_AUDIT_2027-01-01.md). Die experimentellen Volläufe sind keine produktive Qualitätsabnahme.
 
 Die nachfolgende Reihenfolge betrifft die experimentelle Weiterentwicklung; die
 Release-Aufgaben oben bleiben bestehen. Details, Modellkandidaten, ursprüngliche
@@ -96,7 +96,7 @@ keine zusätzlichen Netcup-/GPU-Läufe.
 
 ### Rang 2 – Entitätserschließung (Personen/Organisationen, Orte, Datierungen)
 
-**Aktuell 2.4a:** SILVER100 erstellt (20 DEV/80 TEST, keine menschliche Goldreferenz), FULL01-Baseline für 1.898 Objekte abgeschlossen (GL2/SBB/Straßen), lokaler Gemma-Zweitpass auf Netcup zuletzt 182/250; Merge noch offen. **2.4b:** R2 mit sechs ausgewählten KI-Quellen, 10.769 eindeutige Texte, GL2-Lauf auf Hetzner begonnen. [Aktueller Gesamtbefund 01.01.](ENT_STATUS_2027-01-01.md) Für 2.1 und den
+**Aktuell 2.4a:** SILVER100 erstellt (20 DEV/80 TEST, kein menschliches Gold), FULL01 zusammengeführt: 76.153 Mentions auf 1.898 Objekten, davon 46.811 accepted, 31 Feldfehler, 5 Gemma-Trunkierungen. LINK01–05 R2 algorithmisch abgeschlossen, 5.419 vorläufige Identitätsvorschläge; Netcup-Qwen-Judge (100 Fälle) läuft. **2.4b:** R2 GL2/SBB-Baseline abgeschlossen, 10.769 eindeutige Texte aus sechs KI-Quellen; 250er-Gemma-Input fertig, Zweitpass/Merge offen. [Aktueller Gesamtbefund 02.01.](ENT_STATUS_2027-01-02.md) Für 2.1 und den
 Normdatenabgleich in 2.3 warten wir auf den Originalexport mit den erwarteten
 GND- bzw. GeoNames-IDs. Die
 [Bestandsaufnahme und Pilotbefunde](ENT_PILOT_2026-12-27.md) betreffen
@@ -198,7 +198,9 @@ Qualitätsprüfung und produktive Einbindung offen. Alle Methoden gelten für
 2.4a/b/c, diese unterscheiden die Informationsquellen, nicht die Methodik.
 **Historischer Plan und Befund 30.12. (Abnahmereihenfolge inzwischen geändert):** [R2-/DICT03-Befund und nächste sechs Pakete](ENT_04A_NEXT_PLAN_2026-12-30.md): GL06, DICT03 (offline bereits ausgeführt), TIME01, COMP01, FUSE01, CASC01 (Gemma). Keine weiteren Modellrunden jetzt. Danach gemeinsames Review durch Gemini und Claude, Goldreferenz und erst nach Abnahme Vollauf. [Befund GL06/TIME01/COMP01/FUSE01 30.12.](ENT_04A_GL06_TIME01_COMP01_FUSE01_BEFUND_2026-12-30.md): alle Hetzner-Arme COMPLETE, COMP01/FUSE01 auf echten Ergebnissen ausgewertet. GLiNER2 Gruppen/Einzelklassen schlechter, klassenspezifische Schwellen in-sample vielversprechend; ungefilterte Union nicht tragfähig. CASC01 abgeschlossen: 80/80 logische Aufrufe; GL02 + Judge-Filter + Nachsuche explorativ 73,46% Exact-F1 auf TOP10-Proxy. Keine Architekturfreigabe daraus. GOLD100, unabhängiges Review, GOLD04 und BENCH100 vor Vollauf; [GOLD04/BENCH100-Vorbereitung](ENT_04A_GOLD04_BENCH100_PLAN_2026-12-30.md); [aktueller Stand](ENT_04A_CASC01_GOLD03_BEFUND_2026-12-30.md).
 
-**Entscheid 31.12./01.01.:** keine menschliche Annotation und keine weitere umfangreiche Gold-/Benchmark-Runde als Voraussetzung für den Pilot-Vollauf. SILVER100 aus gespeicherten KI-Annotationen und DEV-Judges; 1.783 akzeptierte, 19 ambige Fundstellen. Keine neuen OpenRouter-Aufrufe für FULL01/R2. GL2 alle Labels, SBB als Kernsignal, kuratierte Straßen, selektive direkte Gemma-Extraktion (250 Felder) und konservative Fusion mit getrennten Kandidaten. Der simulierte CASC01-Filtergewinn ist nicht als echter GL2-only-Judge belegt. Hetzner-Baseline 2.4a fertig, lokale zweite Stufe läuft; R2-Hetzner begonnen. Kein unabhängiger BENCH100, keine produktive Freigabe und keine Datenbankänderungen. [Verbindlicher Arbeitsstand](ENT_STATUS_2027-01-01.md).
+**Entscheid 31.12./01.01.:** keine menschliche Annotation und keine weitere umfangreiche Gold-/Benchmark-Runde als Voraussetzung für den Pilot-Vollauf. SILVER100 aus gespeicherten KI-Annotationen und DEV-Judges; 1.783 akzeptierte, 19 ambige Fundstellen. Keine neuen OpenRouter-Aufrufe für FULL01/R2. GL2 alle Labels, SBB als Kernsignal, kuratierte Straßen, selektive direkte Gemma-Extraktion (250 Felder) und konservative Fusion mit getrennten Kandidaten. Der simulierte CASC01-Filtergewinn ist nicht als echter GL2-only-Judge belegt. Der Vollauf 2.4a ist inzwischen einschließlich Gemma und Merge abgeschlossen. 2.4b Hetzner-Baseline abgeschlossen, lokaler Zweitpass offen. Kein unabhängiger BENCH100, keine produktive Freigabe und keine Datenbankänderungen. [Verbindlicher Arbeitsstand](ENT_STATUS_2027-01-02.md).
+
+**Entity Linking 02.01.:** typgerechte OpenSearch-Kandidatensuche (LINK01), Python-Reranking (LINK02/03), exakter Offline-Snapshot-Abgleich (LINK04, Ziel-Hashmap auf DICT02-Katalogen; kein erneuter Aho-Corasick-Freitextscan) und gezieltes Metadata-Nachladen (LINK05 R2) sind abgeschlossen. 5.094 GND- und 325 Straßenregistervorschläge auf Erwähnungsebene; semantische Zuordnung noch offen. Lokaler 100er-Judge auf Netcup nutzt Regeln aus Inventory Reader V2: Name plus rollen-/zeit-/ortsbezogene Kontextbelege, keine erfundenen IDs, explizite Abstinenz, keine globale No-Match-Behauptung. [Details und Zahlen](ENT_STATUS_2027-01-02.md).
 
 #### 2.5 Neue Identifikationshypothesen gewinnen
 
@@ -259,6 +261,8 @@ Regeln und prüfbare Befunde, keine automatischen Quelldatenänderungen.
 Datensätze und Sammlungszusammenhänge auf Widersprüche, unplausible Angaben,
 Rollen-/Ereigniskonflikte und Inkonsistenzen prüfen. Belege, Unsicherheit und
 Review-Status speichern; LLM-Befund ist kein gesicherter Fehlernachweis.
+
+**OBJ_QA01–10 (02.01.):** Python-Screening A (Original, 330 Flags), B (A+KI, 686 zusätzliche Flags); C (externe Quellen) nicht verfügbar. Drei lokale LLM-Dimensionen am selben TOP10 abgeschlossen: temporal, geografisch, Person/Rolle. Qwen3.6-35B-A3B derzeit Standard, Qwen4 Vergleich, Gemma26B Reserve, Muse Glimmer für komplexes Reasoning; Qwen9B/Gemma12B für gleichartige Routinetests pausieren. Keine modellübergreifende Goldgenauigkeit nachgewiesen, keine Korrekturen. A/B/C weiterhin getrennt. [Modellbefunde und Laufzeiten](ENT_STATUS_2027-01-02.md).
 
 ### Rang 10 – Gegenwartsbezug
 
