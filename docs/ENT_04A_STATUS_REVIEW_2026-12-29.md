@@ -1,5 +1,7 @@
 # ENT_04A – konsolidierter Status und Entscheidungsreview, 29.12.2026
 
+> **Historisches Dokument.** Die Folgepakete sind inzwischen abgeschlossen, SILVER100 ist aufgebaut und die ersten lokalen Volläufe laufen. Für Anschlussarbeiten gilt der [konsolidierte Arbeitsstand 01.01.2027](ENT_STATUS_2027-01-01.md); keine neue TOP10-Modellrunde oder menschliche Goldabnahme aus diesem alten Plan ableiten.
+
 **Aktualisierung 30.12.2026:** [CASC01-Gesamtbefund, GOLD100 und GOLD03-Brückenpilot](ENT_04A_CASC01_GOLD03_BEFUND_2026-12-30.md). CASC01 abgeschlossen; die neue Referenzstichprobe ist ausgewählt, der API-Brückenpilot 3/3 PASS. Vollständige Annotation, menschliche Prüfung und unabhängige Bewertung stehen aus. Die folgenden älteren Statusangaben bleiben historisch erhalten.
 
 

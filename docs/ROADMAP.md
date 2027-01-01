@@ -18,7 +18,9 @@
 - optionale öffentliche API-/Frontend-Schicht;
 - breitere Referenz-Fixtures und Ende-zu-Ende-Demodaten.
 
-## Experimentelle Erweiterungen – priorisierte Roadmap (Stand 28.12.2026)
+## Experimentelle Erweiterungen – priorisierte Roadmap (Stand 01.01.2027)
+
+**Aktuelle Übergabe:** [ENT-Gesamtstand seit 30.12.2026](ENT_STATUS_2027-01-01.md) und [Objekt-Dimensionen, 2.4b-Quellen und KI-Audit](ENT_04B_QUELLEN_AUDIT_2027-01-01.md). Die laufenden Versuchs-Volläufe sind keine produktive Qualitätsabnahme.
 
 Die nachfolgende Reihenfolge betrifft die experimentelle Weiterentwicklung; die
 Release-Aufgaben oben bleiben bestehen. Details, Modellkandidaten, ursprüngliche
@@ -94,7 +96,7 @@ keine zusätzlichen Netcup-/GPU-Läufe.
 
 ### Rang 2 – Entitätserschließung (Personen/Organisationen, Orte, Datierungen)
 
-**Aktuell 2.4a: alle sechs Folgepakete einschließlich CASC01 abgeschlossen und auf TOP10-Proxy ausgewertet. GOLD100 ausgewählt (20 DEV/80 TEST), GOLD03-API-Brücke 3/3 PASS, vollständige Annotation und unabhängige Qualitätsprüfung offen.** [Aktueller Befund und Entscheidungspfad 30.12.](ENT_04A_CASC01_GOLD03_BEFUND_2026-12-30.md) Für 2.1 und den
+**Aktuell 2.4a:** SILVER100 erstellt (20 DEV/80 TEST, keine menschliche Goldreferenz), FULL01-Baseline für 1.898 Objekte abgeschlossen (GL2/SBB/Straßen), lokaler Gemma-Zweitpass auf Netcup zuletzt 182/250; Merge noch offen. **2.4b:** R2 mit sechs ausgewählten KI-Quellen, 10.769 eindeutige Texte, GL2-Lauf auf Hetzner begonnen. [Aktueller Gesamtbefund 01.01.](ENT_STATUS_2027-01-01.md) Für 2.1 und den
 Normdatenabgleich in 2.3 warten wir auf den Originalexport mit den erwarteten
 GND- bzw. GeoNames-IDs. Die
 [Bestandsaufnahme und Pilotbefunde](ENT_PILOT_2026-12-27.md) betreffen
@@ -149,7 +151,7 @@ Vier Methoden auf identischen Textgrundlagen getrennt testen:
 Für Zeitangaben zusätzlich HeidelTime. Den zusätzlichen Ertrag und Fehlzuordnungen je Quelle messen.
 
 - **2.4a** Alle musealen Objektfelder einschließlich Beschreibung und Kontext.
-- **2.4b** Zusätzlich KI-Felder einschließlich Zwischenfassungen. Jede Erwähnung ihrer Quelle zuordnen.
+- **2.4b** KI-Quellstrom separat: master_caption, res_qwen, res_gemma, transkription, Schwerpunkt-Synthese und grüne/gelbe Schwerpunkt-Hauptbegründung. Exakt gleiche Texte einmal extrahieren, alle Herkunftsreferenzen bewahren. Keine zusätzliche NER auf vorhandenen GND-Schlagworten, abgeleiteten visuellen/kontextuellen Textprojektionen oder Machine Heart. [Quellenentscheidung und Audit](ENT_04B_QUELLEN_AUDIT_2027-01-01.md).
 - **2.4c** Passagen aus verknüpften Textquellen per RAG, zunächst Website-Texte, später PDFs und Literatur. Bei „Weiterlesen“ den konkreten Objektbezug anhand der Passage prüfen. Thematische Nähe allein genügt nicht.
 
 **ENT_04A – Vorbereitung für 2.4a.** Das [Offline-Skript](../experiments/ent_04a.py)
@@ -194,9 +196,9 @@ Reparaturen im Befund, finaler Hostcode noch separat zu sichern.
 **Ansatz 4:** [LLM01](ENT_04A_LLM01_PLAN_2026-12-29.md) – [R1 Befund](ENT_04A_LLM01_BEFUND_2026-12-29.md): Gemma und Qwen je 240 Calls erfasst; Gemma Feld 69,93% Referenz-F1, Qwen 62,36%; Objektkontext und Klassengruppen deutlich schwächer, fehlerhafte Feldzuordnung dominiert. Qwen zwei Trunkierungen. NuExtract3 vor Inferenz am nativen Render-Gate gescheitert; [R2 isolierte Reparatur](ENT_04A_NUEXTRACT_R2_REPAIR_2026-12-29.md) lokal getestet und Hostlauf abgeschlossen (240 Calls, 230 ok, 10 truncated; Feld-F1 57,92 %, Kontext/Klassengruppen deutlich schwächer). Kein Produktionsentscheid. Drei Eingabemethoden, zwingendes JSON-Schema und Quellenprüfung. [Gesamtstatus und unabhängiger Reviewauftrag](ENT_04A_STATUS_REVIEW_2026-12-29.md). [Gemini-Gesamtreview vom 29.12.](ENT_04A_GEMINI_GESAMTREVIEW_2026-12-29.md) in zwei Runden eingeholt und kritisch eingeordnet: schmaler Architekturvergleich A/B/C, unabhängige annotierte Stichprobe, keine weiteren Modellrunden ohne Lücke. [Aktualisierte externe Gemini-Zweitmeinung und kritische Synthese](ENT_04A_GEMINI_UPDATE_METHODIK_2026-12-29.md): Herstellervergleich GLiNER2/2.5 geprüft, gezielte Folgeoptimierungen (GL-Klassengruppen, DICT historische Aliasse, BERT native Grenzen, LLM-Ökonomie), danach COMP01/FUSE01/CASC01; DIST01 optional. Kennzahlen und Aufwandshypothesen nicht als Abnahmegates übernommen. Keine Freigabe; HeidelTime im Freitext sowie größere unabhängige
 Qualitätsprüfung und produktive Einbindung offen. Alle Methoden gelten für
 2.4a/b/c, diese unterscheiden die Informationsquellen, nicht die Methodik.
-**Entscheid 30.12.:** [R2-/DICT03-Befund und nächste sechs Pakete](ENT_04A_NEXT_PLAN_2026-12-30.md): GL06, DICT03 (offline bereits ausgeführt), TIME01, COMP01, FUSE01, CASC01 (Gemma). Keine weiteren Modellrunden jetzt. Danach gemeinsames Review durch Gemini und Claude, Goldreferenz und erst nach Abnahme Vollauf. [Befund GL06/TIME01/COMP01/FUSE01 30.12.](ENT_04A_GL06_TIME01_COMP01_FUSE01_BEFUND_2026-12-30.md): alle Hetzner-Arme COMPLETE, COMP01/FUSE01 auf echten Ergebnissen ausgewertet. GLiNER2 Gruppen/Einzelklassen schlechter, klassenspezifische Schwellen in-sample vielversprechend; ungefilterte Union nicht tragfähig. CASC01 abgeschlossen: 80/80 logische Aufrufe; GL02 + Judge-Filter + Nachsuche explorativ 73,46% Exact-F1 auf TOP10-Proxy. Keine Architekturfreigabe daraus. GOLD100, unabhängiges Review, GOLD04 und BENCH100 vor Vollauf; [GOLD04/BENCH100-Vorbereitung](ENT_04A_GOLD04_BENCH100_PLAN_2026-12-30.md); [aktueller Stand](ENT_04A_CASC01_GOLD03_BEFUND_2026-12-30.md).
+**Historischer Plan und Befund 30.12. (Abnahmereihenfolge inzwischen geändert):** [R2-/DICT03-Befund und nächste sechs Pakete](ENT_04A_NEXT_PLAN_2026-12-30.md): GL06, DICT03 (offline bereits ausgeführt), TIME01, COMP01, FUSE01, CASC01 (Gemma). Keine weiteren Modellrunden jetzt. Danach gemeinsames Review durch Gemini und Claude, Goldreferenz und erst nach Abnahme Vollauf. [Befund GL06/TIME01/COMP01/FUSE01 30.12.](ENT_04A_GL06_TIME01_COMP01_FUSE01_BEFUND_2026-12-30.md): alle Hetzner-Arme COMPLETE, COMP01/FUSE01 auf echten Ergebnissen ausgewertet. GLiNER2 Gruppen/Einzelklassen schlechter, klassenspezifische Schwellen in-sample vielversprechend; ungefilterte Union nicht tragfähig. CASC01 abgeschlossen: 80/80 logische Aufrufe; GL02 + Judge-Filter + Nachsuche explorativ 73,46% Exact-F1 auf TOP10-Proxy. Keine Architekturfreigabe daraus. GOLD100, unabhängiges Review, GOLD04 und BENCH100 vor Vollauf; [GOLD04/BENCH100-Vorbereitung](ENT_04A_GOLD04_BENCH100_PLAN_2026-12-30.md); [aktueller Stand](ENT_04A_CASC01_GOLD03_BEFUND_2026-12-30.md).
 
-2.4a bleibt offen. Kein Produktionsentscheid und keine Datenbankänderungen.
+**Entscheid 31.12./01.01.:** keine menschliche Annotation und keine weitere umfangreiche Gold-/Benchmark-Runde als Voraussetzung für den Pilot-Vollauf. SILVER100 aus gespeicherten KI-Annotationen und DEV-Judges; 1.783 akzeptierte, 19 ambige Fundstellen. Keine neuen OpenRouter-Aufrufe für FULL01/R2. GL2 alle Labels, SBB als Kernsignal, kuratierte Straßen, selektive direkte Gemma-Extraktion (250 Felder) und konservative Fusion mit getrennten Kandidaten. Der simulierte CASC01-Filtergewinn ist nicht als echter GL2-only-Judge belegt. Hetzner-Baseline 2.4a fertig, lokale zweite Stufe läuft; R2-Hetzner begonnen. Kein unabhängiger BENCH100, keine produktive Freigabe und keine Datenbankänderungen. [Verbindlicher Arbeitsstand](ENT_STATUS_2027-01-01.md).
 
 #### 2.5 Neue Identifikationshypothesen gewinnen
 
@@ -249,6 +251,8 @@ Audio-/Video-Zeitmarke verbinden; thematische Nähe von belegtem Objektbezug tre
 Feldabdeckung, Pflicht-/Kontextfelder, leere Listen und Platzhalter, Dubletten und
 formale Konsistenz auf Datensatz- und Sammlungsebene messen. Sammlungsbezogene
 Regeln und prüfbare Befunde, keine automatischen Quelldatenänderungen.
+
+**OBJ_KI_AUDIT01 (01.01.):** alle 1.898 Pilotobjekte technisch profiliert. Keine gemeinsame breite Lücke in den bestehenden Hauptstufen erkennbar. Je 186 unterschiedliche Objekte ohne Farbnamen bzw. Schlagwort-Modellmetadaten, zwei Machine-Heart-Läufe ohne Lesart oder Nicht-Lesart-Begründung, eine PAD-Zeilendifferenz. Fünf fehlende Fließtextvektoren haben keine entsprechende Texteingabe. Gezielte Nacharbeit statt pauschaler Reruns; noch nicht ausgeführt. [Befund und Dimensionen](ENT_04B_QUELLEN_AUDIT_2027-01-01.md#4-obj_ki_audit01-haben-alle-objekte-ihre-ki-läufe-durchlaufen).
 
 ### Rang 9 – Logische und semantische Prüfung (LLM)
 

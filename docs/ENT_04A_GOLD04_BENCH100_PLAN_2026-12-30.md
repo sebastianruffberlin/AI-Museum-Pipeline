@@ -1,5 +1,7 @@
 # BENCH100 – Entwurf zur Entscheidung nach Gemini- und Claude-Review
 
+> **Historischer Stand vom 30.12.2026.** Die hier beschriebene menschliche Abnahme bzw. BENCH100-Sperre vor dem Pilot-Vollauf wurde durch die Entscheidung für eine ausschließlich KI-gestützte Silver-Referenz und den lokalen Versuchs-Vollauf ersetzt. Die alten Befunde bleiben als explorative Diagnostik erhalten. Kein unabhängiger Gold-Benchmark und keine produktive Freigabe. **Aktueller Arbeitsstand:** [01.01.2027](ENT_STATUS_2027-01-01.md).
+
 ## Abhängigkeit und Sperren
 GOLD04 stellt nur Kandidaten zur Prüfung her. Menschlich geprüfte finale
 Referenz + dokumentierte offene/ausgeschlossene Fälle, Version/Dateihash,

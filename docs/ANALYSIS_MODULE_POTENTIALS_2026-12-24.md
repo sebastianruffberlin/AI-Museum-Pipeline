@@ -1,6 +1,8 @@
 # Potenziale zusätzlicher Bild- und Textanalysemodule
 Stand: 28.12.2026 · Ursprüngliche Recherche vom 24.12.; neue fachliche Priorisierung, kein Implementierungsauftrag
 
+**Fortschreibung 01.01.2027:** Für Rang 2 (insbesondere 2.4a/b) und Rang 8 gelten die neueren tatsächlichen Befunde: [ENT-Gesamtstand](ENT_STATUS_2027-01-01.md), [Objekt-Dimensionen und KI-Audit](ENT_04B_QUELLEN_AUDIT_2027-01-01.md). Die fachliche Priorisierungsreihenfolge bleibt bestehen; ältere Vorschläge sind keine laufenden Aufträge.
+
 ## Verbindliche fachliche Neupriorisierung – 27.12.2026
 
 Entscheidung des Projektinitiators. Diese Reihenfolge ersetzt die A/B/C-Priorisierung vom 24.12. für die weitere experimentelle Entwicklung; das ursprüngliche Raster bleibt als Recherchehistorie erhalten. Kein Auftrag zu neuen Inferenzläufen, Modellinstallationen oder Produktivänderungen.

@@ -1,5 +1,7 @@
 # ENT_04A – Abschluss CASC01, GOLD03-Brückenpilot und Entscheidungspfad (30.12.2026)
 
+> **Historischer Stand vom 30.12.2026.** Die hier beschriebene menschliche Abnahme bzw. BENCH100-Sperre vor dem Pilot-Vollauf wurde durch die Entscheidung für eine ausschließlich KI-gestützte Silver-Referenz und den lokalen Versuchs-Vollauf ersetzt. Die alten Befunde bleiben als explorative Diagnostik erhalten. Kein unabhängiger Gold-Benchmark und keine produktive Freigabe. **Aktueller Arbeitsstand:** [01.01.2027](ENT_STATUS_2027-01-01.md).
+
 Status: Entwicklungsversuche abgeschlossen; unabhängige Referenzprüfung in Arbeit. Kein produktiver NER-Stack freigegeben, kein DB-Schreibzugriff, kein 1.898er Vollauf. GOLD03 annotiert ausschließlich die neue 100er Stichprobe. Nutzerentscheidung: Repo nachziehen, dieselbe vollständige Gegenprüfung durch Gemini und Claude einholen, GOLD100-Konsolidierung und Benchmark vorbereiten. Keine neue Modellrunde.
 
 ## 1. Anschluss an bisherige Befunde
