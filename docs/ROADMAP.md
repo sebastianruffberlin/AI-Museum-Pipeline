@@ -272,20 +272,135 @@ Objekte über historische Lebenswelten, Alltagspraktiken und menschliche
 Erfahrungszusammenhänge erschließen. Quellenbasierte Kontextualisierung,
 dargestellte Praxis und Interpretation unterscheiden.
 
-### Danach – zusätzliche Suchpfade
+### Rang 12 – Knowledge Graph / GraphRAG
 
-- **Knowledge Graph / GraphRAG:** getrennte, provenance-tragende Projektion von
-  expliziten Daten und KI-Anreicherungen als zusätzlicher Retrieval-Pfad;
-  graphgestützte Suche und agentische Orchestrierung gesondert evaluieren.
-  Die Referenzinstallation arbeitet mit einer separaten CIDOC-CRM-orientierten
-  Graphprojektion; sie ist kein Bestandteil des öffentlichen Core-Workflows.
-- **ColBERT / Late Interaction:** zusätzlicher Versuch für Textquellen und
-  feinere Passage-Repräsentationen, ggf. BGE-M3-Mehrvektoren als Baseline.
-  Kein aktueller Produktionspfad; nicht mit visueller Dokumentvektorisierung
-  verwechseln.
+Getrennte Projektion mit Herkunftsnachweisen von
+expliziten Daten und KI-Anreicherungen als zusätzlicher Retrieval-Pfad;
+graphgestützte Suche und agentische Orchestrierung gesondert evaluieren.
+Die Referenzinstallation arbeitet mit einer separaten CIDOC-CRM-orientierten
+Graphprojektion. Sie ist kein Bestandteil des öffentlichen Core-Workflows.
+
+### Rang 13 – ColBERT / Late Interaction
+
+Zusätzlicher Versuch für Textquellen und
+feinere Passage-Repräsentationen, ggf. BGE-M3-Mehrvektoren als Baseline.
+Kein aktueller Produktionspfad. Nicht mit visueller Dokumentvektorisierung
+verwechseln.
 
 Ränge 6–9 in der Reihenfolge der besprochenen Ergänzungen eingeordnet; 10 und 11
 explizit benannt. Für Ränge 6–11 noch keine Modell- oder Compute-Freigabe.
 
 Weitere Vorschläge sind dokumentiert, aber zurückgestellt:
 [Recherche-Backlog](ANALYSIS_MODULE_POTENTIALS_2026-12-24.md#zurückgestellt-keine-neue-eigenständige-pilotpriorität).
+
+### Rang 14 – Sammlung Online · 78 Gesprächspunkte in sechs Clustern
+
+Stand 01.01.2027. Die Liste bündelt die Entscheidungen und offenen Fragen aus
+der internationalen Museumsrecherche. Die Kennungen **1.1–1.17**, **2.1–2.10**
+und **3.1–3.51** beziehen sich auf die drei Gesprächslisten. Verweise wie
+„2.4c“ im Text beziehen sich auf die technische Roadmap.
+
+Jeder Punkt steht einmal im thematisch passenden Cluster. K1 bis K6 im
+Eintrag benennen weitere Zuständigkeiten. Die Reihenfolge ist keine zusätzliche
+Priorisierung. Bestehende Funktionen, Prüfideen und geplante Arbeiten sind
+gemeinsam erfasst. Der Eintrag erteilt keine Modell- oder Compute-Freigabe.
+
+#### K1 – Frontend, UX, Zielgruppen und Evaluation
+
+- **1.5** Spartenspezifische Fachfelder je Objektart passend präsentieren. Geringe Priorität.
+- **1.6** Bestandteile und Zubehör am Objekt zeigen. Geringe Priorität.
+- **1.13** Technische Metadaten der Digitalisate anzeigen. Derzeit zurückgestellt, hier nur zur Übersicht geführt.
+- **1.15** Kuratierte Einstiege wie Neuerwerbungen anbieten.
+- **1.16** Ausstellungsort und aktuelle Zugänglichkeit eines Objekts zeigen.
+- **1.17** Objekte vergleichen, merken und zu eigenen Zusammenstellungen bündeln.
+- **2.4** Treffergründe mit passenden Textstellen oder Bildhinweisen erklären. K5 liefert die Treffergründe.
+- **2.6** Alternative Ergebnisansichten wie Liste, Tabelle, Karte, Zeitachse und visuelle Gruppen anbieten.
+- **2.7** Informationstiefe, Erklärungen und Sucheinstiege an den tatsächlichen Bedürfnissen der Nutzergruppen ausrichten.
+- **2.8** Nachnutzung gemeinsam planen, einschließlich Rechte, Downloads, Zitation, persistenter Links, Ergebnisexport, API und offener Daten.
+- **2.10** Fehler melden, Wissen ergänzen und weitere Beteiligungsformen zielgruppengerecht gestalten.
+- **3.2** Portalseiten für Personen, Orte und Ereignisse nach dem Vorbild der acht Themenschwerpunkte prüfen.
+- **3.3** Barrierefreiheit für Suche, Filter, Medien und Objekttexte berücksichtigen, einschließlich Tastatur, Screenreader und Alternativtexten.
+- **3.4** Mehrere Medienansichten, Zoom und Navigation auf dem vorhandenen IIIF-Angebot aufbauen.
+- **3.6** Mehrsprachigkeit der Oberfläche und der Objektinformationen getrennt planen.
+- **3.13** Einstieg ohne Suchbegriff, direktes Stöbern mit Filtern und Beispielanfragen ermöglichen.
+- **3.14** Umfang und Zusammensetzung des Onlinebestands über die vorhandenen Statistiken vermitteln.
+- **3.15** Rollen über typisierte Beziehungen in der geplanten Neo4j-Graphansicht und gegebenenfalls auf Personenseiten zeigen. Rollensuche siehe 3.19.
+- **3.25** Eigene Bilder als Suchvorlage hochladen. Zuerst Bedarf durch Zielgruppenanalyse klären, bei Bedarf in K5 umsetzen.
+- **3.27** Dynamische Facetten je Sammlung oder Objektart prüfen. Nutzen offen.
+- **3.28** UND und ODER bei der Filterauswahl verständlich anbieten. K5 setzt die Verknüpfung um.
+- **3.29** Trefferzahlen je Filterwert, aktive Filter, einzelne Entfernung und vollständiges Zurücksetzen gestalten.
+- **3.30** Einbeziehung und Darstellung bildloser Objekte in Trefferliste und Detailseite klären.
+- **3.31** Für geeignete Merkmale die Auswahl „mit“, „ohne“ und „beliebig“ anbieten, etwa für Transkriptionen oder Katalogtexte.
+- **3.32** Dieselbe Auswahl auf Audio, Video, 3D, mehrseitige und zoombare Digitalisate anwenden. Gemeinsam mit 3.31 behandeln.
+- **3.33** „Neu online“ und „zuletzt aktualisiert“ vom Erwerbungsdatum unterscheiden.
+- **3.34** Projekte und Sonderbestände als sammlungsübergreifende Filter prüfen.
+- **3.36** Felder, Statussymbole, Bildbeschnitt und Schnellansicht der Trefferkarten festlegen.
+- **3.39** Suchzustand teilen und bei Rückkehr aus der Detailansicht einschließlich Scrollposition wiederherstellen.
+- **3.40** Feldwerte mit Suche, Entitätsseiten und externen Normdaten verlinken.
+- **3.45** KI-Herkunft nachvollziehbar und zurückhaltend zeigen. Technische Details aus PostgreSQL bei Bedarf zugänglich machen.
+- **3.50** Einbindung in die Museumswebsite, Navigation und Zugang ohne Konto gestalten.
+- **3.51** Erfolg je Zielgruppe anhand konkreter Suchaufgaben, Trefferqualität, Antwortzeit und Verständlichkeit evaluieren.
+
+#### K2 – Datenexport und Mapping
+
+- **1.1** Werkfamilien, Serien, Vorlagen und Varianten im Originalbestand prüfen. Optional in K4 geometrische und visuelle Ähnlichkeit für Beziehungsvorschläge nutzen (Rang 1).
+- **1.2** Signaturen, Marken, Stempel und Aufkleber zuerst im Export prüfen. Später gegebenenfalls ein spezialisiertes Erkennungsmodell in K4 erproben.
+- **1.4** Stile, Epochen und kulturelle Zuordnungen mappen. Danach K4 analog zu den Themenschwerpunkten erproben. Relativ hohe Priorität.
+- **1.7** Maße, Gewicht, Format, Volumen, Messbezüge und Einheiten prüfen und mit K4 normalisieren. Hohe Priorität.
+- **1.9** Ausstellungen, Rezeption, Literatur und Forschung aus vorhandenen Feldern erschließen. K4 ergänzt belegte Passagen aus 2.4c.
+- **1.12** Sichtbaren Text auf Objektdigitalisaten prüfen. Vorhandene Transkriptionen erfassen, dann in K4 OCR einschließlich Spracherkennung untersuchen. Siehe 3.44.
+- **2.1** Alternative Benennungen, historische Titel, regionale und mehrsprachige Varianten erheben. Mit K3 fachlich einordnen.
+- **3.1** Zwei- bis dreistufiges Findbuch mit sammlungsspezifischen Bestandsgruppen abbilden. Ober- und Unterbegriffe der GND separat prüfen.
+- **3.21** Georeferenzierung von Ortsangaben und Koordinaten prüfen. K4 ergänzt Ortsvorschläge, K5 ermöglicht Umkreis- und Gebietssuche (2.3 und Rang 3).
+- **3.35** Hierarchische Objektbeziehungen wie Mappe und Einzelblatt prüfen. K5 gruppiert und zählt, K1 gestaltet die aufklappbare Darstellung.
+
+#### K3 – Kuratorische und fachliche Entscheidungen
+
+- **1.10** Zustand, Authentizität und Konservierung fachlich beurteilen. Keine automatische KI-Bewertung vorgesehen.
+- **1.14** Erschließungs- und Forschungsstand fachlich einordnen. Geringe Priorität.
+- **3.48** Kriterien für sensible Objekte und Inhalte festlegen. K1 greift die bereits besprochenen Hinweise, Disclaimer und Einwilligungen auf.
+
+#### K4 – KI-Anreicherung und Datenqualität
+
+- **1.3** Form, Dekoration und Ornamentik experimentell mit Bildanalyse erschließen. Bedarf offen.
+- **1.11** Berliner Ereignisse als Pilot mit mittlerer Priorität testen. Ereigniskatalog vorgeben oder aus den Pilotdaten ableiten. Überschneidungen mit der Website prüfen.
+- **2.3** Schlagworte aus Phase 1 gezielt auf „dargestellt“, „erwähnt“ und „Eigenschaft des Objekts“ prüfen. Erst danach über Nacharbeit entscheiden. NER und Graph separat betrachten.
+- **2.9** Informationsquellen je Aussage klassifizieren, etwa Museum, Publikation, Normdaten und KI-Synthese. Relativ hohe Priorität.
+- **3.5** Widersprüche und Lücken innerhalb eines Datensatzes und über Bestandsgruppen hinweg prüfen (Ränge 8 und 9). In K1 klären, wann die öffentliche Darstellung von Unsicherheit hilft.
+- **3.42** Quellenbasierte Objektbiografie zu Nutzung, Alltag und Gegenwartsbezug erproben (Ränge 10 und 11). Darstellung in K1, Eigentumsgeschichte in K6.
+- **3.43** Zeitzeugenaussagen bis zur Passage oder Zeitmarke verknüpfen (Rang 7). Direkten Objektbezug und thematische Nähe auch in K1 unterscheiden.
+- **3.44** OCR mit Seiten- und Positionsdaten speichern. K5 liefert Fundstellen, K1 hebt sie im IIIF-Viewer hervor.
+- **3.46** KI-Metadaten nach Herkunft, Konfidenz und Prüfstatus klassifizieren. In K5 die Wirkung auf Suche und Ranking steuerbar machen. In K1 eine getrennte Wahl des KI-Anteils für Suche und Anzeige prüfen.
+
+#### K5 – Hybride Suche und Retrieval
+
+Alle CIDOC-CRM-basierten Suchfunktionen gehören in K5. Die Darstellung der Beziehungen gehört in K1.
+
+- **2.2** Historische und diskriminierende Begriffe über heutige Entsprechungen auffindbar machen. Bereits angedacht, Umsetzung und Darstellung mit K1 abstimmen.
+- **2.5** Autovervollständigung, Tippfehlertoleranz und Vorschläge bei leeren Ergebnissen umsetzen.
+- **3.7** Expertensuche mit kombinierbaren Feldern und Operatoren ermöglichen.
+- **3.8** Wortlaut, Phrasen, Platzhalter und Ausschlüsse unterstützen und Suchsyntax erklären.
+- **3.9** Inventarnummern einschließlich alter Nummern und Schreibvarianten erkennen. Eindeutige Treffer direkt öffnen.
+- **3.10** Automatische hybride Suche und wählbare wörtliche oder semantische Suche gegeneinander prüfen.
+- **3.11** Suchumfang für Objektdaten, Begleittexte, Publikationen und Website-Inhalte festlegen.
+- **3.12** Personen, Orte, Institutionen und Ereignisse als eigenständige Treffer anbieten.
+- **3.16** Über verknüpfte biografische Merkmale wie Beruf, Lebenszeit und Wirkungsort recherchieren.
+- **3.17** Herstellungs-, Aufnahme-, Darstellungs-, Veröffentlichungs- und Erwerbungszeit getrennt durchsuchen.
+- **3.18** Suchlogik für ungefähre Datierungen und überlappende Zeitintervalle definieren.
+- **3.19** Rollenbasierte Entitätensuche über Ereignisse und Beziehungen umsetzen, etwa „von Zille“, „zeigt Zille“ oder „erwähnt Zille“ sowie Herstellungs-, Nutzungs- und Darstellungsorte (2.6 und Rang 12).
+- **3.20** Vorhandenes Berliner Straßenverzeichnis mit historischen Namen in die Suche einbinden. Gleichnamige Straßen und zeitliche Zuordnung berücksichtigen.
+- **3.22** Werkstoffe, Bildträger und Herstellungsverfahren getrennt recherchierbar machen.
+- **3.23** Objektart und dargestelltes Motiv unterscheiden, etwa einen Stuhl und eine Fotografie eines Stuhls.
+- **3.24** Bestehende Farbsuche um Kombinationen mehrerer Farben und gegebenenfalls deren Anteile erweitern. Bedarf für Farbpalettensuche prüfen.
+- **3.26** Gleiche Aufnahme, ähnliches Motiv und ähnliche Komposition unterscheiden (Rang 1). Auswahl und Erklärung mit K1 gestalten.
+- **3.37** Standardsortierung und Relevanzgewichtung bestimmen. K1 bietet die Auswahl und erklärt die Reihenfolge.
+- **3.38** Vollständige Filterergebnisse und begrenzte Ähnlichkeitstreffer auseinanderhalten. K1 kennzeichnet exakte und geschätzte Trefferzahlen.
+- **3.47** Abdeckung als Kriterium für die Bereitstellung neuer Filter festlegen. „Noch nicht untersucht“ und „Merkmal fehlt“ unterscheiden.
+
+#### K6 – Provenienz, Eigentumsverhältnisse und Objektstatus
+
+Dieser Bereich bündelt Datenprüfung, fachliche Bewertung, KI-Unterstützung, Recherche und Veröffentlichung. Anschluss an Rang 6.
+
+- **1.8** Erwerbungsart, Erwerbungsjahr, Schenkende, Sammler und Vorbesitz zuerst in den Quellen prüfen, danach KI-gestützt erschließen. Höchste Priorität.
+- **3.41** Provenienzketten mit Besitz-, Eigentumswechseln und Leihstationen chronologisch und objektübergreifend recherchierbar machen. Belege, Lücken, ungeklärte Verhältnisse und Restitutionsfragen sichtbar auseinanderhalten.
+- **3.49** Vermisste, gestohlene, geraubte und besonders geschützte Objekte fachlich unterscheiden. Kennzeichnung, Recherche und öffentliche Freigabe je Status klären.
