@@ -1,0 +1,55 @@
+{
+  "as_of": "2027-01-02",
+  "evidence": "operator_transcript_and_recovered_workspace_code_not_live",
+  "runs": [
+    {
+      "id": "obj_qa11_16_01",
+      "host_role": "netcup",
+      "status": "START_REPORTED_CURRENT_UNKNOWN",
+      "package": "OBJ_QA11_16_AIO.zip",
+      "package_sha256": "59f1606dba9d7159e287d09e104294b446803a5814bea97dcbfde12ad473dc78",
+      "source_sha256": "4ed97665f5eeed55a2ea90ab76272b28e2455f6e57d6db04e60d913362b631b5",
+      "archive": "OBJ_QA11_16_Ergebnisse.zip",
+      "archive_sha256": null,
+      "private_location_key": "QA11_16_NETCUP",
+      "expected_object_calls": 140,
+      "expected_schema_smokes_initial": 3,
+      "optional_arm": "QA07",
+      "checkpoint_pattern": "ARM/DIMENSION/obj_NN.json",
+      "next": "Read existing run and validate terminal status; never restart blindly",
+      "method": "OBJ_QA11_16_METHOD_2027-01-02.md"
+    },
+    {
+      "id": "ent_link_final01_01",
+      "host_role": "hetzner",
+      "status": "PILOT_PROPOSALS_NOT_VERIFIED",
+      "archive": "ENT_LINK_FINAL01_Ergebnisse.zip",
+      "archive_sha256": "540c0e5c281c5a2dda2f6be533a0d14531e762043c70fcb1216af3a4b14b68e4",
+      "next": "Preserve; no further linking"
+    },
+    {
+      "id": "ent_04a_full01_01",
+      "status": "COMPLETE_WITH_EXCLUSIONS",
+      "archive": "ENT_04A_FULL01_Ergebnisse.zip",
+      "archive_sha256": "2d3d3e2d89064812a09179a6c397e7f45375b5be8ad8aab8b2c7b6c134147fe0",
+      "next": "Preserve; no new extraction"
+    },
+    {
+      "id": "ent_04b_02",
+      "status": "COMPLETE_WITH_EXCLUSIONS",
+      "archive": "ENT_04B_R2_QWEN_Ergebnisse.zip",
+      "archive_sha256": "85292911ffd4b866837efe8fd737f87ca677e51a66e453fe8c38a969630b9824",
+      "next": "Preserve; no new extraction"
+    },
+    {
+      "id": "ENT_04A_POST01",
+      "status": "LOCAL_TEST_ONLY_NO_ACTIVE_ORDER",
+      "next": "No full scan; reconsider only on specific new evidence"
+    }
+  ],
+  "inventory_reports": {
+    "hetzner": "PENDING_OPERATOR",
+    "netcup": "PENDING_OPERATOR"
+  },
+  "historical_aggregates": "ENT_PILOT_AGGREGATES_2027-01-02.json"
+}
