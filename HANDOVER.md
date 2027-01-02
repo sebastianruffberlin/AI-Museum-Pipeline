@@ -17,13 +17,13 @@ Für jeden neuen Chat zuerst lesen:
 ## Sofortiger Anschluss
 
 - Betreiber nach dem **bestehenden** Netcup-Lauf QA11–16 fragen. Run
-  `obj_qa11_16_01`, zuletzt als gestartet gemeldet; aktueller Zustand unbekannt.
+  `obj_qa11_16_01`, zum Snapshot 18:23 MEZ 120/140 Sollaufträge in vollständigen Dimensionssummaries; Muse noch ohne Terminalbeleg.
   Keine doppelte Inferenz. Abschlussarchiv und SHA, Log-Ende, 140 Sollaufträge,
   technische Ausschlüsse und die getrennten Schema-Smokes bilanzieren.
 - Die sechs Blinddateien existierten als erzeugte private Artefakte. Es ist nicht
   nachgewiesen, dass alle 18 Antworten vorliegen. Vor externer Übermittlung
   bestehende Freigabe und Datenklasse prüfen. Keine Vorbefunde im Blindprompt.
-- Parallel nur lesende Host-Inventur (siehe OPERATIONS). Keine Modelle laden,
+- Beide lesenden Host-Inventuren liegen vor, siehe [Befund](docs/HOST_INVENTORY_2027-01-02.md). Keine Modelle laden,
   keinen DB-Schreibzugriff, kein Neustart oder Cleanup.
 - Rang 2.4a/b und Linking abgeschlossen als Pilot, nicht fachlich verifiziert.
   2.4c pausiert; keine LINK10+-Läufe oder neue NER-Runde. SAM/VFM nicht neu
