@@ -1,14 +1,14 @@
 # Verbindlicher aktueller Arbeitsstand
 
-Stand 02.01.2027. Beleg: Betreiberlogs im [Pilotabschluss](ENT_STATUS_2027-01-02_FINAL.md)
+Stand 02.01.2027, einschließlich [Betreiberinventuren 18:23/18:29 MEZ](HOST_INVENTORY_2027-01-02.md). Beleg: Betreiberlogs im [Pilotabschluss](ENT_STATUS_2027-01-02_FINAL.md)
 und [QA-Methodenvertrag](OBJ_QA11_16_METHOD_2027-01-02.md), nicht Live-Abfrage.
 Bei Konflikten gilt diese Seite für Arbeitsfreigaben, der datierte Fachbericht
 für historische Messwerte. [Laufregister](RUN_REGISTER.json).
 
 | Block | Status | Nächster Schritt |
 |---|---|---|
-| QA11–16 / Netcup | gestartet gemeldet, Ende unbekannt | bestehenden Run identifizieren, Ende/Archiv/SHA abwarten, auswerten |
-| Handover | H01–H04 lokal vorbereitet und dokumentiert | Betreiber-Inventuren durchführen; private Rückgabe prüfen |
+| QA11–16 / Netcup | Run identifiziert; QA05/06 120/140 Sollaufträge in vollständigen Dimensionssummaries; QA08 noch ohne terminalen Beleg | Ende/Archiv/SHA abwarten, auswerten |
+| Handover | H01–H04 dokumentiert; beide begrenzten Inventuren erhalten und ausgewertet | visuelle Code-/Ergebnisarchive später gezielt sichern; PG-Strukturabfrage offen |
 | 2.4a FULL01 | Pilot abgeschlossen mit Ausschlüssen | keine erneute NER |
 | 2.4b R2 Qwen | Pilot abgeschlossen mit Ausschlüssen | keine erneute NER |
 | LINK_FINAL01 / Hetzner | Pilot konsolidiert; eingefroren | Archiv bewahren, keine LINK10-Runde |
@@ -26,5 +26,4 @@ Die H100-Referenz und aktuelle Experimentierhosts sind verschiedene Ebenen.
 Kein neues Budget, keine externen API-Aufrufe, keine produktive Übernahme.
 
 **Nächster zulässiger Schritt:** bestehendes QA-Ergebnis oder Statusmeldung
-entgegennehmen und QA-Matrix prüfen. Betreiber liefert zusätzlich die zwei
-privaten Inventarberichte. Offene Betriebsfragen stehen im Review-Folgeplan.
+entgegennehmen und QA-Matrix prüfen. Beide privaten Inventarberichte liegen vor. Hetzner Root 96 %; vor neuer Last Platz prüfen. Offene Betriebsfragen stehen im Review-Folgeplan.
