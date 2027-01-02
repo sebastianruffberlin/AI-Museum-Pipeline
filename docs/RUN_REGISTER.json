@@ -1,11 +1,11 @@
 {
   "as_of": "2027-01-02",
-  "evidence": "operator_transcript_and_recovered_workspace_code_not_live",
+  "evidence": "operator_transcript_and_partial_host_inventory_not_live",
   "runs": [
     {
       "id": "obj_qa11_16_01",
       "host_role": "netcup",
-      "status": "START_REPORTED_CURRENT_UNKNOWN",
+      "status": "PARTIAL_SNAPSHOT_NOT_TERMINAL",
       "package": "OBJ_QA11_16_AIO.zip",
       "package_sha256": "59f1606dba9d7159e287d09e104294b446803a5814bea97dcbfde12ad473dc78",
       "source_sha256": "4ed97665f5eeed55a2ea90ab76272b28e2455f6e57d6db04e60d913362b631b5",
@@ -17,7 +17,11 @@
       "optional_arm": "QA07",
       "checkpoint_pattern": "ARM/DIMENSION/obj_NN.json",
       "next": "Read existing run and validate terminal status; never restart blindly",
-      "method": "OBJ_QA11_16_METHOD_2027-01-02.md"
+      "method": "OBJ_QA11_16_METHOD_2027-01-02.md",
+      "observed_utc": "2027-01-02T17:23:07.857670+00:00",
+      "complete_dimension_calls": 120,
+      "qa08_status": "IN_PROGRESS_INDICATIONS_NO_TERMINAL_EVIDENCE",
+      "partial_results": "QA11_16_PARTIAL_2027-01-02.json"
     },
     {
       "id": "ent_link_final01_01",
@@ -48,8 +52,18 @@
     }
   ],
   "inventory_reports": {
-    "hetzner": "PENDING_OPERATOR",
-    "netcup": "PENDING_OPERATOR"
+    "hetzner": {
+      "status": "RECEIVED_PARTIAL_SCAN",
+      "observed_utc": "2027-01-02T17:29:56.136018+00:00",
+      "artifact_count": 273,
+      "scan_complete": false
+    },
+    "netcup": {
+      "status": "RECEIVED_PARTIAL_SCAN",
+      "observed_utc": "2027-01-02T17:23:07.857670+00:00",
+      "artifact_count": 362,
+      "scan_complete": false
+    }
   },
   "historical_aggregates": "ENT_PILOT_AGGREGATES_2027-01-02.json"
 }
