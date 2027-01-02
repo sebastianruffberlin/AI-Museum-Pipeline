@@ -1,6 +1,6 @@
 # ENT und Objekt-QA – Gesamtstand und Übergabe (02.01.2027)
 
-**Maßgeblicher Arbeitsstand für die experimentellen Erweiterungen auf dem Post01-Arbeitsbranch.** Ergänzt und aktualisiert den [Stand vom 01.01.2027](ENT_STATUS_2027-01-01.md), der die Vorarbeiten seit 30.12. dokumentiert, sowie die [2.4b-Quellenentscheidung und Vollständigkeitsprüfung](ENT_04B_QUELLEN_AUDIT_2027-01-01.md). Stand nach übermittelten Betreiber-Logs und geprüften privaten Ergebnisarchiven, keine erneute Live-Infrastrukturabfrage. Keine Objekttexte, Inventarnummern, Rohantworten, privaten Zugangsdaten oder Normdaten-Einzellabels in diesem öffentlichen Repository.
+**Historischer Zwischenstand vor LINK06.** Dieser Bericht bleibt als Mess- und Arbeitsprotokoll erhalten. Offene Anschlussaufträge und damalige Statusangaben sind durch den [Pilotabschluss und aktuellen Arbeitsstand](ENT_STATUS_2027-01-02_FINAL.md) supersediert: 2.4a/2.4b und LINK_FINAL01 abgeschlossen, 2.4c pausiert, QA11–16 läuft. Ergänzt und aktualisiert den [Stand vom 01.01.2027](ENT_STATUS_2027-01-01.md), der die Vorarbeiten seit 30.12. dokumentiert, sowie die [2.4b-Quellenentscheidung und Vollständigkeitsprüfung](ENT_04B_QUELLEN_AUDIT_2027-01-01.md). Stand nach übermittelten Betreiber-Logs und geprüften privaten Ergebnisarchiven, keine erneute Live-Infrastrukturabfrage. Keine Objekttexte, Inventarnummern, Rohantworten, privaten Zugangsdaten oder Normdaten-Einzellabels in diesem öffentlichen Repository.
 
 ## 1. Status und nächste Entscheidungen
 
