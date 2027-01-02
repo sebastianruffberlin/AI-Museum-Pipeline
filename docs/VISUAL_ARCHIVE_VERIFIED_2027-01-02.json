@@ -1,0 +1,270 @@
+{
+  "archive": "VISUAL_EXPERIMENTARCHIV_01.zip",
+  "bytes": 362783362,
+  "sha256": "e4da01caa78513538e2b275876b80e92f70055f32589a07fcd2e151bd6a02f01",
+  "outer_crc_ok": true,
+  "members": [
+    {
+      "name": "HOI_01_AIO.zip",
+      "bytes": 19539,
+      "sha256": "898c429bbaf43a4192adb70f4c8bf6ecb0a8bfabdad54927589f9363d2a0b0de",
+      "zip_members": 11,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "hoi_01/HOI_01_Abschluss_Transfer.zip",
+      "bytes": 6889307,
+      "sha256": "67b6af40992f1873edec0645b5e43a230da11f31763418ed0027cb6d58d8dffb",
+      "zip_members": 62,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "hoi_01/HOI_01_Ergebnisse.zip",
+      "bytes": 388629,
+      "sha256": "ce2613a9c3e19fdcfbd590789ee04151cd24e0e0849e810bfc6405254a9579ab",
+      "zip_members": 187,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "hoi_01/HOI_01_Remaining_Ergebnisse.zip",
+      "bytes": 610809,
+      "sha256": "8df1a8e1c4443cb7607570e37090f32b53ef23e8784c2166309a0c00cb0fa63b",
+      "zip_members": 249,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "hoi_01/HOI_01_SLHOI_ZeroShot_Ergebnisse.zip",
+      "bytes": 272178,
+      "sha256": "dc396ecb700e98ce1e535a15be494bc5202efe26e20298de31b0ef524d982f66",
+      "zip_members": 64,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "HOI_01_Remaining_AIO.zip",
+      "bytes": 11388,
+      "sha256": "b92ef6dea2bb5b48cb0c52e5efc3572277883cd8a3fc430fffbc626e2531f6b4",
+      "zip_members": 7,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "HOI_01_SLHOI_ZeroShot_AIO.zip",
+      "bytes": 6310,
+      "sha256": "19527d129d1c2e31d553c573b922cfb216cf70c2937ce51054e543c9666482f7",
+      "zip_members": 5,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "POSE_01_AIO.zip",
+      "bytes": 8658,
+      "sha256": "4e1907d662988a276a4533cbc10c5ae2349c1660319d2885495ca92c4aa660b5",
+      "zip_members": 7,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "POSE_01_Kohorte.zip",
+      "bytes": 4850,
+      "sha256": "6ee05fb5ec9438ec65eebd61e1879d0b2665a373fddcb4859b1e2597febca2a7",
+      "zip_members": 3,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "pose_01/POSE_01_Ergebnisse.zip",
+      "bytes": 71491446,
+      "sha256": "cb9251ca30b60dbd0fafd643e918c6e1a353545b4304711a7d9e62357214f6e3",
+      "zip_members": 902,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": null
+    },
+    {
+      "name": "pose_01/POSE_01_Review.zip",
+      "bytes": 1206027,
+      "sha256": "43620d6f0010c3aba1cf7e3cc6d05f9918c66a0b02fbbec300d1995c394fb9b9",
+      "zip_members": 6,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "pose_01/pose_02/POSE_02_Selection_01.zip",
+      "bytes": 1233741,
+      "sha256": "58b70049f8926efb5387edcd4479b6b891a30f3b74857592a91d71bfa688b098",
+      "zip_members": 3,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "pose_01/pose_02/run01/POSE_02_Blind_Reference.zip",
+      "bytes": 20199116,
+      "sha256": "bca99692a3aa79f486e3e31d02adcbccc94b72bf79861cb4972e318f5c479667",
+      "zip_members": 3,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": null
+    },
+    {
+      "name": "pose_01/pose_02/run01/POSE_02_Ergebnisse.zip",
+      "bytes": 114378655,
+      "sha256": "bf63cc7c75e2ad9640224c30f025ac7ca9053c9a6d4c9ee728329ee3c4da963f",
+      "zip_members": 2020,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": null
+    },
+    {
+      "name": "pose_01/POSE_02_Stichprobe.zip",
+      "bytes": 55241,
+      "sha256": "70d9f33d669ac7f1f6ad3d250493edc0b0886c9d25ffc56ea0e381c4e455524a",
+      "zip_members": 5,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "POSE_01_Remaining_AIO.zip",
+      "bytes": 13205,
+      "sha256": "1ce96d78b6d11d9ad37b3e39708c81d187f29dbb58c782a5a2f8b663b9fdb714",
+      "zip_members": 10,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "POSE_02_Netcup_AIO.zip",
+      "bytes": 1246773,
+      "sha256": "2cd3356ea118e99ee078d0d72dd3fb3dc175bf29ddfb2c185a2f44f62396ceaf",
+      "zip_members": 9,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "SAM_GND_Hybrid_01_AIO.zip",
+      "bytes": 19856,
+      "sha256": "a4095f0a5f5cc4dc7ef29d149021c40ff985bcd839328bb65d1eeafacadf9ec0",
+      "zip_members": 9,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "SAM_GND_Pilot09_AIO.zip",
+      "bytes": 209772,
+      "sha256": "62b23783e278da7c30f7c391671fb9f8317bf9f15d09ee4c7a5e6a31ffda8b55",
+      "zip_members": 14,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "SAM_P09_Ergebnisse.zip",
+      "bytes": 1814684,
+      "sha256": "c16f89246c14bf847f00068eb6a14030487af16d4ce0294b17da012163d5dd8c",
+      "zip_members": 8,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "SGG_01_AIO.zip",
+      "bytes": 19242,
+      "sha256": "67f5f3e0de7fce1920d7c3d42d3204495cd6b2aef5e818cd38e5b59901ddd8c5",
+      "zip_members": 12,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "sgg_01/SGG_01_Ergebnisse.zip",
+      "bytes": 1190661,
+      "sha256": "a0c86546dde531c7ca03a245bd3a33d9a1a866f4708c12077463c0755e37bd64",
+      "zip_members": 500,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "VFM_01_AIO.zip",
+      "bytes": 28648,
+      "sha256": "3ef2099fd93ee432304c4c6c19a7f57332f8cb2802fb895a04e5ab37a475af6a",
+      "zip_members": 12,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "vfm_01/VFM_01_Ergebnisse.zip",
+      "bytes": 38110381,
+      "sha256": "6747219cf27c5a0af4726e93fce554a95102115b47afb5f12a4552eebb2ac9c0",
+      "zip_members": 2083,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": null
+    },
+    {
+      "name": "VFM_02_AIO.zip",
+      "bytes": 23124,
+      "sha256": "577e156a36c354a0fce6ff4db0ff6acba827f33d3c3ad206c5b26fba36387994",
+      "zip_members": 7,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "vfm_02/VFM_02_Ergebnisse.zip",
+      "bytes": 42928908,
+      "sha256": "5bd9f5975d50415f3cd1c7bf99fb0f9c1641513707b7f18c5d31a571a79aa184",
+      "zip_members": 33333,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": null
+    },
+    {
+      "name": "VFM_03_AIO.zip",
+      "bytes": 13507,
+      "sha256": "1f12abbc2ad52d790d988c44b7d90eb6c426b562a2900c9117e0f41f30729ef7",
+      "zip_members": 7,
+      "crc_ok": true,
+      "prior_inventory_size_match": true,
+      "prior_inventory_sha_match": true
+    },
+    {
+      "name": "vfm_03/VFM_03_Ergebnisse_vor_Resume.zip",
+      "bytes": 27367827,
+      "sha256": "c2ae40b95a7b9f88da9fcee106b9b9858846bfa6a93762e9f5cc0387b6d6ecfb",
+      "zip_members": 683,
+      "crc_ok": true,
+      "prior_inventory_size_match": null,
+      "prior_inventory_sha_match": null
+    },
+    {
+      "name": "vfm_03/VFM_03_Ergebnisse.zip",
+      "bytes": 33015568,
+      "sha256": "3a61c8dea8ba02882f51fcfd850339938097fc523e97376496b70f5fcd23d03d",
+      "zip_members": 792,
+      "crc_ok": true,
+      "prior_inventory_size_match": null,
+      "prior_inventory_sha_match": null
+    }
+  ],
+  "scope": "private archive received, contents verified by ZIP CRC and SHA; no model replay, no human quality validation"
+}
