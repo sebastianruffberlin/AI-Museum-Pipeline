@@ -1,5 +1,7 @@
 # Roadmap
 
+**Statusvorrang:** [HANDOVER](../HANDOVER.md), [STATUS](STATUS.md) und [Entscheidungen](DECISIONS.md). Historische Versuchspläne unten sind keine neuen Laufaufträge.
+
 ## Erledigt
 
 - modulare Python-Pipeline und Profil-Architektur;
@@ -92,7 +94,7 @@ Pilotbefunde, offene Gates und Anschlussentscheidungen siehe
 Datenmodell, SAM-A+B-Pipeline, vier optionale Module, Regression und kontrollierter
 Integrationslauf sind ein separater Implementierungsblock. Keine neue Modellrunde
 vorgesehen. Forschung zunächst mit Rang 2 auf der normalen CPU-Orchestrator-Instanz;
-keine zusätzlichen Netcup-/GPU-Läufe.
+keine zusätzlichen Netcup-/GPU-Läufe für Rang 1 ohne neue Freigabe; der separat freigegebene QA-Lauf ist davon nicht betroffen.
 
 ### Rang 2 – Entitätserschließung (Personen/Organisationen, Orte, Datierungen)
 
@@ -143,12 +145,12 @@ Fundort getrennt prüfen. Historische Ortsgrenzen und Genauigkeit erhalten.
 
 #### 2.4 Bereits erwähnte Entitäten erkennen
 
-Vier Methoden auf identischen Textgrundlagen getrennt testen:
+Historischer Versuchsplan (bereits explorativ ausgeführt; kein neuer Auftrag). Vier Methoden auf identischen Textgrundlagen getrennt testen:
 1. Wörterbuch-/Katalogsuche (Aho-Corasick vor OpenSearch; sowohl kuratierte Suchräume als auch **vollständige vier lokale GND-Indizes** in DICT02, ohne Berlin-Vorfilter. OpenSearch erst für gefundene Kandidaten; keine Identitätsbehauptung aus Texttreffer).
 2. Klassisch trainierte BERT/RoBERTa/Flair-NER mit festem Labelset.
 3. Schema-gesteuerte Zero-Shot-NER (GLiNER-Familie und vergleichbare Encoder).
 4. Generative Extraktion mit LLM/Extractor-SLM (LLM01 R1 Gemma/Qwen und NuExtract R2 ausgewertet).
-Für Zeitangaben zusätzlich HeidelTime. Den zusätzlichen Ertrag und Fehlzuordnungen je Quelle messen.
+HeidelTime im Freitext diagnostisch geprüft (TIME01); keine erneute Modellrunde. Den zusätzlichen Ertrag und Fehlzuordnungen je Quelle perspektivisch messen.
 
 - **2.4a** Alle musealen Objektfelder einschließlich Beschreibung und Kontext.
 - **2.4b** KI-Quellstrom separat: master_caption, res_qwen, res_gemma, transkription, Schwerpunkt-Synthese und grüne/gelbe Schwerpunkt-Hauptbegründung. Exakt gleiche Texte einmal extrahieren, alle Herkunftsreferenzen bewahren. Keine zusätzliche NER auf vorhandenen GND-Schlagworten, abgeleiteten visuellen/kontextuellen Textprojektionen oder Machine Heart. [Quellenentscheidung und Audit](ENT_04B_QUELLEN_AUDIT_2027-01-01.md).
@@ -264,7 +266,7 @@ Review-Status speichern; LLM-Befund ist kein gesicherter Fehlernachweis.
 
 **OBJ_QA01–10 (02.01.):** Python-Screening A (Original, 330 Flags), B (A+KI, 686 zusätzliche Flags); C (externe Quellen) nicht verfügbar und pausiert. Drei lokale LLM-Dimensionen am selben TOP10 abgeschlossen: temporal, geografisch, Person/Rolle. Qwen3.6-35B-A3B derzeit Standard, Qwen4 Vergleich, Gemma26B Reserve, Muse Glimmer für komplexes Reasoning; Qwen9B/Gemma12B für gleichartige Routinetests pausieren. Keine modellübergreifende Goldgenauigkeit nachgewiesen, keine Korrekturen. A/B/C getrennt. [Modellbefunde und Laufzeiten](ENT_STATUS_2027-01-02.md).
 
-**OBJ_QA11–16 (02.01.): läuft auf Netcup.** Material/Technik, Maße/Mengen, Objektart/Funktion/Motiv, Provenienz/Erwerbung, Ereignis/Institution, Inschrift/Identifikator. Dieselben zehn Objekte auf A; Qwen3.6 und Qwen4 alle sechs, Muse nur Provenienz und Ereignisse, Gemma26B optional. 140 lokale Aufrufe geplant; 12 lokale Tests bestanden, keine realen QA11–16-Ergebnisse übermittelt. Drei externe Blindvergleiche je Dimension als ergänzende Vergleichsstimmen, kein Gold; keine Web-/Toolrecherche im vorgesehenen Vergleich. [Methodenvertrag und Systemprompts](OBJ_QA11_16_METHOD_2027-01-02.md). Nach Abschluss auswerten, keine ungeprüfte Vollskalierung.
+**OBJ_QA11–16 (02.01.): Start auf Netcup gemeldet, Live-Status nicht geprüft.** Material/Technik, Maße/Mengen, Objektart/Funktion/Motiv, Provenienz/Erwerbung, Ereignis/Institution, Inschrift/Identifikator. Dieselben zehn Objekte auf A; Qwen3.6 und Qwen4 alle sechs, Muse nur Provenienz und Ereignisse, Gemma26B optional. 140 lokale Aufrufe geplant; 12 lokale Tests bestanden, keine realen QA11–16-Ergebnisse übermittelt. Drei externe Blindvergleiche je Dimension als ergänzende Vergleichsstimmen, kein Gold; keine Web-/Toolrecherche im vorgesehenen Vergleich. [Methodenvertrag und Systemprompts](OBJ_QA11_16_METHOD_2027-01-02.md). Nach Abschluss auswerten, keine ungeprüfte Vollskalierung.
 
 ### Rang 10 – Gegenwartsbezug
 
@@ -294,7 +296,7 @@ Kein aktueller Produktionspfad. Nicht mit visueller Dokumentvektorisierung
 verwechseln.
 
 Ränge 6–9 in der Reihenfolge der besprochenen Ergänzungen eingeordnet; 10 und 11
-explizit benannt. Für Ränge 6–11 noch keine Modell- oder Compute-Freigabe.
+explizit benannt. Für neue, noch nicht ausdrücklich beauftragte Versuche in Rängen 6–11 keine Modell- oder Compute-Freigabe; Rang 8 Audit und Rang 9 QA01–16 sind dokumentierte Einzelaufträge, keine Folgefreigabe.
 
 Weitere Vorschläge sind dokumentiert, aber zurückgestellt:
 [Recherche-Backlog](ANALYSIS_MODULE_POTENTIALS_2026-12-24.md#zurückgestellt-keine-neue-eigenständige-pilotpriorität).
