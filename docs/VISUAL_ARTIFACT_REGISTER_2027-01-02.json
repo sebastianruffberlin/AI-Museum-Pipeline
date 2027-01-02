@@ -1,0 +1,138 @@
+{
+  "observed_utc": "2027-01-02T17:23:07.857670+00:00",
+  "scope": "partial host inventory; located only, not retrieved or restored",
+  "artifacts": [
+    {
+      "filename": "HOI_01_AIO.zip",
+      "bytes": 19539,
+      "sha256_observed": "898c429bbaf43a4192adb70f4c8bf6ecb0a8bfabdad54927589f9363d2a0b0de",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "HOI_01_Remaining_AIO.zip",
+      "bytes": 11388,
+      "sha256_observed": "b92ef6dea2bb5b48cb0c52e5efc3572277883cd8a3fc430fffbc626e2531f6b4",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "HOI_01_SLHOI_ZeroShot_AIO.zip",
+      "bytes": 6310,
+      "sha256_observed": "19527d129d1c2e31d553c573b922cfb216cf70c2937ce51054e543c9666482f7",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "POSE_01_AIO.zip",
+      "bytes": 8658,
+      "sha256_observed": "4e1907d662988a276a4533cbc10c5ae2349c1660319d2885495ca92c4aa660b5",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "POSE_01_Remaining_AIO.zip",
+      "bytes": 13205,
+      "sha256_observed": "1ce96d78b6d11d9ad37b3e39708c81d187f29dbb58c782a5a2f8b663b9fdb714",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "POSE_02_Netcup_AIO.zip",
+      "bytes": 1246773,
+      "sha256_observed": "2cd3356ea118e99ee078d0d72dd3fb3dc175bf29ddfb2c185a2f44f62396ceaf",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "SAM_GND_Hybrid_01_AIO.zip",
+      "bytes": 19856,
+      "sha256_observed": "a4095f0a5f5cc4dc7ef29d149021c40ff985bcd839328bb65d1eeafacadf9ec0",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "SAM_GND_Pilot09_AIO.zip",
+      "bytes": 209772,
+      "sha256_observed": "62b23783e278da7c30f7c391671fb9f8317bf9f15d09ee4c7a5e6a31ffda8b55",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "SAM_P09_Ergebnisse.zip",
+      "bytes": 1814684,
+      "sha256_observed": "c16f89246c14bf847f00068eb6a14030487af16d4ce0294b17da012163d5dd8c",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "SGG_01_AIO.zip",
+      "bytes": 19242,
+      "sha256_observed": "67f5f3e0de7fce1920d7c3d42d3204495cd6b2aef5e818cd38e5b59901ddd8c5",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "VFM_01_AIO.zip",
+      "bytes": 28648,
+      "sha256_observed": "3ef2099fd93ee432304c4c6c19a7f57332f8cb2802fb895a04e5ab37a475af6a",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "VFM_02_AIO.zip",
+      "bytes": 23124,
+      "sha256_observed": "577e156a36c354a0fce6ff4db0ff6acba827f33d3c3ad206c5b26fba36387994",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "VFM_03_AIO.zip",
+      "bytes": 13507,
+      "sha256_observed": "1f12abbc2ad52d790d988c44b7d90eb6c426b562a2900c9117e0f41f30729ef7",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "HOI_01_Abschluss_Transfer.zip",
+      "bytes": 6889307,
+      "sha256_observed": "67b6af40992f1873edec0645b5e43a230da11f31763418ed0027cb6d58d8dffb",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "HOI_01_Ergebnisse.zip",
+      "bytes": 388629,
+      "sha256_observed": "ce2613a9c3e19fdcfbd590789ee04151cd24e0e0849e810bfc6405254a9579ab",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "HOI_01_Remaining_Ergebnisse.zip",
+      "bytes": 610809,
+      "sha256_observed": "8df1a8e1c4443cb7607570e37090f32b53ef23e8784c2166309a0c00cb0fa63b",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "HOI_01_SLHOI_ZeroShot_Ergebnisse.zip",
+      "bytes": 272178,
+      "sha256_observed": "dc396ecb700e98ce1e535a15be494bc5202efe26e20298de31b0ef524d982f66",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "POSE_01_Ergebnisse.zip",
+      "bytes": 71491446,
+      "sha256_observed": null,
+      "host_role": "netcup"
+    },
+    {
+      "filename": "POSE_02_Ergebnisse.zip",
+      "bytes": 114378655,
+      "sha256_observed": null,
+      "host_role": "netcup"
+    },
+    {
+      "filename": "SGG_01_Ergebnisse.zip",
+      "bytes": 1190661,
+      "sha256_observed": "a0c86546dde531c7ca03a245bd3a33d9a1a866f4708c12077463c0755e37bd64",
+      "host_role": "netcup"
+    },
+    {
+      "filename": "VFM_01_Ergebnisse.zip",
+      "bytes": 38110381,
+      "sha256_observed": null,
+      "host_role": "netcup"
+    },
+    {
+      "filename": "VFM_02_Ergebnisse.zip",
+      "bytes": 42928908,
+      "sha256_observed": null,
+      "host_role": "netcup"
+    }
+  ]
+}
