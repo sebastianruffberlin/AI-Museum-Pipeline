@@ -1,0 +1,94 @@
+{
+  "observed_utc": "2027-01-02T17:23:07.857670+00:00",
+  "scope": "historical QA weights manifests; filenames and sizes observed, no fresh GGUF hashing",
+  "runtime_qa11_16": {
+    "id": "sha256:32ba20005892c83df1b9f609a27b5ccf58aa45e2f7539694a95c7dc971548461",
+    "version": "version: 1.3.0-dev (build 13880, commit 2836c22f3)\nbuilt with GNU 15.2.0 for Linux x86_64"
+  },
+  "models": {
+    "QA03": {
+      "repo": "unsloth/Qwen3.5-9B-GGUF",
+      "revision": "prior-local-run",
+      "files": [
+        {
+          "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+          "bytes": 5680522464,
+          "sha256_from_manifest": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+          "observed_size_matches": true
+        }
+      ]
+    },
+    "QA04": {
+      "repo": "ggml-org/gemma-4-12B-it-GGUF",
+      "revision": "prior-local-run",
+      "files": [
+        {
+          "filename": "gemma-4-12B-it-Q4_0.gguf",
+          "bytes": 7219673216,
+          "sha256_from_manifest": "3712b9bd32cae83a22f67ee7a4466d8d7a4f21646ac8a07d19bf9418e8767a70",
+          "observed_size_matches": true
+        }
+      ]
+    },
+    "QA05": {
+      "repo": "ggml-org/Qwen3.6-35B-A3B-GGUF",
+      "revision": "52f9f9b8052fb9c8b69bba4a95eda0f319ac3d2a",
+      "files": [
+        {
+          "filename": "Qwen3.6-35B-A3B-Q4_K_M.gguf",
+          "bytes": 20542732576,
+          "sha256_from_manifest": "f4ffe03c9139e6a905a5d346f77d9fabdd179367c3280dfd005d1e75ca5ed8c8",
+          "observed_size_matches": true
+        }
+      ]
+    },
+    "QA06": {
+      "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
+      "revision": "3491e7cd686ae33d406931faf76db98fc6cb9c06",
+      "files": [
+        {
+          "filename": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+          "bytes": 10948032,
+          "sha256_from_manifest": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+          "observed_size_matches": true
+        },
+        {
+          "filename": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+          "bytes": 27989660224,
+          "sha256_from_manifest": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634",
+          "observed_size_matches": true
+        },
+        {
+          "filename": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+          "bytes": 4897230240,
+          "sha256_from_manifest": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+          "observed_size_matches": true
+        }
+      ]
+    },
+    "QA07": {
+      "repo": "ggml-org/gemma-4-26B-A4B-it-GGUF",
+      "revision": "1ca99aae748b4b01f609fa51eb23682ee5f00b85",
+      "files": [
+        {
+          "filename": "gemma-4-26B-A4B-it-Q4_0.gguf",
+          "bytes": 14618145824,
+          "sha256_from_manifest": "d208665ab1cd3a69f7a9a4bc59430e8448c8093d9b06334f566ac59d6d504a03",
+          "observed_size_matches": true
+        }
+      ]
+    },
+    "QA08": {
+      "repo": "ggml-org/Muse-Glimmer-1.5-30B-GGUF",
+      "revision": "4d7120d7c9272fb8b6a99856c30d1a551dcbc2aa",
+      "files": [
+        {
+          "filename": "Muse-Glimmer-1.5-30B-Q4_K_M.gguf",
+          "bytes": 19246235712,
+          "sha256_from_manifest": "46f1b94507d91fe7ffe943504e99e6c82dd763ba7cb380de85d9f6cbca16719a",
+          "observed_size_matches": true
+        }
+      ]
+    }
+  }
+}
