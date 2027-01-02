@@ -1,5 +1,7 @@
 # ENT – konsolidierter Arbeits- und Übergabestand (01.01.2027)
 
+**Aktualisierung 02.01.2027:** Maßgeblicher aktueller Arbeitsstand ist der [Pilotabschluss LINK_FINAL01](ENT_STATUS_2027-01-02_FINAL.md). Die historischen Befunde dieses Dokuments bleiben erhalten; 2.4a/2.4b abgeschlossen, 2.4c pausiert, QA11–16 läuft.
+
 **Historischer Checkpoint. Aktuelle Fortführung und korrigierte Laufstände: [Gesamtstand 02.01.2027](ENT_STATUS_2027-01-02.md).**
 
 **Stand zum damaligen Checkpoint.** Zeitraum seit Commit
