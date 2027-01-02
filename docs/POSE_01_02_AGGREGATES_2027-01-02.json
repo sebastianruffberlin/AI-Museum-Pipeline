@@ -1,0 +1,307 @@
+{
+  "pose01": {
+    "candidate_review": {
+      "population": 1898,
+      "seed": 42,
+      "target": {
+        "photo": 10,
+        "graphic": 8,
+        "painting": 6,
+        "figure": 6,
+        "challenge": 5,
+        "negative_candidate": 5
+      },
+      "actual": {
+        "photo": 10,
+        "graphic": 8,
+        "painting": 6,
+        "figure": 6,
+        "challenge": 5,
+        "negative_candidate": 5
+      },
+      "pool_counts": {
+        "photo": 59,
+        "graphic": 96,
+        "painting": 7,
+        "figure": 24,
+        "challenge": 416,
+        "negative_candidate": 955,
+        "other_positive": 4
+      },
+      "skips": {
+        "no suitable proposal or coordinate mismatch": 337
+      },
+      "boxes": 50,
+      "score_min": 0.3,
+      "min_box_px": 24,
+      "iou_dedup": 0.65,
+      "max_boxes_per_image": 5,
+      "reference": "unvalidated SAM3 proposals; negative candidates are not confirmed negatives"
+    },
+    "models": {
+      "rtmw-m": {
+        "states": {
+          "OK": 26,
+          "NO_PERSON_BOX": 14
+        },
+        "boxes": 29,
+        "seconds_sum_ok": 0.3471,
+        "median_seconds_ok": 0.0115,
+        "max_reported_rss_kib": 273036
+      },
+      "rtmw-l": {
+        "states": {
+          "OK": 26,
+          "NO_PERSON_BOX": 14
+        },
+        "boxes": 29,
+        "seconds_sum_ok": 1.2327,
+        "median_seconds_ok": 0.04065,
+        "max_reported_rss_kib": 688240
+      },
+      "rtmw-x": {
+        "states": {
+          "OK": 26,
+          "NO_PERSON_BOX": 14
+        },
+        "boxes": 29,
+        "seconds_sum_ok": 1.8635,
+        "median_seconds_ok": 0.065,
+        "max_reported_rss_kib": 1035960
+      },
+      "rtmpose-l-humanart": {
+        "states": {
+          "OK": 26,
+          "NO_PERSON_BOX": 14
+        },
+        "boxes": 29,
+        "seconds_sum_ok": 1.7947,
+        "median_seconds_ok": 0.0612,
+        "max_reported_rss_kib": 598992
+      },
+      "vitpose-h-humanart": {
+        "states": {
+          "OK": 26,
+          "NO_PERSON_BOX": 14
+        },
+        "boxes": 29,
+        "seconds_sum_ok": 33.4989,
+        "median_seconds_ok": 1.18375,
+        "max_reported_rss_kib": 5365092
+      },
+      "sapiens2-0.4b": {
+        "states": {
+          "OK": 26,
+          "NO_PERSON_BOX": 14
+        },
+        "boxes": 29,
+        "seconds_sum_ok": 473.2621,
+        "median_seconds_ok": 16.623800000000003,
+        "max_reported_rss_kib": 3715264
+      },
+      "sapiens2-0.8b": {
+        "states": {
+          "OK": 26,
+          "NO_PERSON_BOX": 14
+        },
+        "boxes": 29,
+        "seconds_sum_ok": 809.7367,
+        "median_seconds_ok": 28.3301,
+        "max_reported_rss_kib": 7022400
+      },
+      "sapiens2-1b": {
+        "states": {
+          "OK": 26,
+          "NO_PERSON_BOX": 14
+        },
+        "boxes": 29,
+        "seconds_sum_ok": 1393.1681,
+        "median_seconds_ok": 48.63705,
+        "max_reported_rss_kib": 12265916
+      },
+      "sapiens2-5b": {
+        "states": {
+          "OK": 26,
+          "NO_PERSON_BOX": 14
+        },
+        "boxes": 29,
+        "seconds_sum_ok": 3785.7472,
+        "median_seconds_ok": 130.9722,
+        "max_reported_rss_kib": 40285752
+      },
+      "sdpose-body": {
+        "states": {
+          "OK": 26,
+          "NO_PERSON_BOX": 14
+        },
+        "boxes": 29,
+        "seconds_sum_ok": 310.2776,
+        "median_seconds_ok": 10.9252,
+        "max_reported_rss_kib": 7692440
+      },
+      "sdpose-wholebody": {
+        "states": {
+          "OK": 26,
+          "NO_PERSON_BOX": 14
+        },
+        "boxes": 29,
+        "seconds_sum_ok": 316.8259,
+        "median_seconds_ok": 11.16535,
+        "max_reported_rss_kib": 7708580
+      },
+      "sam3d-body": {
+        "states": {
+          "OK": 26,
+          "NO_PERSON_BOX": 14
+        },
+        "boxes": 29,
+        "seconds_sum_ok": 202.0339,
+        "median_seconds_ok": 6.8522,
+        "max_reported_rss_kib": 71324
+      }
+    }
+  },
+  "pose02": {
+    "models": {
+      "rtmw-m": {
+        "images": 300,
+        "positive_box_images": 101,
+        "boxes": 475,
+        "no_eligible_box_images": 199,
+        "failed": 0,
+        "inference_seconds_sum": 4.451,
+        "median_seconds_per_positive_image": 0.0269,
+        "seconds_per_box": 0.00937136842105263,
+        "peak_rss_kib": 278920,
+        "provenance": {
+          "cohort_sha256": "43fe1682b1c252e53f7a858b04ffa0b577262d186e13884734ed634845524bd0",
+          "archive_sha256": "a5c2bcd897a654e99df2e04e2a24724aea79f668d4d2a44f9146063ddccc27a3",
+          "onnx_sha256": "936fca9632e6f9fa295bdc9090b4b936a1454470f0b09ef802d4790b9bbb563c",
+          "threads": 12,
+          "packages": {
+            "rtmlib": "0.0.16",
+            "onnxruntime": "1.32.0",
+            "numpy": "2.5.5",
+            "opencv-python-headless": "5.1.0.95"
+          }
+        }
+      },
+      "rtmw-l": {
+        "images": 300,
+        "positive_box_images": 101,
+        "boxes": 475,
+        "no_eligible_box_images": 199,
+        "failed": 0,
+        "inference_seconds_sum": 19.632,
+        "median_seconds_per_positive_image": 0.0875,
+        "seconds_per_box": 0.04133010526315789,
+        "peak_rss_kib": 694060,
+        "provenance": {
+          "cohort_sha256": "43fe1682b1c252e53f7a858b04ffa0b577262d186e13884734ed634845524bd0",
+          "archive_sha256": "a87e1af41a0a067776dba7d46e1c21c8f6e9f18e247e0e606718dd1f31e96ffd",
+          "onnx_sha256": "bd033156e5104c4f5d2edfe0453e02661e30a2f3da453ec93c8764d561b83054",
+          "threads": 12,
+          "packages": {
+            "rtmlib": "0.0.16",
+            "onnxruntime": "1.32.0",
+            "numpy": "2.5.5",
+            "opencv-python-headless": "5.1.0.95"
+          }
+        }
+      },
+      "rtmw-x": {
+        "images": 300,
+        "positive_box_images": 101,
+        "boxes": 475,
+        "no_eligible_box_images": 199,
+        "failed": 0,
+        "inference_seconds_sum": 25.954,
+        "median_seconds_per_positive_image": 0.113,
+        "seconds_per_box": 0.05464021052631579,
+        "peak_rss_kib": 1041740,
+        "provenance": {
+          "cohort_sha256": "43fe1682b1c252e53f7a858b04ffa0b577262d186e13884734ed634845524bd0",
+          "archive_sha256": "e2635599f6d14152af4bb3e97f90881a782b003857514c76cc341794364ffbdd",
+          "onnx_sha256": "b2dd00cce207d3c1503e35cc77a82ecd7092dcbdfe4a3c692ec4cdc3cf40c804",
+          "threads": 12,
+          "packages": {
+            "rtmlib": "0.0.16",
+            "onnxruntime": "1.32.0",
+            "numpy": "2.5.5",
+            "opencv-python-headless": "5.1.0.95"
+          }
+        }
+      },
+      "rtmpose-l-humanart": {
+        "images": 300,
+        "positive_box_images": 101,
+        "boxes": 475,
+        "no_eligible_box_images": 199,
+        "failed": 0,
+        "inference_seconds_sum": 14.93,
+        "median_seconds_per_positive_image": 0.0947,
+        "seconds_per_box": 0.03143136842105263,
+        "peak_rss_kib": 1302704,
+        "provenance": {
+          "cohort_sha256": "43fe1682b1c252e53f7a858b04ffa0b577262d186e13884734ed634845524bd0",
+          "archive_sha256": "389f2cb01ce3fd1415c041a462be60ad3a47bed8e365a43be8e5555a3c3f9663",
+          "config_sha256": "55ccdc89d5d0670e4c4abdf73b098a7580d2e031fc07127c3148ce2dbcf23ed3",
+          "threads": 12,
+          "packages": {
+            "torch": "2.0.0+cpu",
+            "mmcv": "2.1.0",
+            "mmengine": "0.10.7",
+            "mmpose": "1.3.2",
+            "mmdet": "3.3.0",
+            "numpy": "1.26.4",
+            "opencv-python-headless": "4.10.0.84"
+          }
+        }
+      },
+      "vitpose-h-humanart": {
+        "images": 300,
+        "positive_box_images": 101,
+        "boxes": 475,
+        "no_eligible_box_images": 199,
+        "failed": 0,
+        "inference_seconds_sum": 420.113,
+        "median_seconds_per_positive_image": 2.1439,
+        "seconds_per_box": 0.8844484210526316,
+        "peak_rss_kib": 5370232,
+        "provenance": {
+          "cohort_sha256": "43fe1682b1c252e53f7a858b04ffa0b577262d186e13884734ed634845524bd0",
+          "archive_sha256": "603bb573a91d29ef41c6ca3335fc172ae0b775e1557f1c43f4c3f95eea7a66cc",
+          "config_sha256": "78a65617e3598f30320672a98a5ab0a0045c7afa81f8e1f17a2dfd395e928177",
+          "threads": 12,
+          "packages": {
+            "torch": "2.0.0+cpu",
+            "mmcv": "2.1.0",
+            "mmengine": "0.10.7",
+            "mmpose": "1.3.2",
+            "mmdet": "3.3.0",
+            "numpy": "1.26.4",
+            "opencv-python-headless": "4.10.0.84"
+          }
+        }
+      }
+    },
+    "quality": "NOT_MEASURED: independent joint coordinates required",
+    "note": "No person-box images not verified negatives; technical completion is not accuracy. ViTPose uses previous compatibility wrapper; checkpoint warning from POSE01 remains."
+  },
+  "runner_sha_checks": {
+    "run_rtmw.py": {
+      "sha256": "1f83bfc6f99cbdcb4481840fd281fb6015550c7bf2b36a48289582e34d12ebcf",
+      "matches_pose01_archived_runner": true
+    },
+    "run_humanart.py": {
+      "sha256": "928e70521ce0dc8ac78f5c26c8202f95674aadf6b07d13a6027f9923c43fb89b",
+      "matches_pose01_archived_runner": true
+    },
+    "run_vitpose_compat.py": {
+      "sha256": "945524a20e539addc9e22f6e893172b928ae7de5274d201601ec9683cefb1db4",
+      "matches_pose01_archived_runner": true
+    }
+  },
+  "blind_reference_entries": 120,
+  "quality_status": "NOT_MEASURED: no human annotations in package"
+}
