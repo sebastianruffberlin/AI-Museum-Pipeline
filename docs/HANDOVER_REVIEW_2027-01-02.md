@@ -46,3 +46,5 @@ Test oder Forschungsvollauf aus diesem Review ableiten.
 ## Nachtrag Betreiberinventuren
 
 H02 Rückgabe beider Berichte erfolgt, begrenzt und ausgewertet: [Hostbefund](HOST_INVENTORY_2027-01-02.md). P0 Run-ID bestätigt, 120/140 QA-Aufträge über vollständige Dimensionssummaries dokumentiert; Terminalarchiv offen. Modellmanifest und visuelles Artefaktregister ergänzt; Wiederherstellung und PG-Strukturabfrage bleiben offen.
+
+Visuelle Rückgabe: [Archivregister](VISUAL_ARCHIVE_VERIFIED_2027-01-02.json) und [POSE01/02](POSE_01_02_BEFUND_2027-01-02.md) geprüft. H03 teilweise geschlossen: Originalpakete/Resultate für POSE, HOI, SGG, VFM und SAM-GND Pilot09 erhalten; SAM3-Vollauf-Source, vollständige Host-Restoreprüfung, fachliche Annotation bleiben offen.
