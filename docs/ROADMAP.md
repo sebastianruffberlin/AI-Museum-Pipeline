@@ -73,7 +73,7 @@ erfüllen dabei unterschiedliche Aufgaben.
   ausstehend; nach fachlicher Validierung kontrollierter Gesamtimport in die
   separate SAM-Datenhaltung. Keine produktive Integration. Iconclass bleibt eine
   optionale, noch zu evaluierende Ergänzung (kein eigener neuer Pilot).
-- **Pose Estimation:** POSE_01/02 experimentell ausgewertet; RTMW-M als
+- **Pose Estimation:** [POSE_01/02 technischer Befund](POSE_01_02_BEFUND_2027-01-02.md) aus gesicherten Originalarchiven; RTMW-M als
   Arbeitskandidat, fachliche Validierung und Datenvertrag für Keypoints und
   Haltungen offen.
 - **Human-Object Interaction (HOI-01):** technischer Pilot abgeschlossen;
