@@ -1,0 +1,1101 @@
+{
+  "artifacts": {
+    "ENT_04A_FULL01_Ergebnisse.zip": {
+      "sha256": "2d3d3e2d89064812a09179a6c397e7f45375b5be8ad8aab8b2c7b6c134147fe0",
+      "summary": {
+        "entities": {
+          "accepted": 46811,
+          "ambiguous": 4858,
+          "candidate": 24484
+        },
+        "field_errors": 31,
+        "gemma_states": {
+          "ok": 245,
+          "truncated": 5
+        },
+        "note": "accepted is an automated production decision, not human verification",
+        "objects": 1898,
+        "status": "COMPLETE_WITH_EXCLUSIONS"
+      }
+    },
+    "ENT_04A_LINK03_Ergebnisse.zip": {
+      "sha256": "fbc931afc590c622b3211b6c6060371208c41d2417fe611c705480b6ca38f4fb",
+      "summary": {
+        "by_type": {
+          "ADRESSE": {
+            "deferred": 798
+          },
+          "BAUWERK": {
+            "ambiguous_candidates": 9,
+            "deferred": 1612,
+            "exact_scope_proposed_name_only": 25,
+            "ner_uncertain": 17,
+            "no_hits": 1549,
+            "nonexact_candidates": 487,
+            "proposed_name_only": 15,
+            "truncated_candidates": 547
+          },
+          "EREIGNIS": {
+            "concept_candidates_only": 292,
+            "deferred": 871,
+            "no_hits": 758
+          },
+          "MARKE": {
+            "concept_candidates_only": 353,
+            "deferred": 1199,
+            "no_hits": 351
+          },
+          "ORGANISATION": {
+            "ambiguous_candidates": 118,
+            "deferred": 1144,
+            "exact_scope_proposed_name_only": 153,
+            "ner_uncertain": 358,
+            "no_hits": 1697,
+            "nonexact_candidates": 503,
+            "proposed_name_only": 103,
+            "truncated_candidates": 940
+          },
+          "ORT": {
+            "ambiguous_candidates": 4180,
+            "deferred": 1312,
+            "exact_scope_proposed_name_only": 1807,
+            "ner_uncertain": 1510,
+            "no_hits": 2964,
+            "nonexact_candidates": 979,
+            "proposed_name_only": 320,
+            "truncated_candidates": 1646
+          },
+          "PERSON": {
+            "ambiguous_candidates": 1777,
+            "deferred": 1862,
+            "exact_scope_proposed_context_supported": 18,
+            "exact_scope_proposed_name_only": 632,
+            "ner_uncertain": 1549,
+            "no_hits": 3125,
+            "nonexact_candidates": 674,
+            "proposed_context_supported": 64,
+            "proposed_name_only": 1211,
+            "truncated_candidates": 1881
+          },
+          "PRODUKT": {
+            "concept_candidates_only": 2140,
+            "deferred": 4362,
+            "no_hits": 3385
+          },
+          "STRASSE_PLATZ": {
+            "ambiguous_candidates": 233,
+            "deferred": 646,
+            "exact_scope_proposed_context_supported": 57,
+            "ner_uncertain": 440,
+            "no_hits": 341,
+            "nonexact_candidates": 251,
+            "proposed_context_supported": 268,
+            "proposed_name_only": 1,
+            "truncated_candidates": 434
+          },
+          "UNTERNEHMEN": {
+            "ambiguous_candidates": 86,
+            "deferred": 2996,
+            "exact_scope_proposed_name_only": 99,
+            "ner_uncertain": 59,
+            "no_hits": 1709,
+            "nonexact_candidates": 467,
+            "proposed_context_supported": 1,
+            "proposed_name_only": 64,
+            "truncated_candidates": 1217
+          },
+          "VERANSTALTUNG": {
+            "concept_candidates_only": 102,
+            "deferred": 446,
+            "no_hits": 315
+          },
+          "WERK": {
+            "concept_candidates_only": 234,
+            "deferred": 1804,
+            "no_hits": 1327
+          },
+          "ZEIT": {
+            "deferred": 11259
+          }
+        },
+        "judge_queue": 100,
+        "mentions": 76153,
+        "objects": 1898,
+        "prior_states": {
+          "ambiguous_candidates": 648,
+          "concept_candidates_only": 3121,
+          "deferred": 30311,
+          "ner_uncertain": 995,
+          "no_hits": 17521,
+          "nonexact_candidates": 3361,
+          "proposed_context_supported": 333,
+          "proposed_name_only": 1714,
+          "truncated_candidates": 18149
+        },
+        "seconds": 21.7,
+        "selected_proposals": {
+          "berliner_strassen": 325,
+          "gnd": 4513
+        },
+        "states": {
+          "ambiguous_candidates": 6403,
+          "concept_candidates_only": 3121,
+          "deferred": 30311,
+          "exact_scope_proposed_context_supported": 75,
+          "exact_scope_proposed_name_only": 2716,
+          "ner_uncertain": 3933,
+          "no_hits": 17521,
+          "nonexact_candidates": 3361,
+          "proposed_context_supported": 333,
+          "proposed_name_only": 1714,
+          "truncated_candidates": 6665
+        },
+        "status": "PROPOSALS_NOT_VERIFIED"
+      }
+    },
+    "ENT_04A_LINK04_Ergebnisse.zip": {
+      "sha256": "74c3508f65ac4bb913250e14d94831f85fdbee5c0d2b294e6a5b03a206ebdd35",
+      "summary": {
+        "by_index": {
+          "gnd_organisationen": {
+            "ambiguous_documents": 91,
+            "capped_candidate_lists": 3,
+            "matching_documents": 717,
+            "new_documents": 78,
+            "new_exact_candidates": 64,
+            "no_exact": 2878,
+            "one_document_with_id": 314,
+            "previous_no_hits_now_exact": 63,
+            "prior_exact_missing_query": 0,
+            "queries": 3283,
+            "single_doc_identity_lookup_not_concept": 314,
+            "with_exact": 405
+          },
+          "gnd_orte": {
+            "ambiguous_documents": 98,
+            "capped_candidate_lists": 0,
+            "matching_documents": 998,
+            "new_documents": 128,
+            "new_exact_candidates": 112,
+            "no_exact": 4092,
+            "one_document_with_id": 772,
+            "previous_no_hits_now_exact": 111,
+            "prior_exact_missing_query": 0,
+            "queries": 4962,
+            "single_doc_identity_lookup_not_concept": 772,
+            "with_exact": 870
+          },
+          "gnd_personen": {
+            "ambiguous_documents": 1141,
+            "capped_candidate_lists": 70,
+            "matching_documents": 12031,
+            "new_documents": 2225,
+            "new_exact_candidates": 265,
+            "no_exact": 2360,
+            "one_document_with_id": 1091,
+            "previous_no_hits_now_exact": 221,
+            "prior_exact_missing_query": 0,
+            "queries": 4592,
+            "single_doc_identity_lookup_not_concept": 1091,
+            "with_exact": 2232
+          },
+          "gnd_sachbegriffe": {
+            "ambiguous_documents": 8,
+            "capped_candidate_lists": 0,
+            "matching_documents": 1310,
+            "new_documents": 192,
+            "new_exact_candidates": 192,
+            "no_exact": 3701,
+            "one_document_with_id": 1294,
+            "previous_no_hits_now_exact": 187,
+            "prior_exact_missing_query": 0,
+            "queries": 5003,
+            "single_doc_identity_lookup_not_concept": 0,
+            "with_exact": 1302
+          }
+        },
+        "note": "Counts per query/index; snapshot as of DICT02, no current identity verification. Candidate sample capped; total document counts uncapped. Single document != identity. Name-only exports require further metadata retrieval for context. Street index excluded; no full query-savings claim.",
+        "status": "SNAPSHOT_EXACT_AUDIT_NOT_LINKED"
+      }
+    },
+    "ENT_04A_LINK05_R2_Hetzner_Ergebnisse.zip": {
+      "sha256": "0926c38f7466febfde1f4ff2d16bf44fa84702d6b851fefbed76d77fc73ca5b8",
+      "summary": {
+        "mentions": 76153,
+        "objects": 1898,
+        "seconds": 29.5,
+        "selected": {
+          "berliner_strassen": 325,
+          "gnd": 5094
+        },
+        "states": {
+          "ambiguous_candidates": 6533,
+          "concept_candidates_only": 3558,
+          "deferred": 30311,
+          "ner_uncertain": 4125,
+          "no_hits": 16013,
+          "nonexact_candidates": 3359,
+          "proposed_context_supported": 418,
+          "proposed_name_only": 5001,
+          "truncated_candidates": 6835
+        },
+        "status": "PROPOSALS_NOT_VERIFIED"
+      }
+    },
+    "ENT_04A_LINK05_R2_NETCUP_Ergebnisse.zip": {
+      "sha256": "b87b0cf5aa36febaa83619a4dad466a64684965dccf40af1ef03bf841dcce381",
+      "summary": {
+        "note": "Context quotes anchored; semantic correctness not independently verified. No changes to prior proposals.",
+        "same_as_rule": 8,
+        "seconds": 3563.4,
+        "states": {
+          "error": 22,
+          "llm_context_proposal": 13,
+          "needs_research": 25,
+          "no_supported_candidate_in_pool": 40
+        },
+        "status": "LLM_PROPOSALS_NOT_VERIFIED"
+      }
+    },
+    "ENT_04A_LINK06_Ergebnisse.zip": {
+      "sha256": "ec93a58bf7312681a8cc42eae8dd5e9ce424185e9170e28a02b053d8704cbcb0",
+      "summary": {
+        "changes": 1863,
+        "mentions": 76153,
+        "note": "No global uniqueness, no new search, no DB writes. Prior proposals preserved per row. Research queue is unresolved, not true negatives.",
+        "objects": 1898,
+        "prior_selected": {
+          "berliner_strassen": 325,
+          "gnd": 5094
+        },
+        "prior_states": {
+          "ambiguous_candidates": 6533,
+          "concept_candidates_only": 3558,
+          "deferred": 30311,
+          "ner_uncertain": 4125,
+          "no_hits": 16013,
+          "nonexact_candidates": 3359,
+          "proposed_context_supported": 418,
+          "proposed_name_only": 5001,
+          "truncated_candidates": 6835
+        },
+        "research_groups": 14993,
+        "seconds": 14.6,
+        "selected": {
+          "berliner_strassen": 330,
+          "gnd": 3672
+        },
+        "states": {
+          "ambiguous_candidates": 6522,
+          "concept_candidates_only": 3558,
+          "deferred": 30311,
+          "ner_uncertain": 4125,
+          "no_hits": 16013,
+          "nonexact_candidates": 3347,
+          "proposed_explicit_context": 98,
+          "proposed_name_only": 3579,
+          "proposed_new_explicit_context": 5,
+          "proposed_weak_context": 320,
+          "review_alias_without_context": 1361,
+          "review_expanded_name": 18,
+          "review_generic_surface": 30,
+          "review_historical_period": 18,
+          "truncated_candidates": 6835,
+          "withheld_context_conflict": 13
+        },
+        "status": "ALGORITHMIC_PROPOSALS_NOT_VERIFIED"
+      }
+    },
+    "ENT_04A_LINK07_Ergebnisse.zip": {
+      "sha256": "ade87270227bb7a6227854dcf917af55b8117b9b6a12e1c9258a1a2e612c549c",
+      "summary": {
+        "capped_queries": 600,
+        "changes": 7557,
+        "completed_queries": 600,
+        "distinct_added_candidate_ids": 461,
+        "groups_with_added_candidate_ids": 214,
+        "mentions": 76153,
+        "note": "No new identity selections. Geographic anchors separate. Query results are candidates only; unqueried or ambiguous groups are not negatives.",
+        "objects": 1898,
+        "planned_queries": 645,
+        "prior_selected": {
+          "berliner_strassen": 330,
+          "gnd": 3672
+        },
+        "query_states": {
+          "no_exact_hits": 432,
+          "with_exact": 168
+        },
+        "seconds": 250.6,
+        "selected": {
+          "berliner_strassen": 330,
+          "gnd": 3523
+        },
+        "states": {
+          "ambiguous_candidates": 6390,
+          "concept_candidates_only": 3558,
+          "deferred": 27589,
+          "ner_uncertain": 4104,
+          "no_hits": 15331,
+          "nonexact_candidates": 3145,
+          "proposed_explicit_context": 98,
+          "proposed_name_only": 3430,
+          "proposed_new_explicit_context": 5,
+          "proposed_weak_context": 320,
+          "review_alias_without_context": 1273,
+          "review_expanded_name": 18,
+          "review_generic_surface": 30,
+          "review_historical_period": 18,
+          "review_nonidentity_field": 4958,
+          "truncated_candidates": 5873,
+          "withheld_context_conflict": 13
+        },
+        "status": "ALGORITHMIC_PROPOSALS_NOT_VERIFIED",
+        "unresolved_without_anchor": 12712
+      }
+    },
+    "ENT_04A_LINK08_Ergebnisse.zip": {
+      "sha256": "f596d96a7097e6063dc5e97cfc01580cbafdeed2b52ea8b94b6bb81890007a21",
+      "summary": {
+        "exact_jobs": 7648,
+        "fuzzy_executed": 600,
+        "fuzzy_planned": 6038,
+        "judge_queue": 100,
+        "mentions": 76153,
+        "note": "No DB writes. PG is correlated evidence, not truth. No automatic overwrite of prior selection. Search caps and unknown candidates remain unresolved. No LLM executed.",
+        "objects": 1898,
+        "pg_matched": {
+          "mentions_green_pg": 1251,
+          "mentions_matching_pg": 1251
+        },
+        "pg_rows": 40864,
+        "prior_selected": {
+          "berliner_strassen": 330,
+          "gnd": 3523
+        },
+        "search": {
+          "exact:ok": 7648,
+          "fuzzy:ok": 600
+        },
+        "seconds": 45.9,
+        "selected": {
+          "berliner_strassen": 331,
+          "gnd": 3525
+        },
+        "states": {
+          "ambiguous_candidates": 6390,
+          "concept_candidates_only": 3558,
+          "deferred": 27589,
+          "ner_uncertain": 4104,
+          "no_hits": 15331,
+          "nonexact_candidates": 3145,
+          "proposed_explicit_context": 98,
+          "proposed_link08_explicit_context": 3,
+          "proposed_name_only": 3430,
+          "proposed_new_explicit_context": 5,
+          "proposed_weak_context": 320,
+          "review_alias_without_context": 1273,
+          "review_expanded_name": 18,
+          "review_generic_surface": 30,
+          "review_historical_period": 18,
+          "review_nonidentity_field": 4958,
+          "truncated_candidates": 5870,
+          "withheld_context_conflict": 13
+        },
+        "status": "ALGORITHMIC_PROPOSALS_NOT_VERIFIED",
+        "unresolved_groups_with_pool": 7585
+      }
+    },
+    "ENT_04A_LINK09_Ergebnisse.zip": {
+      "sha256": "4c44e0d9203946664e69457f1c78c53bb86b3775e7a83b5136f92fac05840e99",
+      "summary": {
+        "by_type": {
+          "BAUWERK": {
+            "invalid_output": 3,
+            "llm_context_proposal": 2,
+            "needs_research": 2,
+            "no_supported_candidate": 4,
+            "not_named_entity": 5,
+            "truncated": 1
+          },
+          "ORGANISATION": {
+            "invalid_output": 3,
+            "llm_context_proposal": 4,
+            "needs_research": 1,
+            "no_supported_candidate": 5,
+            "not_named_entity": 4
+          },
+          "ORT": {
+            "invalid_output": 3,
+            "llm_context_proposal": 6,
+            "no_supported_candidate": 2,
+            "not_named_entity": 6
+          },
+          "PERSON": {
+            "invalid_output": 1,
+            "needs_research": 1,
+            "not_named_entity": 15
+          },
+          "STRASSE_PLATZ": {
+            "invalid_output": 1,
+            "llm_context_proposal": 5,
+            "no_supported_candidate": 3,
+            "not_named_entity": 7
+          },
+          "UNTERNEHMEN": {
+            "invalid_output": 2,
+            "llm_context_proposal": 2,
+            "needs_research": 1,
+            "no_supported_candidate": 4,
+            "not_named_entity": 7
+          }
+        },
+        "jobs": 100,
+        "note": "No DB writes or propagation. Evidence refs are traceable, semantic correctness not independently verified. Not a representative accuracy sample.",
+        "proposals_in_truncated_pools": 4,
+        "seconds": 2837.0,
+        "states": {
+          "invalid_output": 13,
+          "llm_context_proposal": 19,
+          "needs_research": 5,
+          "no_supported_candidate": 18,
+          "not_named_entity": 44,
+          "truncated": 1
+        },
+        "status": "LLM_PROPOSALS_NOT_VERIFIED"
+      }
+    },
+    "ENT_04B_LINK01_Ergebnisse.zip": {
+      "sha256": "7719d6ce74b46cd465ff01320bc5b3427495818539da6cad126dc3cf9444d96f",
+      "summary": {
+        "by_index": {
+          "berliner_strassen": {
+            "no_hits_executed_query": 565,
+            "with_candidates": 207
+          },
+          "gnd_organisationen": {
+            "no_hits_executed_query": 1792,
+            "with_candidates": 267
+          },
+          "gnd_orte": {
+            "no_hits_executed_query": 3949,
+            "with_candidates": 937
+          },
+          "gnd_personen": {
+            "no_hits_executed_query": 1791,
+            "with_candidates": 1051
+          },
+          "gnd_sachbegriffe": {
+            "no_hits_executed_query": 5605,
+            "with_candidates": 1261
+          }
+        },
+        "exact_jobs": 16825,
+        "fuzzy_executed": 600,
+        "fuzzy_planned": 5040,
+        "group_scope": {
+          "caption_text_candidates": 14519,
+          "context_candidates_only": 11405,
+          "deferred": 40341
+        },
+        "group_triage": {
+          "address_resolution_separate": 1088,
+          "generic_exact_review": 261,
+          "generic_review": 3453,
+          "meta_label_review": 541,
+          "not_generic": 55775,
+          "time_normalization_separate": 4394,
+          "too_short_or_non_name": 753
+        },
+        "mention_refs_by_channel": {
+          "caption_audit": 5896,
+          "positive_caption_text": 86584,
+          "raw_rejected_quote_review": 1548,
+          "topic_context": 30626
+        },
+        "note": "No DB writes or new identity decisions. Generic, audit and rejected-quote evidence retained; topic evidence stays context only. Search caps and no hits are not true negatives.",
+        "object_groups": 66265,
+        "objects": 1898,
+        "search": {
+          "candidates": 10884,
+          "incomplete_scope": 132,
+          "no_hits_executed_query": 13702,
+          "with_candidates": 3723
+        },
+        "status": "CANDIDATES_ONLY_NOT_LINKED"
+      }
+    },
+    "ENT_04B_R2_QWEN_Ergebnisse.zip": {
+      "sha256": "85292911ffd4b866837efe8fd737f87ca677e51a66e453fe8c38a969630b9824",
+      "summary": {
+        "counts": {
+          "accepted": 65188,
+          "ambiguous": 7207,
+          "candidate": 52003
+        },
+        "llm_model": "qwen36_35b",
+        "note": "accepted is a text mention only; topic references always context candidates",
+        "qwen36_states": {
+          "ok": 242,
+          "truncated": 8
+        },
+        "status": "COMPLETE_WITH_EXCLUSIONS",
+        "unique_texts": 10769
+      }
+    },
+    "ENT_LINK_FINAL01_Ergebnisse.zip": {
+      "sha256": "540c0e5c281c5a2dda2f6be533a0d14531e762043c70fcb1216af3a4b14b68e4",
+      "summary": {
+        "by_type": {
+          "ki_caption:ADRESSE": {
+            "deferred": 940,
+            "not_present": 773
+          },
+          "ki_caption:BAUWERK": {
+            "deferred": 3174,
+            "name_candidate_only": 32,
+            "not_present": 4862,
+            "unresolved_candidates": 365,
+            "unresolved_no_hits": 1576
+          },
+          "ki_caption:EREIGNIS": {
+            "concept_candidates_only": 28,
+            "deferred": 691,
+            "not_present": 5233,
+            "unresolved_no_hits": 333
+          },
+          "ki_caption:MARKE": {
+            "concept_candidates_only": 10,
+            "deferred": 406,
+            "not_present": 1631,
+            "unresolved_no_hits": 47
+          },
+          "ki_caption:ORGANISATION": {
+            "deferred": 1318,
+            "name_candidate_only": 29,
+            "not_present": 5973,
+            "unresolved_candidates": 59,
+            "unresolved_no_hits": 473
+          },
+          "ki_caption:ORT": {
+            "deferred": 4656,
+            "name_candidate_only": 747,
+            "not_present": 11575,
+            "unresolved_candidates": 1085,
+            "unresolved_no_hits": 634
+          },
+          "ki_caption:PERSON": {
+            "cross_source_context_proposal": 2,
+            "deferred": 2756,
+            "name_candidate_only": 196,
+            "not_present": 10715,
+            "review_cross_source_conflict": 1,
+            "unresolved_candidates": 634,
+            "unresolved_incomplete_scope": 3,
+            "unresolved_no_hits": 1499
+          },
+          "ki_caption:PRODUKT": {
+            "concept_candidates_only": 1707,
+            "deferred": 5621,
+            "not_present": 10060,
+            "unresolved_no_hits": 2003
+          },
+          "ki_caption:STRASSE_PLATZ": {
+            "deferred": 1069,
+            "name_candidate_only": 111,
+            "not_present": 2178,
+            "review_cross_source_conflict": 3,
+            "unresolved_candidates": 212,
+            "unresolved_no_hits": 523
+          },
+          "ki_caption:UNTERNEHMEN": {
+            "deferred": 652,
+            "name_candidate_only": 36,
+            "not_present": 6028,
+            "unresolved_candidates": 72,
+            "unresolved_no_hits": 459
+          },
+          "ki_caption:VERANSTALTUNG": {
+            "concept_candidates_only": 22,
+            "deferred": 241,
+            "not_present": 1176,
+            "unresolved_no_hits": 111
+          },
+          "ki_caption:WERK": {
+            "concept_candidates_only": 107,
+            "deferred": 1948,
+            "not_present": 4714,
+            "unresolved_no_hits": 1400
+          },
+          "ki_caption:ZEIT": {
+            "deferred": 1473,
+            "not_present": 8375
+          },
+          "ki_context:ADRESSE": {
+            "deferred": 104,
+            "not_present": 1609
+          },
+          "ki_context:BAUWERK": {
+            "context_candidates_only": 1138,
+            "deferred": 756,
+            "not_present": 8115
+          },
+          "ki_context:EREIGNIS": {
+            "context_candidates_only": 1977,
+            "deferred": 1740,
+            "not_present": 2568
+          },
+          "ki_context:MARKE": {
+            "context_candidates_only": 90,
+            "deferred": 106,
+            "not_present": 1898
+          },
+          "ki_context:ORGANISATION": {
+            "context_candidates_only": 1219,
+            "deferred": 1405,
+            "not_present": 5228
+          },
+          "ki_context:ORT": {
+            "context_candidates_only": 3734,
+            "deferred": 2542,
+            "not_present": 12421
+          },
+          "ki_context:PERSON": {
+            "context_candidates_only": 1213,
+            "deferred": 600,
+            "not_present": 13993
+          },
+          "ki_context:PRODUKT": {
+            "context_candidates_only": 1469,
+            "deferred": 825,
+            "not_present": 17097
+          },
+          "ki_context:STRASSE_PLATZ": {
+            "context_candidates_only": 331,
+            "deferred": 455,
+            "not_present": 3310
+          },
+          "ki_context:UNTERNEHMEN": {
+            "context_candidates_only": 349,
+            "deferred": 218,
+            "not_present": 6680
+          },
+          "ki_context:VERANSTALTUNG": {
+            "context_candidates_only": 275,
+            "deferred": 283,
+            "not_present": 992
+          },
+          "ki_context:WERK": {
+            "context_candidates_only": 628,
+            "deferred": 510,
+            "not_present": 7031
+          },
+          "ki_context:ZEIT": {
+            "deferred": 3027,
+            "not_present": 6821
+          },
+          "original:ADRESSE": {
+            "not_present": 1029,
+            "unresolved": 684
+          },
+          "original:BAUWERK": {
+            "name_candidate_only": 29,
+            "not_present": 6636,
+            "review_ner_judge": 5,
+            "unresolved": 3339
+          },
+          "original:EREIGNIS": {
+            "concept_candidates_only": 277,
+            "not_present": 4655,
+            "unresolved": 1353
+          },
+          "original:MARKE": {
+            "concept_candidates_only": 327,
+            "not_present": 614,
+            "unresolved": 1153
+          },
+          "original:ORGANISATION": {
+            "name_candidate_only": 115,
+            "not_present": 3747,
+            "review_ner_judge": 4,
+            "unresolved": 3986
+          },
+          "original:ORT": {
+            "geographic_anchor_only": 1333,
+            "name_candidate_only": 1351,
+            "not_present": 9990,
+            "review_ner_judge": 6,
+            "unresolved": 6017
+          },
+          "original:PERSON": {
+            "context_supported_proposal": 70,
+            "name_candidate_only": 862,
+            "not_present": 5724,
+            "review_conflict": 10,
+            "review_ner_judge": 15,
+            "unresolved": 9125
+          },
+          "original:PRODUKT": {
+            "concept_candidates_only": 1864,
+            "not_present": 11756,
+            "unresolved": 5771
+          },
+          "original:STRASSE_PLATZ": {
+            "context_supported_proposal": 11,
+            "name_candidate_only": 181,
+            "not_present": 2158,
+            "review_ner_judge": 7,
+            "unresolved": 1739
+          },
+          "original:UNTERNEHMEN": {
+            "name_candidate_only": 59,
+            "not_present": 1548,
+            "review_ner_judge": 7,
+            "unresolved": 5633
+          },
+          "original:VERANSTALTUNG": {
+            "concept_candidates_only": 96,
+            "not_present": 816,
+            "unresolved": 638
+          },
+          "original:WERK": {
+            "concept_candidates_only": 208,
+            "not_present": 5202,
+            "unresolved": 2759
+          },
+          "original:ZEIT": {
+            "not_present": 2873,
+            "unresolved": 6975
+          }
+        },
+        "existing_gnd_keywords": 40864,
+        "ki_groups": 66265,
+        "ki_mention_refs": 124654,
+        "link09_diagnostic": {
+          "invalid_output": 13,
+          "llm_context_proposal": 19,
+          "needs_research": 5,
+          "no_supported_candidate": 18,
+          "not_named_entity": 44,
+          "truncated": 1
+        },
+        "note": "No new search or DB writes. Provisional proposals only, not verified identities. Separate original, caption, context and audit sources. Original candidate checks preserved; original and KI catalogue pools separate. No propagation of LLM decision.",
+        "objects": 1898,
+        "original_groups": 56009,
+        "original_mentions": 76153,
+        "overlap": {
+          "original_and_any_ki": 9517,
+          "original_and_caption": 2944
+        },
+        "states": {
+          "ki_caption": {
+            "concept_candidates_only": 1874,
+            "cross_source_context_proposal": 2,
+            "deferred": 24945,
+            "name_candidate_only": 1151,
+            "not_present": 73293,
+            "review_cross_source_conflict": 4,
+            "unresolved_candidates": 2427,
+            "unresolved_incomplete_scope": 3,
+            "unresolved_no_hits": 9058
+          },
+          "ki_context": {
+            "context_candidates_only": 12423,
+            "deferred": 12571,
+            "not_present": 87763
+          },
+          "original": {
+            "concept_candidates_only": 2772,
+            "context_supported_proposal": 81,
+            "geographic_anchor_only": 1333,
+            "name_candidate_only": 2597,
+            "not_present": 56748,
+            "review_conflict": 10,
+            "review_ner_judge": 44,
+            "unresolved": 49172
+          }
+        },
+        "status": "PILOT_PROPOSALS_NOT_VERIFIED",
+        "union_groups": 112757
+      }
+    },
+    "ENT_LINK_STATUS01.json": {
+      "sha256": "52014bba60af325840c634ef05ec894a89ce14ed09857d591d91241f61042ef5",
+      "summary": {
+        "hybrid_complete_scopes": 33,
+        "hybrid_ok": 39,
+        "hybrid_queries": 39,
+        "indices_ok": 6,
+        "keyword_complete_scopes": 39,
+        "keyword_ok": 39,
+        "keyword_queries": 39,
+        "seconds": 8.9,
+        "snapshot_documents_checked": 24,
+        "snapshot_documents_found": 24,
+        "status": "READ_ONLY_INFRASTRUCTURE_AUDIT"
+      }
+    },
+    "OBJ_QA01_Ergebnisse.zip": {
+      "sha256": "e41c64d16540e5766c59d0ac94d350438ae1c5df016ca448f70c6c9bbbebfede",
+      "summary": {
+        "A": {
+          "new_findings": 330,
+          "status": "COMPLETE"
+        },
+        "B": {
+          "cumulative_findings": 1016,
+          "new_findings": 686,
+          "status": "COMPLETE"
+        },
+        "C": {
+          "new_findings": null,
+          "objects": 0,
+          "status": "NOT_AVAILABLE"
+        },
+        "coverage": {
+          "emotion": 9011,
+          "emotion_lauf": 1898,
+          "enrichment_captions": 1898,
+          "enrichment_derived": 1898,
+          "enrichment_keywords": 63319,
+          "schwerpunkt_bezug": 3230,
+          "schwerpunkt_lauf": 1898
+        },
+        "note": "Flags and review candidates, no truth measurement; B adds checks, not same number of opportunities.",
+        "objects": 1898,
+        "rules": [
+          {
+            "arm": "A",
+            "count": 79,
+            "level": "review",
+            "rule": "A_PERSON_EVENT_LIST_LENGTH"
+          },
+          {
+            "arm": "A",
+            "count": 251,
+            "level": "review",
+            "rule": "A_PERSON_ROLE_LIST_LENGTH"
+          },
+          {
+            "arm": "B",
+            "count": 686,
+            "level": "review",
+            "rule": "B_RUN_COUNT_DISSENT"
+          }
+        ],
+        "status": "SCREENING_NOT_CORRECTION"
+      }
+    },
+    "OBJ_QA02_QWEN_Ergebnisse.zip": {
+      "sha256": "719c5775b134a8656cbd3c1952ecee5e8bf90959597a0ae886c5560a3c0188b0",
+      "summary": {
+        "note": "LLM hypotheses, not confirmed historical errors",
+        "objects": 10,
+        "states": {
+          "ok": 8,
+          "review_required": 2
+        }
+      }
+    },
+    "OBJ_QA03_08_Ergebnisse.zip": {
+      "sha256": "9317d4a774c4cb1617ab30ec372d1e32643b8ad0f3dc6d022de8949fa582a233",
+      "summary": {
+        "arms": {
+          "QA03": {
+            "findings": {},
+            "seconds": 133.7,
+            "states": {
+              "ok": 10
+            }
+          },
+          "QA04": {
+            "findings": {
+              "WIDERSPRUCH": 2
+            },
+            "seconds": 246.6,
+            "states": {
+              "ok": 10
+            }
+          },
+          "QA05": {
+            "findings": {
+              "VERDACHT": 2,
+              "WIDERSPRUCH": 1
+            },
+            "seconds": 200.6,
+            "states": {
+              "ok": 10
+            }
+          },
+          "QA06": {
+            "findings": {
+              "UNKLAR": 6,
+              "VERDACHT": 3,
+              "WIDERSPRUCH": 1
+            },
+            "seconds": 406.4,
+            "states": {
+              "ok": 10
+            }
+          },
+          "QA07": {
+            "findings": {
+              "UNKLAR": 1,
+              "WIDERSPRUCH": 5
+            },
+            "seconds": 226.2,
+            "states": {
+              "ok": 9,
+              "review_required": 1
+            }
+          },
+          "QA08": {
+            "findings": {
+              "UNKLAR": 1,
+              "VERDACHT": 1,
+              "WIDERSPRUCH": 2
+            },
+            "seconds": 1582.9,
+            "states": {
+              "ok": 10
+            }
+          }
+        }
+      }
+    },
+    "OBJ_QA09_GEO_Ergebnisse.zip": {
+      "sha256": "398ccbf255c6e1f62ae7f9ed66d9fc55380d5a0bc68308e93168a09e8cde63d1",
+      "summary": {
+        "arms": {
+          "QA03": {
+            "findings": {},
+            "seconds": 131.7,
+            "states": {
+              "ok": 10
+            }
+          },
+          "QA04": {
+            "findings": {
+              "WIDERSPRUCH": 1
+            },
+            "seconds": 284.2,
+            "states": {
+              "ok": 9,
+              "review_required": 1
+            }
+          },
+          "QA05": {
+            "findings": {
+              "VERDACHT": 2
+            },
+            "seconds": 192.2,
+            "states": {
+              "ok": 9,
+              "review_required": 1
+            }
+          },
+          "QA06": {
+            "findings": {
+              "UNKLAR": 4
+            },
+            "seconds": 322.3,
+            "states": {
+              "ok": 10
+            }
+          },
+          "QA07": {
+            "findings": {
+              "WIDERSPRUCH": 1
+            },
+            "seconds": 167.7,
+            "states": {
+              "ok": 10
+            }
+          },
+          "QA08": {
+            "findings": {},
+            "seconds": 1153.2,
+            "states": {
+              "ok": 10
+            }
+          }
+        }
+      }
+    },
+    "OBJ_QA10_PERSON_Ergebnisse.zip": {
+      "sha256": "966c07534596b2cb3f8da75451e187d327d5edfe4c8d158b99d72449e619fbfc",
+      "summary": {
+        "arms": {
+          "QA03": {
+            "findings": {
+              "WIDERSPRUCH": 1
+            },
+            "seconds": 180.7,
+            "states": {
+              "ok": 10
+            }
+          },
+          "QA04": {
+            "findings": {
+              "VERDACHT": 1,
+              "WIDERSPRUCH": 1
+            },
+            "seconds": 311.9,
+            "states": {
+              "ok": 9,
+              "review_required": 1
+            }
+          },
+          "QA05": {
+            "findings": {
+              "VERDACHT": 4,
+              "WIDERSPRUCH": 3
+            },
+            "seconds": 277.6,
+            "states": {
+              "ok": 10
+            }
+          },
+          "QA06": {
+            "findings": {
+              "UNKLAR": 1,
+              "VERDACHT": 6
+            },
+            "seconds": 341.3,
+            "states": {
+              "ok": 10
+            }
+          },
+          "QA07": {
+            "findings": {
+              "UNKLAR": 1,
+              "WIDERSPRUCH": 3
+            },
+            "seconds": 203.0,
+            "states": {
+              "ok": 10
+            }
+          },
+          "QA08": {
+            "findings": {
+              "VERDACHT": 3
+            },
+            "seconds": 1535.7,
+            "states": {
+              "ok": 10
+            }
+          }
+        }
+      }
+    }
+  },
+  "date": "2027-01-02",
+  "derived_final": {
+    "groups_with_both_original_and_ki_proposals": 201,
+    "new_vs_existing_gnd_not_established": true,
+    "unique_context_supported_object_scheme_id_proposals": 81,
+    "unique_object_scheme_id_proposals": 3611
+  },
+  "note": "Aggregates only, no raw object texts. Different units and overlapping scopes are not additive. No independent quality validation or database import. QA11–16 running, no results yet; 2.4c paused.",
+  "status": "FROZEN_PILOT_NOT_VERIFIED"
+}
