@@ -1303,7 +1303,10 @@ Vollständige Navigation nach Erfahrungsstufe und Themenseite:
 | [`docs/FRESH_HOST_CHECKLIST.md`](docs/FRESH_HOST_CHECKLIST.md) | Abnahme-Checkliste für frischen Host |
 | [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) | Reproduzierbarkeitspolicy |
 | [`docs/ROADMAP.md`](docs/ROADMAP.md) | Stand und nächste Schritte (aktualisiert 02.01.2027) |
-| [`docs/ENT_STATUS_2027-01-02.md`](docs/ENT_STATUS_2027-01-02.md) | Aktueller Gesamtstand: FULL01, Linking, 2.4b-Baseline und Objekt-QA |
+| [`docs/ENT_STATUS_2027-01-02_FINAL.md`](docs/ENT_STATUS_2027-01-02_FINAL.md) | **Aktueller Pilotabschluss:** 2.4a/2.4b, LINK_FINAL01, QA11–16 läuft; 2.4c pausiert |
+| [`docs/ENT_PILOT_AGGREGATES_2027-01-02.json`](docs/ENT_PILOT_AGGREGATES_2027-01-02.json) | Aggregierte Ergebniszahlen und Artefakt-SHAs (keine Objektdaten) |
+| [`docs/OBJ_QA11_16_METHOD_2027-01-02.md`](docs/OBJ_QA11_16_METHOD_2027-01-02.md) | Sechs Plausibilitätsdimensionen, Modellmatrix und generische Systemprompts |
+| [`docs/ENT_STATUS_2027-01-02.md`](docs/ENT_STATUS_2027-01-02.md) | Historischer Zwischenstand vor LINK06 |
 | [`docs/ENT_STATUS_2027-01-01.md`](docs/ENT_STATUS_2027-01-01.md) | Historischer Forschungs- und Arbeitsstand: SILVER100, FULL01, R2, lokale Inferenz, Anschlussentscheidungen |
 | [`docs/ENT_04B_QUELLEN_AUDIT_2027-01-01.md`](docs/ENT_04B_QUELLEN_AUDIT_2027-01-01.md) | Objekt-Dimensionen, KI-Feldselektion und technischer Vollständigkeits-Audit |
 | [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | externe Modelle, Daten und Komponenten |
