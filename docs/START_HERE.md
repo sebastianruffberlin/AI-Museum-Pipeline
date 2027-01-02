@@ -1,5 +1,9 @@
 # Einstieg
 
+## Laufende Projektarbeit (Stand 02.01.2027)
+
+Bei Chat-/Betreiberwechsel zuerst [HANDOVER.md](../HANDOVER.md), [STATUS.md](STATUS.md), [OPERATIONS.md](OPERATIONS.md) und [Laufregister](RUN_REGISTER.json) lesen. Die [Entscheidungen](DECISIONS.md), [Experimentregister](EXPERIMENT_REGISTER.md), [Datenlandkarte](DATA_MODEL.md) und [LLM-Export](LLM_HANDOVER_EXPORT.md) ergänzen die nachfolgende Core-Dokumentation. Keine historischen Arbeitsaufträge neu starten.
+
 Die **AI Museum Pipeline** ist selbst gehostete Middleware für multimodale
 Anreicherung von Museumssammlungen. Sie sitzt zwischen einer bestehenden
 Sammlungsdatenbank und neuen Such-, Erschließungs- oder Forschungsanwendungen.
