@@ -335,3 +335,7 @@ Es dient zur Analyse von:
 Da Tracing-Spans Objekt-IDs und ggf. Prompt-/Antwortausschnitte enthalten
 können, siehe [`../SECURITY.md`](../SECURITY.md) für den Umgang mit
 Museumsdaten in Tracing und Logs.
+
+## Experimentierbetrieb seit Dezember 2026 (separat vom Referenzstack)
+
+Hetzner-Orchestrator 2 vCPU/22 GiB laut Betreiberstand: PostgreSQL, OpenSearch, Encoder und Lookup/Merge. Netcup 16 EPYC-Kerne/62 GB: CPU-llama.cpp mit separaten Modellcaches und Locks, QA meist 12 Threads, ctx 12288. H100 ist die kalibrierte Referenz vom September, kein bestätigter aktueller GPU-Zugang. Qdrant/Neo4j-Topologie und Live-Hostzustand nicht aus dem Referenzprofil ableiten. Siehe [Betrieb](OPERATIONS.md), [Datenmodell](DATA_MODEL.md) und [Status](STATUS.md). Keine neue Ressourcenzusage.
