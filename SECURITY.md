@@ -87,3 +87,7 @@ institutionssensibles Material enthalten.
 - Keine Produktions-Objektdaten in öffentlichen Bugreports oder
   Reproduzierbarkeits-Beispielen verwenden; stattdessen synthetische
   Fixtures wie `DEMO-001` nutzen.
+
+## Externe Forschungsdienste
+
+Lokale Verarbeitung ist der Standard. Neue bezahlte API-Aufrufe oder Übermittlung nichtöffentlicher Objektdaten nur nach expliziter Freigabe von Datensatz, Zweck, Provider, Retention und Budget. Frühere Einzelgenehmigungen sind nicht übertragbar. Geplante Blindvergleiche dürfen keinen neuen externen Datenzugriff ohne Freigabe auslösen. Keine Secrets oder private Archive in Git. [Betrieb](docs/OPERATIONS.md).
