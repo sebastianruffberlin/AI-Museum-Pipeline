@@ -42,3 +42,7 @@ nachträgliche Aufwertung alter Piloten zu fachlich validiert/produktiv.
 Nach Betreiber-Rückgaben Status ergänzen, dann einen erneuten Handover-Test
 mit bestehendem QA-Checkpoint simulieren. Kein weiterer kostenpflichtiger
 Test oder Forschungsvollauf aus diesem Review ableiten.
+
+## Nachtrag Betreiberinventuren
+
+H02 Rückgabe beider Berichte erfolgt, begrenzt und ausgewertet: [Hostbefund](HOST_INVENTORY_2027-01-02.md). P0 Run-ID bestätigt, 120/140 QA-Aufträge über vollständige Dimensionssummaries dokumentiert; Terminalarchiv offen. Modellmanifest und visuelles Artefaktregister ergänzt; Wiederherstellung und PG-Strukturabfrage bleiben offen.
