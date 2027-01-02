@@ -1,5 +1,7 @@
 <div align="center">
 
+**Aktive Projektübergabe:** [HANDOVER.md](HANDOVER.md) → [STATUS](docs/STATUS.md) → [Betrieb](docs/OPERATIONS.md). Für den Stand der laufenden Forschung gelten diese Dokumente, für historische Zahlen die datierten Befunde. [LLM-Text-Bundles](docs/LLM_HANDOVER_EXPORT.md).
+
 # 🏛️ AI Museum Pipeline
 
 **Eine profilgesteuerte, selbst gehostete Anreicherungs-Pipeline für Museumssammlungen**
@@ -418,7 +420,7 @@ auf der Seite selbst sichtbar machen.
 Drei Muster darin, die in [`docs/MUSEUM_DESIGN_DECISIONS.md`](docs/MUSEUM_DESIGN_DECISIONS.md)
 beschrieben sind, live an echten Daten:
 
-- **`no_match` ist normal, kein Fehler** — 6 von 28 Begriffen (`Plätteisen`,
+- **`no_match` ist normal, kein Fehler** — Die Tabelle zeigt fünf Begriffe mit `no_match` (`Plätteisen`,
   `Bügeleisenschuh`, `Glätten`, `Heizen`, `Zylinder`) haben keinen
   GND-Treffer. `Plätteisen` etwa ist ein laiensprachlicher Folksonomie-Begriff
   ohne eigenen Normdatensatz — bleibt trotzdem grün, weil er als
