@@ -39,6 +39,28 @@ def artifact(p, hash_small=False):
         r["sha256"] = digest(p)
     return r
 
+def manifest_metadata(p):
+    """Only allowlisted technical fields; never return raw annotations or secrets."""
+    try:
+        if p.stat().st_size > 1024**2:
+            return {"status": "too_large"}
+        data = json.loads(p.read_text())
+        if not isinstance(data, dict):
+            return {"status": "not_object"}
+        if p.name == "weights.json":
+            return {"repo": data.get("repo"), "revision": data.get("revision"),
+                    "files": [{k: f[k] for k in ("path", "size", "sha256", "rfilename") if k in f}
+                              for f in data.get("files", []) if isinstance(f, dict)]}
+        if p.name == "runtime.json":
+            return {k: data[k] for k in ("id", "image", "build", "version") if k in data}
+        if p.name == "summary.json" and "obj_qa11_16_01" in p.parts:
+            return {k: data[k] for k in ("status", "states", "seconds", "findings",
+                                        "complete", "objects", "source_sha",
+                                        "planned_this_run", "results") if k in data}
+    except (OSError, ValueError, TypeError):
+        return {"status": "unreadable"}
+    return None
+
 def walk(roots, max_entries=50000):
     result, errors, count = [], [], 0
     skip = {".git", "__pycache__", "node_modules", ".venv", "site-packages", ".cache"}
@@ -64,8 +86,12 @@ def walk(roots, max_entries=50000):
                             "_aio" in part.lower() or "repair" in part.lower() for part in p.parts)
                     ) or low.endswith((".log", ".lock")) or low in (
                         "manifest.json", "summary.json", "weights.json", "runtime.json", "config.json"):
-                        result.append(artifact(p, hash_small=low.endswith((".py", ".sh", ".zip"))
-                                               or low in ("manifest.json", "weights.json", "runtime.json")))
+                        row = artifact(p, hash_small=low.endswith((".py", ".sh", ".zip"))
+                                       or low in ("manifest.json", "weights.json", "runtime.json"))
+                        info = manifest_metadata(p) if low in ("weights.json", "runtime.json", "summary.json") else None
+                        if info is not None:
+                            row["metadata"] = info
+                        result.append(row)
                 except OSError as e:
                     errors.append({"path": str(p), "status": type(e).__name__})
     return result, errors, True
@@ -105,7 +131,7 @@ def main():
               "docker": command(["docker", "ps", "--format", "{{.Names}} {{.Image}} {{.Status}}"]),
               "docker_images": command(["docker", "images", "--no-trunc", "--format", "{{.Repository}} {{.Tag}} {{.ID}}"]),
               "llama_build": command(["llama-server", "--version"]) if shutil.which("llama-server") else None,
-              "log_helper": command(["bash", "-lc", "type -t log; command -v log"]),
+              "log_helper": {"path": shutil.which("log"), "note": "interactive shell alias not inspected"},
               "notes": ["Private host inventory; not proof of job completion.",
                         "No model hashing on multi-GB weights; verify existing weight manifests separately."]}
     if args.host == "hetzner":
