@@ -209,3 +209,7 @@ A museum may intentionally use database-backed Emotion or Topics resources if it
 manages its vocabulary/taxonomy in PostgreSQL. In that case the profile query must
 return the same logical resources expected by the module. See `EMOTION_METHOD.md`
 and `TOPIC_KNOWLEDGE_BASE.md` for the adapter contracts.
+
+## Experimentpakete (02.01.2027)
+
+Die vorherigen Angaben betreffen die Core-Referenzarchitektur. Der gesonderte Netcup-CPU-Experimentierbetrieb ist zulässig für explizit freigegebene Piloten. [Experimentregister](EXPERIMENT_REGISTER.md) enthält private Sicherung und bekannte Lücken. Hostreparaturen, Originalpakete und Live-Modellmanifeste sind separat zu prüfen; lokale Quellsnapshots sind kein Nachweis des tatsächlich ausgeführten Hostcodes. [Betrieb](OPERATIONS.md).
