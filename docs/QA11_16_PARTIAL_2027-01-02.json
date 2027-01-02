@@ -1,0 +1,171 @@
+{
+  "observed_utc": "2027-01-02T17:23:07.857670+00:00",
+  "run_id": "obj_qa11_16_01",
+  "status": "PARTIAL_SNAPSHOT_NOT_TERMINAL",
+  "expected": 140,
+  "complete_dimension_calls": 120,
+  "arms": {
+    "QA05": {
+      "QA11_MATERIAL": {
+        "states": {
+          "ok": 8,
+          "review_required": 2
+        },
+        "seconds": 284.5,
+        "findings": {
+          "WIDERSPRUCH": 1,
+          "VERDACHT": 2
+        },
+        "complete": true,
+        "objects": 10
+      },
+      "QA12_MASSE": {
+        "states": {
+          "ok": 9,
+          "review_required": 1
+        },
+        "seconds": 264.0,
+        "findings": {
+          "WIDERSPRUCH": 2,
+          "VERDACHT": 1
+        },
+        "complete": true,
+        "objects": 10
+      },
+      "QA13_OBJEKT": {
+        "states": {
+          "review_required": 2,
+          "ok": 8
+        },
+        "seconds": 324.9,
+        "findings": {
+          "VERDACHT": 2,
+          "WIDERSPRUCH": 3
+        },
+        "complete": true,
+        "objects": 10
+      },
+      "QA14_PROVENIENZ": {
+        "states": {
+          "ok": 9,
+          "review_required": 1
+        },
+        "seconds": 164.7,
+        "findings": {},
+        "complete": true,
+        "objects": 10
+      },
+      "QA15_EREIGNIS": {
+        "states": {
+          "ok": 8,
+          "truncated": 1,
+          "review_required": 1
+        },
+        "seconds": 364.9,
+        "findings": {
+          "WIDERSPRUCH": 4
+        },
+        "complete": true,
+        "objects": 10
+      },
+      "QA16_INSCHRIFT": {
+        "states": {
+          "ok": 6,
+          "review_required": 4
+        },
+        "seconds": 320.8,
+        "findings": {
+          "WIDERSPRUCH": 2,
+          "VERDACHT": 1
+        },
+        "complete": true,
+        "objects": 10
+      }
+    },
+    "QA06": {
+      "QA11_MATERIAL": {
+        "states": {
+          "ok": 10
+        },
+        "seconds": 307.8,
+        "findings": {
+          "VERDACHT": 2,
+          "UNKLAR": 2
+        },
+        "complete": true,
+        "objects": 10
+      },
+      "QA12_MASSE": {
+        "states": {
+          "ok": 10
+        },
+        "seconds": 260.4,
+        "findings": {
+          "UNKLAR": 2,
+          "VERDACHT": 1
+        },
+        "complete": true,
+        "objects": 10
+      },
+      "QA13_OBJEKT": {
+        "states": {
+          "ok": 10
+        },
+        "seconds": 358.3,
+        "findings": {
+          "VERDACHT": 3,
+          "UNKLAR": 2,
+          "WIDERSPRUCH": 1
+        },
+        "complete": true,
+        "objects": 10
+      },
+      "QA14_PROVENIENZ": {
+        "states": {
+          "ok": 10
+        },
+        "seconds": 273.8,
+        "findings": {
+          "VERDACHT": 1,
+          "UNKLAR": 2
+        },
+        "complete": true,
+        "objects": 10
+      },
+      "QA15_EREIGNIS": {
+        "states": {
+          "ok": 9,
+          "truncated": 1
+        },
+        "seconds": 521.5,
+        "findings": {
+          "VERDACHT": 4,
+          "UNKLAR": 2,
+          "WIDERSPRUCH": 2
+        },
+        "complete": true,
+        "objects": 10
+      },
+      "QA16_INSCHRIFT": {
+        "states": {
+          "ok": 9,
+          "truncated": 1
+        },
+        "seconds": 606.7,
+        "findings": {
+          "VERDACHT": 5,
+          "UNKLAR": 2,
+          "WIDERSPRUCH": 1
+        },
+        "complete": true,
+        "objects": 10
+      }
+    }
+  },
+  "QA08": {
+    "expected": 20,
+    "observed_complete_dimension_summaries": 0,
+    "status": "in_progress_indications_no_terminal_evidence"
+  },
+  "archive_verified": false
+}
