@@ -55,3 +55,8 @@ identifizieren; danach gezielt sichern. Kein erneuter Vollauf.
 ## Nachtrag Betreiberinventuren 02.01., 18:23/18:29 MEZ
 
 [Visuelles Artefaktregister](VISUAL_ARTIFACT_REGISTER_2027-01-02.json): zahlreiche zuvor fehlende Pakete und Ergebnisarchive auf Netcup lokalisiert, noch nicht in privates Sicherungsarchiv zurückgesichert. [Hostbefund](HOST_INVENTORY_2027-01-02.md) mit Grenzen und Modellmanifest. Keine neue Inferenz; POSE-Befund erst aus vorhandenen Ergebnisarchiven ableiten.
+
+
+## Nachtrag: gesicherte visuelle Experimente, 02.01.2027
+
+`VISUAL_EXPERIMENTARCHIV_01.zip` privat erhalten und geprüft: 29 enthaltene ZIPs, alle CRC-Tests bestanden; 27 Größen und 22 vorher bekannte SHA-256 stimmen. Zwei VFM03-ZIPs (vor Resume und final) neu lokalisiert. [Archivregister](VISUAL_ARCHIVE_VERIFIED_2027-01-02.json), [POSE01/02-Befund](POSE_01_02_BEFUND_2027-01-02.md). POSE01 12 Arme auf 40 Bildern, POSE02 fünf auf 300 Bildern, keine Modellfehler; RTMW-M wirtschaftliche Arbeitswahl, keine unabhängige Keypoint-Qualitätsmessung. VFM03 7 Einzelarme + 4 Fusionen; Giant TIME_BUDGET, kein Qualitätsurteil. Keine erneute Inferenz. Die ursprünglichen SAM3-Vollauf-Pakete und exakte Host-Restoreprüfung sind damit nicht automatisch gesichert.
