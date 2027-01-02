@@ -51,3 +51,7 @@ Bei fehlender Quelle oder Hostpatch explizit "unbekannt", nicht neu erzeugen.
 Die beiden lesenden Hostinventuren sollen die noch fehlenden Modellmanifeste,
 tatsächlich ausgeführten Codeversionen, Archivorte und Strukturverträge
 identifizieren; danach gezielt sichern. Kein erneuter Vollauf.
+
+## Nachtrag Betreiberinventuren 02.01., 18:23/18:29 MEZ
+
+[Visuelles Artefaktregister](VISUAL_ARTIFACT_REGISTER_2027-01-02.json): zahlreiche zuvor fehlende Pakete und Ergebnisarchive auf Netcup lokalisiert, noch nicht in privates Sicherungsarchiv zurückgesichert. [Hostbefund](HOST_INVENTORY_2027-01-02.md) mit Grenzen und Modellmanifest. Keine neue Inferenz; POSE-Befund erst aus vorhandenen Ergebnisarchiven ableiten.
