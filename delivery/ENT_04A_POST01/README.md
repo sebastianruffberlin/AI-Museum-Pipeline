@@ -1,5 +1,7 @@
 # ENT_04A / POST01 – GND-Evidenzabgleich (01.01.2027)
 
+> **Historischer, lokal getesteter Stand; kein aktueller Runauftrag (02.01.2027).** Vollscan nicht belegt; LINK04 führte den exakten Snapshot-Abgleich über Hashmap aus, LINK_FINAL01 ist eingefroren. Nicht als neue Pipeline starten. Siehe [STATUS](../../docs/STATUS.md).
+
 Auftrag: erster Schritt der Entitäten-Nachbearbeitung. Alle 76.153 Einträge
 aus dem finalen FULL01-Archiv (1.898 Objekte; 46.811 accepted, 24.484
 candidate, 4.858 ambiguous) verarbeiten, unabhängig von NER-Klasse und Status.
