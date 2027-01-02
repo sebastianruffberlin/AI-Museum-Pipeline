@@ -93,3 +93,7 @@ siehe [`SECURITY.md`](SECURITY.md) für den privaten Meldeweg.
 
 Mit einem Beitrag stimmst du zu, dass dein Code unter der
 [MIT-Lizenz](LICENSE) dieses Projekts veröffentlicht wird.
+
+## Aktueller Forschungsbranch und Übergabepflege
+
+Aktiver Stand: `delivery/ent-04a-post01-20270101`. `main` bleibt bis ausdrücklicher Merge-/Release-Freigabe unverändert. Neue größere Arbeit in eindeutig benanntem Arbeitsbranch oder ausdrücklich freigegebenem bestehenden Branch; Ausgangs-SHA protokollieren. Kein Force-Push, keine Löschung historischer Branches ohne Auftrag. Pro abgeschlossenem Paket Status/Laufregister, datierten Befund, Entscheidung, Code-/Input-/Ergebnis-SHAs, Ausschlüsse und private Artefaktkennung aktualisieren. Generischen Code und Tests versionieren; private AIOs mit Daten getrennt sichern. [Handover](HANDOVER.md).
