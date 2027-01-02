@@ -37,3 +37,7 @@ vollständigen Betreiberpfade. Die private Ablage wird durch den Betreiber
 Live-Betrieb übernehmen. Die dokumentierte Inferenzqualität ist explorativ,
 nicht menschlich validiert. Ein vollständiger fachlicher und operativer Status
 sind getrennte Aussagen.
+
+## Visuelle Experimente: private Rückgabe geprüft
+
+`VISUAL_EXPERIMENTARCHIV_01.zip` enthält 29 intakte ZIPs, siehe [Archivregister](docs/VISUAL_ARCHIVE_VERIFIED_2027-01-02.json). [POSE01/02](docs/POSE_01_02_BEFUND_2027-01-02.md) einschließlich technischer Zahlen und Arbeitswahl RTMW-M dokumentiert. Kein neuer Lauf; keine fachliche Qualitätsfreigabe. Aktives QA-Ergebnis weiterhin abwarten.
